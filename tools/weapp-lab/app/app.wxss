@@ -1,0 +1,11 @@
+page {
+  --ink: #1d1a16;
+  --paper: #efe6d2;
+  --red: #b3261e;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 30rpx;
+  height: 100%;
+}
+.rule { height: 6rpx; border-top: 2rpx solid var(--ink); border-bottom: 6rpx solid var(--ink); }

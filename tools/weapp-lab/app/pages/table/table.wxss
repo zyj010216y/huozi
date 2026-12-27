@@ -1,0 +1,10 @@
+.table { padding: 24rpx 28rpx; }
+.bar { display: flex; justify-content: space-between; font-weight: 700; padding: 8rpx 4rpx 20rpx; border-bottom: 4rpx solid #1d1a16; }
+.grid { display: flex; flex-wrap: wrap; margin: 20rpx -8rpx 0; }
+.cell { width: 33.333%; padding: 8rpx 8rpx 18rpx; box-sizing: border-box; }
+.lane { display: flex; align-items: center; justify-content: space-between; margin-top: 16rpx; }
+.drag { width: 240rpx; height: 120rpx; line-height: 120rpx; text-align: center; background: #f8f1df; border: 3rpx solid #1d1a16; box-shadow: 0 8rpx 0 #1d1a16; transition: transform .2s; }
+.drag--on { transition: none; opacity: .9; }
+.slot { width: 300rpx; height: 130rpx; line-height: 130rpx; text-align: center; border: 4rpx dashed #1d1a16; }
+.spark { width: 690rpx; height: 90rpx; margin-top: 20rpx; }
+.win { position: fixed; left: 0; right: 0; bottom: 60rpx; text-align: center; font-size: 60rpx; font-weight: 900; color: #b3261e; }

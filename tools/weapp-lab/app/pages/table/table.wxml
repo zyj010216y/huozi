@@ -1,0 +1,15 @@
+<wxs src="./drag.wxs" module="g" />
+<view class="table">
+  <view class="bar"><text id="moves">手数 {{g.pad(moves)}}</text><text id="left">剩 {{left}} 对</text></view>
+  <view class="grid">
+    <view class="cell" wx:for="{{tiles}}" wx:key="id">
+      <type-tile id="{{item.id}}" tid="{{item.id}}" text="{{item.text}}" lang="{{item.lang}}" state="{{item.state}}" bind:pick="onPick" />
+    </view>
+  </view>
+  <view class="lane">
+    <view class="drag" bindtouchstart="{{g.start}}" catchtouchmove="{{g.move}}" bindtouchend="{{g.end}}"><text>拖我进版</text></view>
+    <view class="slot" id="slot">{{dropped ? '已入版 ' + dropped : '版框'}}</view>
+  </view>
+  <canvas type="2d" id="spark" class="spark"></canvas>
+  <view wx:if="{{left === 0}}" class="win" id="win"><text>付印！</text><button id="again" size="mini" bindtap="again">再来一版</button></view>
+</view>

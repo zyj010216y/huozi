@@ -1,0 +1,21 @@
+// 跟手拖动放在渲染层，不走 setData。
+var sx = 0, sy = 0
+function start(e, ins) {
+  var t = e.touches[0]
+  sx = t.pageX; sy = t.pageY
+  ins.selectComponent('.drag').addClass('drag--on')
+}
+function move(e, ins) {
+  var t = e.touches[0]
+  ins.selectComponent('.drag').setStyle({ transform: 'translate3d(' + (t.pageX - sx) + 'px,' + (t.pageY - sy) + 'px,0) rotate(-3deg)' })
+  return false
+}
+function end(e, ins) {
+  var t = e.changedTouches[0]
+  var d = ins.selectComponent('.drag')
+  d.removeClass('drag--on')
+  d.setStyle({ transform: 'translate3d(0,0,0)' })
+  ins.callMethod('onDrop', { dx: t.pageX - sx, dy: t.pageY - sy })
+}
+function pad(n) { return n < 10 ? '0' + n : '' + n }
+module.exports = { start: start, move: move, end: end, pad: pad }

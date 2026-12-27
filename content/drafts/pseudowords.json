@@ -1,0 +1,441 @@
+{
+ "version": "draft-1",
+ "date": "2026-12-28",
+ "about_zh": "60 个自造假词，用于“认识 / 不认识”词汇测试。simple 是普通长相；derived 带常见词缀，用来测学习者是不是一看到眼熟的词缀就说认识。",
+ "screening_zh": "不在 ECDICT（770,611 词）、word-atlas（7,298 词）、英文维基词典标题（10,371,467 个）、系统词典（310,631 词）、谷歌词频表（172,782 词）里；维基百科没有同名条目；和常用词表（35,210 词）里任何一个词都至少差两个字母。没请母语者看过。",
+ "licence_zh": "自己造的，没有抄 LexTALE 或 ARC 的假词表。",
+ "items": [
+  {
+   "id": "p01",
+   "word": "morvit",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p02",
+   "word": "tarnel",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p03",
+   "word": "fandrel",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p04",
+   "word": "brimple",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p05",
+   "word": "dorvel",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p06",
+   "word": "crolish",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p07",
+   "word": "peltish",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p08",
+   "word": "noffle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p09",
+   "word": "frandle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p10",
+   "word": "flomic",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p11",
+   "word": "stenkle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p12",
+   "word": "cobrick",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p13",
+   "word": "lospen",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p14",
+   "word": "smeltock",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p15",
+   "word": "crendle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p16",
+   "word": "blorridge",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p17",
+   "word": "plovish",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p18",
+   "word": "spindow",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p19",
+   "word": "snellick",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p20",
+   "word": "glindle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p21",
+   "word": "trobbin",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p22",
+   "word": "fostrel",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p23",
+   "word": "pellorn",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p24",
+   "word": "stroffet",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p25",
+   "word": "kundrel",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p26",
+   "word": "sprannet",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p27",
+   "word": "trinsock",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p28",
+   "word": "tildock",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p29",
+   "word": "grendock",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p30",
+   "word": "mortock",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p31",
+   "word": "pranticle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p32",
+   "word": "drungle",
+   "type": "simple",
+   "fake_affixes": []
+  },
+  {
+   "id": "p33",
+   "word": "prolventment",
+   "type": "derived",
+   "fake_affixes": [
+    "pro-",
+    "-ment"
+   ]
+  },
+  {
+   "id": "p34",
+   "word": "discrumate",
+   "type": "derived",
+   "fake_affixes": [
+    "dis-",
+    "-ate"
+   ]
+  },
+  {
+   "id": "p35",
+   "word": "refaltion",
+   "type": "derived",
+   "fake_affixes": [
+    "re-",
+    "-ion"
+   ]
+  },
+  {
+   "id": "p36",
+   "word": "intermope",
+   "type": "derived",
+   "fake_affixes": [
+    "inter-"
+   ]
+  },
+  {
+   "id": "p37",
+   "word": "overglisk",
+   "type": "derived",
+   "fake_affixes": [
+    "over-"
+   ]
+  },
+  {
+   "id": "p38",
+   "word": "subrential",
+   "type": "derived",
+   "fake_affixes": [
+    "sub-",
+    "-ial"
+   ]
+  },
+  {
+   "id": "p39",
+   "word": "misplorate",
+   "type": "derived",
+   "fake_affixes": [
+    "mis-",
+    "-ate"
+   ]
+  },
+  {
+   "id": "p40",
+   "word": "exgravement",
+   "type": "derived",
+   "fake_affixes": [
+    "ex-",
+    "-ment"
+   ]
+  },
+  {
+   "id": "p41",
+   "word": "condurous",
+   "type": "derived",
+   "fake_affixes": [
+    "con-",
+    "-ous"
+   ]
+  },
+  {
+   "id": "p42",
+   "word": "dispertive",
+   "type": "derived",
+   "fake_affixes": [
+    "dis-",
+    "-ive"
+   ]
+  },
+  {
+   "id": "p43",
+   "word": "premulate",
+   "type": "derived",
+   "fake_affixes": [
+    "pre-",
+    "-ate"
+   ]
+  },
+  {
+   "id": "p44",
+   "word": "transfortion",
+   "type": "derived",
+   "fake_affixes": [
+    "trans-",
+    "-ion"
+   ]
+  },
+  {
+   "id": "p45",
+   "word": "inquentable",
+   "type": "derived",
+   "fake_affixes": [
+    "in-",
+    "-able"
+   ]
+  },
+  {
+   "id": "p46",
+   "word": "ablentious",
+   "type": "derived",
+   "fake_affixes": [
+    "ab-",
+    "-ious"
+   ]
+  },
+  {
+   "id": "p47",
+   "word": "carmitude",
+   "type": "derived",
+   "fake_affixes": [
+    "-itude"
+   ]
+  },
+  {
+   "id": "p48",
+   "word": "fermistic",
+   "type": "derived",
+   "fake_affixes": [
+    "-istic"
+   ]
+  },
+  {
+   "id": "p49",
+   "word": "glorentive",
+   "type": "derived",
+   "fake_affixes": [
+    "-ive"
+   ]
+  },
+  {
+   "id": "p50",
+   "word": "lamentric",
+   "type": "derived",
+   "fake_affixes": [
+    "-ic"
+   ]
+  },
+  {
+   "id": "p51",
+   "word": "nervolent",
+   "type": "derived",
+   "fake_affixes": [
+    "-ent"
+   ]
+  },
+  {
+   "id": "p52",
+   "word": "obstragic",
+   "type": "derived",
+   "fake_affixes": [
+    "ob-",
+    "-ic"
+   ]
+  },
+  {
+   "id": "p53",
+   "word": "vocarian",
+   "type": "derived",
+   "fake_affixes": [
+    "-arian"
+   ]
+  },
+  {
+   "id": "p54",
+   "word": "plenitive",
+   "type": "derived",
+   "fake_affixes": [
+    "-itive"
+   ]
+  },
+  {
+   "id": "p55",
+   "word": "perlication",
+   "type": "derived",
+   "fake_affixes": [
+    "per-",
+    "-ation"
+   ]
+  },
+  {
+   "id": "p56",
+   "word": "recursance",
+   "type": "derived",
+   "fake_affixes": [
+    "re-",
+    "-ance"
+   ]
+  },
+  {
+   "id": "p57",
+   "word": "prestilate",
+   "type": "derived",
+   "fake_affixes": [
+    "pre-",
+    "-ate"
+   ]
+  },
+  {
+   "id": "p58",
+   "word": "fabrative",
+   "type": "derived",
+   "fake_affixes": [
+    "-ative"
+   ]
+  },
+  {
+   "id": "p59",
+   "word": "gratulous",
+   "type": "derived",
+   "fake_affixes": [
+    "-ulous"
+   ]
+  },
+  {
+   "id": "p60",
+   "word": "hostrify",
+   "type": "derived",
+   "fake_affixes": [
+    "-ify"
+   ]
+  }
+ ]
+}

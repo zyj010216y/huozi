@@ -1,0 +1,75 @@
+# 听写空：级 | 句子，{} 里是要填的词
+0 | I have two {brothers} and one {sister}.
+0 | The shop is {next} to the {bank}.
+0 | What {time} does the bus {leave}?
+0 | She {drinks} coffee every {morning}.
+0 | Can I have a {glass} of {water}?
+0 | My {father} works in a big {hotel}.
+0 | We {live} near the new {school}.
+0 | Open the {window}, {please}.
+0 | They {play} football on {Sunday}.
+0 | It is very {cold} {today}.
+1 | Your {advice} helped me choose a {comfortable} bicycle.
+1 | Please {leave} your wet shoes in the {hall}.
+1 | The mail {arrived} just as we {finished} breakfast.
+1 | Everyone {except} my brother {wanted} to walk home.
+1 | My grandmother has an {excellent} {memory} for faces.
+1 | We left early to {avoid} the morning {traffic}.
+1 | You {seem} tired {after} your long walk home.
+1 | You have a {choice} {between} soup and salad.
+1 | This jacket is {exactly} the {colour} I wanted.
+1 | {Although} it was raining, we {still} walked home.
+2 | We watched the {final} {episode} together after dinner.
+2 | Please {update} your address before we send the {parcel}.
+2 | Our {generous} neighbour {shared} her fresh vegetables with us.
+2 | Our neighbours often {complain} about {noise} from the traffic.
+2 | We {measured} the window before buying new {curtains}.
+2 | {Hopefully}, the weather will stay {dry} for our walk.
+2 | I {recognized} my old teacher by her {familiar} laugh.
+2 | We visited a photography {exhibition} at the {local} museum.
+2 | These plants {require} plenty of sunlight and {regular} watering.
+2 | The butter {melted} {quickly} in the warm pan.
+3 | My sister will {accompany} me to the {clinic} tomorrow.
+3 | Please bring any documents {relevant} to your {application}.
+3 | These old boxes {occupy} most of our {spare} room.
+3 | A small {defect} in the kettle caused it to {leak}.
+3 | A soil {analysis} showed why my plants were {struggling}.
+3 | We {hired} a {consultant} to help improve our small business.
+3 | After another {rejection}, she {revised} her job application.
+3 | I {sighed} with {relief} when my missing cat returned.
+3 | I {switched} my phone to {silent} mode before dinner.
+3 | The new playground had a {positive} {impact} on our neighbourhood.
+4 | My {landlord} rejected my request {outright}, without any discussion.
+4 | We agreed on one small {amendment} to the {contract}.
+4 | The village faced an {acute} water {shortage} last summer.
+4 | Through the fog, I could {barely} {discern} the distant bridge.
+4 | Our manager improved staff {retention} by offering {flexible} hours.
+4 | The club {imposed} a {sanction} for breaking its rules.
+4 | The rental rules {stipulate} that pets must stay {downstairs}.
+4 | Weeks of {rehearsals} {culminated} in a wonderful evening performance.
+4 | The shop replaced my {defective} kettle without any {fuss}.
+4 | We need real help, not more {rhetoric} about {teamwork}.
+# 补全短文：级 | 短文，[] 里是要补的后半截
+0 | My name is Li Wen. I li[ve] in a small fl[at] near the river. Every mor[ning] I drink tea and ea[t] bread. Then I wa[lk] to work. My off[ice] is not far. I fin[ish] at six o'clock.
+0 | On Saturday we go to the mar[ket]. My mother buys fr[uit] and some fi[sh]. My father car[ries] the bags. After lu[nch] we sit in the gar[den] and ta[lk]. I like Saturdays.
+1 | Last week I went to the doc[tor] because my back hurt. She asked me sev[eral] questions and told me to re[st]. I also had to sw[im] twice a week. At fi[rst] it was hard, but now I feel much bet[ter]. I am very hap[py] about it.
+1 | Our hotel was qu[ite] old, but the rooms were cl[ean] and the staff were fri[endly]. The bus stopped right out[side], so it was easy to tra[vel] around. The only prob[lem] was the noise at ni[ght].
+2 | When I started my first job, I was afr[aid] of making mistakes. My manager told me that everyone makes them, and that the impor[tant] thing is to learn from them. That adv[ice] changed how I worked. I bec[ame] more rel[axed], asked more ques[tions], and slowly got bet[ter] at my job.
+2 | Many shops now ask customers to bring their own bags. At first peo[ple] complained, but most of them soon got us[ed] to it. The change has alr[eady] cut the am[ount] of plastic in the river. Some shops even off[er] a small disc[ount] to customers who rem[ember].
+3 | The company expected the new machine to save time. In prac[tice], it did the opp[osite]. Workers had to che[ck] every result by hand, because the machine was not alw[ays] accurate. After three months the mana[gement] decided to sus[pend] the project and look for a more reli[able] supplier.
+3 | Remote work has clear advan[tages], but it also cre[ates] problems that are easy to over[look]. New staff learn mu[ch] by watching others, and that is har[der] to do through a screen. Some firms have resp[onded] by asking everyone to come in twice a week, which seems a sens[ible] compromise.
+4 | The report stops short of bla[ming] any individual, yet its concl[usions] are hard to misread. Warnings were issued repea[tedly], and each time they were dism[issed] as excessive caution. What emer[ges] is a picture of an organisation so convinced of its own compe[tence] that it no longer noticed evidence to the cont[rary].
+4 | Critics often ass[ume] that prices reflect costs. In reality, they reflect what buyers are wil[ling] to tolerate. A brand can charge a subst[antial] premium for an ordinary product, prov[ided] that customers attach a certain prestige to it. Once that prestige begins to er[ode], however, the price becomes difficult to just[ify], and discounts only acce[lerate] the decline.
+# 跟说：级 | 句子
+0 | I'd like a cup of tea.
+0 | Where is the nearest bank?
+0 | My sister lives in London.
+1 | Could you tell me when the next train leaves?
+1 | I forgot to bring my umbrella today.
+1 | We can meet at the station after lunch.
+2 | I'm afraid we can't ship the order before Friday.
+2 | He said he would call me back, but he never did.
+2 | It was much cheaper than I had expected it to be.
+3 | If you had told me earlier, I would have saved you a seat by the window.
+3 | The more questions you ask at the beginning, the fewer problems you'll have later.
+4 | Had we known how long the inspection would take, we would have booked a later flight.

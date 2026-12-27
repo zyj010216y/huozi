@@ -1,0 +1,215 @@
+# g37 | B2 | slot | 长修饰放后面 | 短的在前，长的在后
+= 中文不管多长都堆在名词前：“上周寄到你办公室的样品”。英文只把短的放前面，长的挪到后面。
+= 主动的用 -ing，被动的用 -ed：the people waiting outside，the samples sent last week。
+/ 限定词 + 形容词 + 名词 + 介词短语 / 分词短语 / to do
++ The samples sent to your office last week are the final version. ¦ 上周寄到你办公室的样品就是最终版。
++ Anyone interested in the job should apply by Friday. ¦ 对这份工作感兴趣的人请在周五前申请。
++ I need something to read on the plane. ¦ 我得找点东西在飞机上看。
+- the last week sent to your office samples → the samples sent to your office last week ¦ 长的一串整个搬到名词后面。
+- the people wait outside → the people waiting outside ¦ 放在名词后面，动词要换成 -ing。
+? The documents ___ on your desk need a signature. | lying | lie | are lying ¦ 名词后面用 -ing，句子的动词是 need。
+? Products ___ in this factory are checked twice. | made | making | are made ¦ 产品是被做出来的，用过去分词。
+? She was the first person ___ me. | to help | helping | helped ¦ the first 后面接 to do。
+~ I/need/something/to/read/on the plane ¦ 我得找点东西在飞机上看。
+~ The/people/waiting/outside/are/our/guests ¦ 在外面等的那些人是我们的客人。
+× The woman [stands>standing] near the door is my manager. ¦ 句子已经有 is，前面要用 standing。
+× All orders [placing>placed] before noon ship the same day. ¦ 订单是被下的，用 placed。
+> 介绍图片：站在中间的那位是我们的设计师。 | The person standing in the middle is our designer.
+
+# g38 | B2 | tense | 本来该、肯定已经 | 情态动词 + have + 过去分词
+= 说回过去：should have done 是本该做却没做；must have done 是肯定做了；can't have done 是不可能做了。
+= 口语里 have 常常弱成 've，听起来像 of。
+/ should / could / must / might + have + 过去分词
++ We should have checked the size first. ¦ 我们本该先核对尺寸。
++ You must have left it in the taxi. ¦ 你肯定落在出租车上了。
++ It could have been worse. ¦ 本来可能更糟。
+- We should checked the size first. → We should have checked the size first. ¦ 说回过去，中间要有 have。
+- He must forgot. → He must have forgotten. ¦ must 后面不能直接跟过去式。
+? You ___ me! I was so worried. | should have called | should call | must have called ¦ 本该打却没打。
+? The road is wet. It ___ last night. | must have rained | should have rained | must rain ¦ 看到地湿，推断肯定下过。
+? She ___ the email. I never sent it. | can't have read | mustn't read | shouldn't have read ¦ 没寄，不可能读过。
+~ We/should/have/checked/the/size/first ¦ 我们本该先核对尺寸。
+~ You/must/have/left/it/in the taxi ¦ 你肯定落在出租车上了。
+× They might [went>have gone] home already. ¦ 猜过去的事，用 have gone。
+× I shouldn't have [ate>eaten] so much. ¦ have 后面用过去分词 eaten。
+> 出了差错，跟客户认账：我们本该早点告诉您的。 | We should have told you earlier.
+
+# g39 | B2 | clause | 尽管、除非、好让 | 看后面跟的是句子还是名词
+= although、even though、unless、so that 后面跟整句；despite、in spite of 后面跟名词或 -ing。
+= unless 等于 if not，后面别再放否定。
+/ although + 句子　|　despite + 名词 / -ing　|　so that + 句子
++ Although the price is higher, the quality is worth it. ¦ 价格虽然高些，质量对得起这个价。
++ Despite the rain, the market was full. ¦ 虽然下雨，集市还是挤满了人。
++ I wrote it down so that I wouldn't forget. ¦ 我记下来，免得忘了。
+- Although the price is higher, but it's worth it. → Although the price is higher, it's worth it. ¦ 有 although，就不要 but。
+- Despite it was late, we continued. → Despite the late hour, we continued. ¦ despite 后面不跟句子。
+? ___ being tired, she finished the report. | Despite | Although | Unless ¦ 后面是 being，用 despite。
+? We can't start ___ everyone is here. | unless | if | despite ¦ 除非人到齐。
+? Speak louder ___ people at the back can hear. | so that | despite | unless ¦ 为了让后排听见。
+~ Despite/the/rain,/the/market/was/full ¦ 虽然下雨，集市还是挤满了人。
+~ I/wrote/it/down/so/that/I/wouldn't/forget ¦ 我记下来，免得忘了。
+× [Despite>Although] we booked early, we didn't get good seats. ¦ 后面是整句，用 although。
+× I won't sign it unless you [don't change>change] this line. ¦ unless 自带否定。
+> 坚持立场：尽管订单不大，我们还是会认真做。 | Although the order is small, we'll take it seriously.
+
+# g40 | B2 | clause | 顺带补一句 | 逗号加 which，说前面整件事
+= 说完一句，再评一句，用逗号加 which：…, which was a good sign。
+= 人名、地名后面补一句，也用逗号隔开，这时不能用 that。
+/ 句子 + , which + 动词　|　专名 + , who / which …,
++ They replied the same day, which was a good sign. ¦ 他们当天就回了，这是个好兆头。
++ My boss, who used to live in Milan, speaks Italian. ¦ 我老板以前住米兰，会说意大利语。
++ We missed the last train, which meant a very long walk. ¦ 我们错过了末班车，只好走了很远。
+- They replied the same day, this was a good sign. → They replied the same day, which was a good sign. ¦ 两个整句不能只靠逗号连。
+- Paris, that I visited last year, is beautiful. → Paris, which I visited last year, is beautiful. ¦ 逗号后面不用 that。
+? He forgot my name, ___ was embarrassing. | which | that | what ¦ 说前面整件事，用 which。
+? Our manager, ___ joined in May, has changed everything. | who | that | which ¦ 补充说人，用 who。
+? The lift is broken, ___ we have to use the stairs. | so | which | that ¦ 后面是整句，用 so。
+~ They/replied/the/same/day,/which/was/a/good/sign ¦ 他们当天就回了，这是个好兆头。
+~ My/boss,/who/used to/live/in Milan,/speaks/Italian ¦ 我老板以前住米兰，会说意大利语。
+× She never complains, [that>which] I really respect. ¦ 逗号后面用 which。
+× The flight was cancelled, [it>which] ruined our plan. ¦ 两句不能只靠逗号连。
+> 讲经历：航班取消了，结果我们在机场过了一夜。 | Our flight was cancelled, which meant we spent the night at the airport.
+
+# g41 | B2 | clause | 当初要是 | 对过去后悔，两边都往回退
+= 当初没做，用 If + had done，结果用 would have done。
+= 当初的事影响到现在，结果那半句用 would do。
+/ If + had done, would have done　|　If + had done, would do
++ If we had booked earlier, we would have saved money. ¦ 要是早点订，就省钱了。
++ If I had taken that job, I'd be in Berlin now. ¦ 当初要是接了那份工作，我现在就在柏林了。
++ I wouldn't have known if you hadn't told me. ¦ 你不说我都不知道。
+- If we booked earlier, we will save money.（说的是过去） → If we had booked earlier, we would have saved money. ¦ 过去没做成的事，两边都要往回退。
+- If I would have known, I would have come. → If I had known, I would have come. ¦ if 后面不放 would。
+? If you ___ me, I would have helped. | had asked | asked | would have asked ¦ 当初没问，用 had asked。
+? We ___ the train if we had left earlier. | would have caught | would catch | had caught ¦ 过去的结果，用 would have。
+? If she had studied medicine, she ___ a doctor now. | would be | would have been | will be ¦ 说现在，用 would be。
+~ If/we/had/booked/earlier,/we/would/have/saved/money ¦ 要是早点订，就省钱了。
+~ I/wouldn't/have/known/if/you/hadn't/told/me ¦ 你不说我都不知道。
+× If I [knew>had known] about the strike, I would have flown. ¦ 说过去，用 had known。
+× If they had checked it, this wouldn't [happen>have happened]. ¦ 过去的结果，用 have happened。
+> 复盘：如果当初多留一周，我们就不会误了船期。 | If we had allowed an extra week, we wouldn't have missed the ship.
+
+# g42 | B2 | clause | 用分词开头 | 开头的动作，得是主语做的
+= 两件事一个人做，前一件能缩成分词短语：Having checked the invoice, I…
+= 逗号后面的主语，必须就是做前面动作的那个。
+/ -ing / Having done / 过去分词 …, 主语 + 动词
++ Having checked the invoice, I noticed a mistake. ¦ 核对完发票，我发现一处错。
++ Not knowing the way, we asked a policeman. ¦ 我们不认路，就问了警察。
++ Built in 1920, the hotel still looks new. ¦ 这家酒店建于 1920 年，看着还很新。
+- Walking into the room, the lights went out. → Walking into the room, I saw the lights go out. ¦ 走进房间的是我，不是灯。
+- Having not eaten, I was hungry. → Not having eaten, I was hungry. ¦ not 放最前面。
+? ___ the contract, he called his lawyer. | Having read | Have read | Read having ¦ 先读后打，用 having read。
+? ___ from the air, the city looks like a map. | Seen | Seeing | Having seen ¦ 城市是被看的，用 seen。
+? Not ___ to wake anyone, she closed the door quietly. | wanting | want | wanted ¦ 不想吵醒人，用 -ing。
+~ Having/checked/the/invoice,/I/noticed/a/mistake ¦ 核对完发票，我发现一处错。
+~ Not/knowing/the/way,/we/asked/a/policeman ¦ 我们不认路，就问了警察。
+× [Finish>Having finished] the report, she went home. ¦ 先做完，用 having finished。
+× [Writing>Written] in 1925, the book still sells well. ¦ 书是被写的，用 written。
+> 写一句：看完样品，我们决定下单。 | Having seen the samples, we decided to place an order.
+
+# g43 | B2 | discourse | 上下句怎么接 | however 前面要断句
+= however、therefore、in addition 是副词，不能拿来连两个句子，前面用句号或分号。
+= 上文说过的东西，用 it、this、one、the former 来指，别一直重复名词。
+/ 句子. However, + 句子　|　this + 概括的名词
++ The first batch sold out. However, the second one was delayed. ¦ 第一批卖光了，第二批却延误了。
++ Prices rose sharply. This change surprised many buyers. ¦ 价格大涨。这一变化让不少买家很意外。
++ I don't have a pen. Do you have one? ¦ 我没有笔，你有吗？
+- The first batch sold out, however the second was delayed. → The first batch sold out. However, the second was delayed. ¦ however 不是连词，前面要断句。
+- I like this coat, but this coat is too big. → I like this coat, but it's too big. ¦ 说过了，用 it。
+? The rent is high. ___, the area is very safe. | However | Therefore | Because ¦ 意思转了，用 however。
+? We were short of staff. ___, we closed early. | As a result | However | Although ¦ 所以，用 as a result。
+? I've lost my umbrella. I need to buy ___. | one | it | this ¦ 随便一把，用 one。
+~ Prices/rose/sharply./This/change/surprised/many/buyers ¦ 价格大涨。这一变化让不少买家很意外。
+~ I/like/this/coat,/but/it's/too/big ¦ 我喜欢这件外套，就是太大了。
+× The room was small, [however>but] it was clean. ¦ 逗号后面连两句，用 but。
+× The red one is nice, but I prefer the blue [it>one]. ¦ 指同类里的一个，用 one。
+> 汇报两句：第一季度卖得好。不过，成本也涨了。 | Sales were good in the first quarter. However, costs also went up.
+
+# g44 | B2 | discourse | 把重点拎出来 | What … is … 和 It is … that …
+= 想强调哪样东西，用 What … is …：What matters most is delivery time。
+= 想强调是谁、哪天、哪儿，用 It is … that …：It was Tom that called。
+/ What + 句子 + is + 重点　|　It is + 重点 + that + 其余
++ What matters most is delivery time. ¦ 最要紧的是交期。
++ It was the colour that sold it. ¦ 就是这颜色把它卖出去的。
++ All I need is ten minutes. ¦ 我只要十分钟。
+- The most matter is delivery time. → What matters most is delivery time. ¦ “最要紧的”整个用 what 来包。
+- It is I need more time. → What I need is more time. ¦ 要的东西放到 is 后面。
+? ___ I like about this city is the food. | What | That | Which ¦ 用 what 包住“我喜欢的”。
+? It was in Lisbon ___ we first met. | that | what | which ¦ It was … that。
+? ___ I want is a good night's sleep. | All | It | That ¦ 我只想要，用 all。
+~ What/matters/most/is/delivery/time ¦ 最要紧的是交期。
+~ All/I/need/is/ten/minutes ¦ 我只要十分钟。
+× [The thing what>What] surprised me was the price. ¦ what 已经是“……的事”了。
+× It was Anna [what>that] solved the problem. ¦ It was … that。
+> 谈判时点出重点：我们最在意的是质量。 | What we care about most is quality.
+
+# g45 | C1 | clause | 否定词打头 | 开头一否定，后面像提问
+= Not only、Never、Rarely、Hardly、Only then 放到句首，后面的次序要像提问一样倒过来。
+= 多用在正式的信、演讲和文章里，平时聊天不用。
+/ 否定词 + 助动词 + 主语 + 动词
++ Not only did they miss the deadline, but they also ignored our emails. ¦ 他们不但误了期限，还不回我们的邮件。
++ Never have I seen such careful work. ¦ 我从没见过这么细的活。
++ Only then did we understand the problem. ¦ 直到那时我们才明白问题在哪。
+- Not only they missed the deadline… → Not only did they miss the deadline… ¦ 否定词打头，后面要倒装。
+- Never I have seen it. → Never have I seen it. ¦ have 提到 I 前面。
+? Rarely ___ such a good offer. | do we get | we get | we do get ¦ rarely 打头，倒装。
+? Only after the meeting ___ the real reason. | did she tell us | she told us | told she us ¦ only after 打头，倒装。
+? Hardly ___ sat down when the phone rang. | had I | I had | did I ¦ hardly 打头，had 提前。
+~ Never/have/I/seen/such/careful/work ¦ 我从没见过这么细的活。
+~ Only/then/did/we/understand/the/problem ¦ 直到那时我们才明白问题在哪。
+× Under no circumstances [you should>should you] share this password. ¦ 否定短语打头，should 提前。
+× Not until Friday [we heard>did we hear] from them. ¦ not until 打头，用 did we hear。
+> 正式信里强调：我们不仅按时交货，价格还降了百分之五。 | Not only did we deliver on time, but we also cut the price by five percent.
+
+# g46 | C1 | clause | 不说 if 的如果 | 省掉 if，助动词提前
+= 正式的信里常省掉 if，把 should、had、were 提到最前面。
+= if 和倒装只能留一个。
+/ Should you + 原形　|　Had + 主语 + 过去分词　|　Were + 主语 + to do
++ Should you have any questions, please let me know. ¦ 如有疑问，请告诉我。
++ Had we known earlier, we would have acted. ¦ 早知道的话，我们就动手了。
++ Were the price to rise, demand would fall. ¦ 价格一旦上涨，需求就会下降。
+- If should you have any questions… → Should you have any questions… ¦ 有了倒装，就不要 if。
+- Had we knew earlier… → Had we known earlier… ¦ had 后面用过去分词。
+? ___ you need more samples, just tell us. | Should | Would | If should ¦ should 提前，代替 if。
+? ___ it not been for your help, we would have failed. | Had | If | Has ¦ 当初要不是，用 had。
+? ___ I in your position, I would accept. | Were | Was | Am ¦ 假设，用 were。
+~ Should/you/have/any/questions,/please/let/me/know ¦ 如有疑问，请告诉我。
+~ Had/we/known/earlier,/we/would/have/acted ¦ 早知道的话，我们就动手了。
+× Had they [arrive>arrived] on time, we would have started. ¦ had 后面用过去分词。
+× [If should>Should] the goods be damaged, please contact us within seven days. ¦ if 和倒装只留一个。
+> 邮件结尾：如需更改订单，请在周三前通知我们。 | Should you need to change the order, please let us know by Wednesday.
+
+# g47 | C1 | discourse | 话别说死 | 加一层软垫，意思不变
+= 直译的中文容易显得冲。用 seem、might、a little、I'm not sure 垫一层，对方好接。
+= 反对时先认一句，再转：I see your point, but…
+/ It seems (that) …　|　I'm not sure …　|　a little + 比较级 + than we'd hoped
++ It seems there may have been a misunderstanding. ¦ 看来可能有些误会。
++ The price is a little higher than we'd hoped. ¦ 价格比我们想的高了一点。
++ I see your point, but I'd be inclined to wait. ¦ 我懂您的意思，不过我倾向于再等等。
+- You are wrong. → I'm not sure that's quite right. ¦ 直说像在吵架。
+- Your price is too high. → The price is a little higher than we'd hoped. ¦ 说自己没想到，不说对方太贵。
+? 对方算错了账，怎么说合适？ ___ | There seems to be a small error in the total. | You made a mistake. | Your total is wrong. ¦ 指着数字说，不指着人说。
+? I ___ disagree with that. | would tend to | am tend to | tending to ¦ would tend to 是“我倾向于”。
+? We were ___ hoping for a shorter lead time. | rather | very much too | too ¦ rather 垫一层。
+~ It/seems/there/may/have/been/a/misunderstanding ¦ 看来可能有些误会。
+~ The/price/is/a/little/higher/than/we'd/hoped ¦ 价格比我们想的高了一点。
+× It [seems to>seems] that the file is missing. ¦ 后面接 that，不要 to。
+× I'm afraid [about we>we] can't accept that. ¦ I'm afraid 直接接句子，中间不放介词。
+> 委婉回绝：恐怕这个价我们做不了，但可以谈谈数量。 | I'm afraid we can't match that price, but we could talk about the quantity.
+
+# g48 | C1 | discourse | 旧的在前，新的在后 | 让下一句接住上一句的尾巴
+= 一句话先说对方已经知道的，再说新的。下一句从新的那头接起，读着就顺。
+= 把动词变成名词，能把上一句整件事接过来：prices fell → This fall…
+/ 旧信息 → 新信息　|　动词 → 名词当主语
++ The delay was caused by a shortage of parts. This shortage may last until March. ¦ 延误是因为缺零件，这种短缺可能到三月。
++ We tested three fabrics. The results of these tests are attached. ¦ 我们测了三种面料，结果见附件。
++ This is a problem our factory can solve. ¦ 这个问题我们厂能解决。
+- This problem, our factory we can solve it. → This is a problem our factory can solve. ¦ 中文先抛话题，英文要把话题接进句子。
+- They decided to move. They decided it quickly. → They decided to move. The decision was made quickly. ¦ 用名词 decision 接住上一句。
+? The company expanded fast. This ___ created new problems. | expansion | expand | expanding of ¦ 用名词接住 expanded。
+? Two suppliers replied. ___ offered a sample. | Both | Either | They both of ¦ 两家都，用 both。
+? Sales fell in May. The ___ was caused by bad weather. | drop | dropping | dropped ¦ 用名词接住 fell。
+~ This/is/a/problem/our/factory/can/solve ¦ 这个问题我们厂能解决。
+~ The/delay/was/caused/by/a/shortage/of/parts ¦ 延误是因为缺零件。
+× They refused our offer. This [refuse>refusal] was a surprise. ¦ this 后面用名词 refusal。
+× We changed the design. The [changing>change] saved two days. ¦ 用名词 change 接住。
+> 汇报两句：我们改了包装。这一改动省了百分之八的运费。 | We changed the packaging. This change cut shipping costs by eight percent.

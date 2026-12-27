@@ -1,0 +1,3 @@
+<template name="score">
+  <view class="score"><text class="score__k">{{label}}</text><text class="score__v">{{value}}</text></view>
+</template>

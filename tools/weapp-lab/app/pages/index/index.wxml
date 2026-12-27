@@ -1,0 +1,20 @@
+<import src="/templates/score.wxml" />
+<view class="page">
+  <view class="mast"><text class="mast__t">活字报</text><text class="mast__s">THE TYPE GAZETTE</text></view>
+  <view class="rule"></view>
+  <view class="scores">
+    <template is="score" data="{{label: '最快', value: best ? best + ' 手' : '—'}}" />
+    <template is="score" data="{{label: '局数', value: rounds}}" />
+  </view>
+  <view wx:if="{{rounds === 0}}" id="first" class="note">头一回上机，先排一版。</view>
+  <view wx:elif="{{rounds < 3}}" id="few" class="note">手还生，再排两版。</view>
+  <view wx:else id="many" class="note">熟手了。</view>
+  <view class="list">
+    <view wx:for="{{words}}" wx:for-item="w" wx:key="en" class="row" data-en="{{w.en}}" bindtap="onRow">
+      <text class="row__i">{{index + 1}}</text><text class="row__en">{{w.en}}</text><text class="row__zh">{{w.zh}}</text>
+    </view>
+  </view>
+  <view class="note" id="picked">{{picked ? '刚点了 ' + picked : '点一行试试'}}</view>
+  <button id="start" class="btn" type="default" bindtap="goTable">开排</button>
+  <navigator id="speak" url="/lesson/pages/speak/speak" class="link">去练开口（分包页）</navigator>
+</view>

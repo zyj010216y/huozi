@@ -1,0 +1,20 @@
+{
+  "name": "huozi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "活字报 The Movable Type：用词根词性排字学英语",
+  "license": "MIT",
+  "scripts": {
+    "content": "node tools/content/02_build_words.mjs && node tools/content/03_pack.mjs",
+    "dev": "node tools/build-web.mjs --serve",
+    "build": "node tools/build-web.mjs",
+    "weapp": "node tools/build-weapp.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "preact": "^11.3.0",
+    "ts-fsrs": "^6.0.1"
+  }
+}

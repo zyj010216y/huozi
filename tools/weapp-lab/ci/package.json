@@ -1,0 +1,6 @@
+{
+  "name": "weapp-official-check",
+  "private": true,
+  "description": "用微信官方编译器离线查语法。单独放一个目录，因为它的依赖又大又旧，不要和正式代码装在一起。",
+  "dependencies": { "miniprogram-ci": "2.1.31" }
+}

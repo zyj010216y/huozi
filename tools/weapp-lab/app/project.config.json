@@ -1,0 +1,9 @@
+{
+  "description": "活字报 · 本地渲染实验用的小样，不是正式项目",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "weapp-lab",
+  "libVersion": "latest",
+  "setting": { "es6": false, "enhance": false, "urlCheck": true, "minified": true, "minifyWXSS": true, "minifyWXML": true, "postcss": true }
+}

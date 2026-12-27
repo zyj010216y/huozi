@@ -1,0 +1,24 @@
+node_modules/
+.venv/
+.DS_Store
+*.log
+*.pid
+
+# 构建出来的东西
+dist/
+dist-weapp/
+dist-weapp-ai/
+
+# 原料：体积大，或者许可要求回原处去拿。取法见 docs/01-内容怎么生成.md
+content/raw/
+content/build/
+content/audio/
+content/accents/clips/
+content/accents-sample/
+design/fonts-src/
+*.onnx
+*.bin
+
+# 小程序实验台出的图、设计稿
+tools/weapp-lab/shots/
+design/specimen/

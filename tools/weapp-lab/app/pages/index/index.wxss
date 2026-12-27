@@ -1,0 +1,14 @@
+.page { padding: 32rpx 36rpx 60rpx; }
+.mast { text-align: center; padding: 12rpx 0 18rpx; }
+.mast__t { display: block; font-size: 96rpx; font-weight: 900; letter-spacing: 18rpx; line-height: 1.1; }
+.mast__s { display: block; font-size: 22rpx; letter-spacing: 8rpx; }
+.scores { display: flex; justify-content: space-around; padding: 24rpx 0; }
+.score { text-align: center; }
+.score__k { display: block; font-size: 24rpx; opacity: .7; }
+.score__v { display: block; font-size: 48rpx; font-weight: 800; }
+.note { padding: 18rpx 0; color: #b3261e; }
+.row { display: flex; align-items: center; border-bottom: 2rpx solid rgba(29,26,22,.25); height: 88rpx; }
+.row__i { width: 60rpx; opacity: .5; }
+.row__en { flex: 1; font-weight: 700; font-size: 34rpx; }
+.btn { margin-top: 30rpx; background: #1d1a16; color: #f8f1df; border-radius: 6rpx; }
+.link { display: block; text-align: center; padding: 26rpx; text-decoration: underline; }

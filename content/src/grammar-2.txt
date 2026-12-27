@@ -1,0 +1,217 @@
+# g25 | B1 | pos | 换个词尾换个位 | 后缀决定它坐哪个位子
+= 名词的位子要名词，形容词的位子要形容词。换位子，就换后缀。
+= -tion、-ment、-ness 做名词；-ful、-ous、-al、-able 做形容词；-ly 多半做副词。
+/ 动词 + -tion / -ment → 名词　|　名词 + -ful / -ous → 形容词
++ The product was a success, and the launch was successful. ¦ 产品成功了，发布也很成功。
++ We reached an agreement after a long discussion. ¦ 谈了很久，我们达成了协议。
++ She handled it professionally. ¦ 她处理得很专业。
+- The launch was very success. → The launch was very successful. ¦ very 后面坐形容词，要换成 -ful。
+- We need your confirm. → We need your confirmation. ¦ your 后面坐名词，confirm 要加 -ation。
+? Thank you for your quick ___. | decision | decide | decisive ¦ quick 后面坐名词。
+? This is a very ___ area at night. | dangerous | danger | dangerously ¦ area 前面坐形容词。
+? Sales have grown ___ this year. | significantly | significant | significance ¦ 说增长得怎么样，用副词。
+~ We/reached/an/agreement/after/a/long/discussion ¦ 谈了很久，我们达成了协议。
+~ She/handled/it/professionally ¦ 她处理得很专业。
+× The quality of the [equip>equipment] is excellent. ¦ the 后面坐名词，加 -ment。
+× It was a [success>successful] meeting. ¦ meeting 前面坐形容词。
+> 评价一次合作：合作很顺利，他们非常专业。 | The cooperation went smoothly. They were very professional.
+
+# g26 | B1 | slot | 介词跟着词走 | 整个记，别单个翻
+= 介词由前面那个词说了算：good at、depend on、responsible for、married to。
+= discuss、enter、contact、marry 后面直接跟人或事，不要介词。
+/ 动词或形容词 + 固定介词 + 名词 / -ing
++ We're good at solving problems like this. ¦ 这类问题我们擅长。
++ It depends on the quantity. ¦ 要看数量。
++ Who is responsible for shipping? ¦ 谁负责发货？
+- Let's discuss about the price. → Let's discuss the price. ¦ discuss 自带“关于”，不要 about。
+- She is married with a doctor. → She is married to a doctor. ¦ 和谁结婚，用 to。
+? I'm not very good ___ remembering names. | at | in | on ¦ good at。
+? The price depends ___ the material. | on | of | from ¦ depend on。
+? Please ___ if you have questions. | contact us | contact with us | contact to us ¦ contact 直接跟人。
+~ It/depends/on/the/quantity ¦ 要看数量。
+~ Who/is/responsible/for/shipping ¦ 谁负责发货？
+× We [discussed about>discussed] the delivery date. ¦ discuss 后面不要 about。
+× I'm interested [on>in] your new collection. ¦ interested in。
+> 客户问价，你说：要看数量和材料。 | It depends on the quantity and the material.
+
+# g27 | B1 | slot | 短语动词：it 放中间 | 代词只能夹在里头
+= fill in、pick up、turn off 这类词能拆开。东西是名词，放中间放后面都行。
+= 东西是 it、them、him 这种代词，只能放中间：fill it in。
+/ 动词 + 代词 + 小词　|　动词 + 小词 + 名词
++ Please fill in the form, then hand it in. ¦ 请填表，然后交上来。
++ I'll pick you up at eight. ¦ 我八点来接你。
++ Can you turn the music down? ¦ 能把音乐关小点吗？
+- Please fill in it. → Please fill it in. ¦ it 只能放中间。
+- I'll pick up you. → I'll pick you up. ¦ you 也是代词，放中间。
+? The heater is still on. Can you ___? | turn it off | turn off it | off turn it ¦ it 夹在中间。
+? We had to ___ the meeting because of the storm. | put off | put it off | put on ¦ 名词放后面就行；put off 是推迟。
+? Your shoes are dirty. Please ___. | take them off | take off them | take them up ¦ them 夹在中间。
+~ I'll/pick/you/up/at eight ¦ 我八点来接你。
+~ Please/fill/it/in/and/send/it/back ¦ 请填好寄回来。
+× These are the wrong labels. We need to [take off them>take them off]. ¦ them 放中间。
+× I found a mistake, so I [crossed out it>crossed it out]. ¦ it 放中间。
+> 约司机：明天早上六点来酒店接我们。 | Please pick us up at the hotel at six tomorrow morning.
+
+# g28 | B1 | slot | 感兴趣和有意思 | 人用 -ed，事用 -ing
+= 说人的感受，用 -ed：I'm interested。说这东西让人有什么感受，用 -ing：It's interesting。
+= 说错了会很怪：I'm boring 是“我这人很无聊”。
+/ 人 + be + -ed　|　事物 + be + -ing
++ I'm interested in history. ¦ 我对历史感兴趣。
++ It's a really interesting subject. ¦ 这门课真有意思。
++ We were surprised by the result. ¦ 结果让我们很意外。
+- I am very interesting in it. → I am very interested in it. ¦ 感受在人身上，用 -ed。
+- I'm boring. → I'm bored. ¦ 前一句说的是“我这人没劲”。
+? The film was so ___ that I fell asleep. | boring | bored | bore ¦ 说电影，用 -ing。
+? I was ___ when I heard the news. | shocked | shocking | shock ¦ 说人的感受，用 -ed。
+? It was a very ___ day. | tiring | tired | tire ¦ 说这一天，用 -ing。
+~ We/were/surprised/by/the/result ¦ 结果让我们很意外。
+~ It's/a/really/interesting/subject ¦ 这门课真有意思。
+× The instructions are [confused>confusing]. ¦ 说明书让人糊涂，用 -ing。
+× Are you [exciting>excited] about the trip? ¦ 人的感受，用 -ed。
+> 评价一场展会：展会很累人，但是新款让我们很兴奋。 | The fair was tiring, but we were excited about the new designs.
+
+# g29 | B1 | pattern | 让他做、叫他做 | make、let 不加 to，ask、tell 要加
+= make、let 后面直接跟动词：Let me check。
+= ask、tell、want、help、allow 后面跟人，再跟 to do（help 的 to 能省）。
+= suggest、recommend 不走这条路：He suggested that I go。
+/ make / let + 人 + 原形　|　ask / tell / want + 人 + to do
++ The client asked us to change the label. ¦ 客户让我们改标签。
++ Let me check with my manager. ¦ 我问问经理。
++ I want you to see this. ¦ 我想让你看看这个。
+- He made me to wait. → He made me wait. ¦ make 后面不加 to。
+- He suggested me to go. → He suggested that I go. ¦ suggest 后面不能“人 + to do”。
+? My boss told me ___ earlier. | to come | come | coming ¦ tell 人 to do。
+? Don't let the children ___ near the road. | play | to play | playing ¦ let 不加 to。
+? She recommended ___ the fish. | trying | me to try | to try me ¦ recommend 接 -ing。
+~ The/client/asked/us/to/change/the/label ¦ 客户让我们改标签。
+~ Let/me/check/with/my/manager ¦ 我问问经理。
+× Could you ask him [call>to call] me back? ¦ ask 人 to do。
+× They made us [to pay>pay] in advance. ¦ make 后面不加 to。
+> 转告同事：客户让我们下周之前把样品寄过去。 | The client asked us to send the samples before next week.
+
+# g30 | B1 | pattern | 被 | be + 过去分词，中文不说也得加
+= 东西是承受动作的那一方，用 be done：The goods were shipped。
+= 中文常常不写“被”：“货发了”。英文不能漏 be。happen、arrive、appear 自己会发生，不用被动。
+/ be + 过去分词 (+ by 谁)
++ The goods were shipped on Monday. ¦ 货周一发出去了。
++ This model is made in Portugal. ¦ 这款是葡萄牙产的。
++ The invoice hasn't been paid yet. ¦ 发票还没付。
+- The goods have shipped. → The goods have been shipped. ¦ 货不会自己发，要 been。
+- The accident was happened yesterday. → The accident happened yesterday. ¦ happen 没有被动。
+? The meeting ___ to Thursday. | was moved | moved | was moving ¦ 会不会自己挪，用被动。
+? English ___ in many countries. | is spoken | speaks | is speaking ¦ 语言被人说。
+? What ___ to your hand? | happened | was happened | is happened ¦ happen 不用被动。
+~ The/goods/were/shipped/on Monday ¦ 货周一发出去了。
+~ The/invoice/hasn't/been/paid/yet ¦ 发票还没付。
+× The samples will [send>be sent] tomorrow. ¦ 样品是被寄的，will be sent。
+× Your order [was arrived>arrived] this morning. ¦ arrive 不用被动。
+> 告诉客户：您的货已经付过款，明天寄出。 | Your order has been paid for and will be sent out tomorrow.
+
+# g31 | B1 | tense | 到现在，还是那时候 | 看话里有没有过去的钟点
+= 从过去一直到现在，用 have done，配 for 一段、since 一点。
+= 有明确的过去时间，用过去式：I moved here in 2023。
+= 强调一直在做、刚停手，用 have been doing。
+/ have done + for / since　|　did + 过去时间
++ I've lived here for three years. ¦ 我在这儿住了三年了。
++ I moved here in 2023. ¦ 我是 2023 年搬来的。
++ We've been waiting since nine. ¦ 我们从九点等到现在。
+- I have graduated in 2019. → I graduated in 2019. ¦ 有年份，用过去式。
+- I live here for three years. → I've lived here for three years. ¦ 住到现在，用 have lived。
+? She ___ for this company since 2020. | has worked | works | worked ¦ since 说的是到现在。
+? When ___ the contract? | did you sign | have you signed | do you signed ¦ 问“什么时候”，用过去式。
+? I ___ English for two hours. My head hurts! | 've been studying | study | am studying ¦ 一直在学，刚停。
+~ We've/been/waiting/since/nine ¦ 我们从九点等到现在。
+~ I've/lived/here/for/three/years ¦ 我在这儿住了三年了。
+× We [have met>met] at a trade fair last spring. ¦ last spring 是过去的时间。
+× I [know>have known] him for ten years. ¦ 认识到现在，用 have known。
+> 介绍公司：我们做这行十五年了，2010 年开的厂。 | We've been in this business for fifteen years. We opened the factory in 2010.
+
+# g32 | B1 | tense | 讲故事 | 背景、经过、更早的事，各用各的
+= 背景用 was doing，一件件的经过用过去式，更早发生的用 had done。
+= 以前常做、现在不做了，用 used to。
+/ was / were + -ing　|　did　|　had + 过去分词
++ I was packing when they called. ¦ 他们来电话时我正在打包。
++ The truck had already left. ¦ 货车早就开走了。
++ I used to live near the sea. ¦ 我以前住在海边。
+- When we arrived, the truck already left. → When we arrived, the truck had already left. ¦ 车开走在前，用 had left。
+- I use to smoke. → I used to smoke. ¦ 说从前，要用 used。
+? I ___ dinner when the lights went out. | was cooking | cooked | had cooked ¦ 做饭是背景。
+? She was upset because she ___ her wallet. | had lost | loses | was losing ¦ 丢在前，难过在后。
+? There ___ a cinema here, but it closed. | used to be | was used | is used to be ¦ 以前有，现在没了。
+~ When/we/arrived,/the/truck/had/already/left ¦ 我们到的时候，货车已经开走了。
+~ I/was/packing/when/they/called ¦ 他们来电话时我正在打包。
+× While I [walked>was walking] home, it started to rain. ¦ 走路是背景，用 was walking。
+× I didn't recognise him because he [changed>had changed] so much. ¦ 变样在前，用 had changed。
+> 讲件倒霉事：我到机场的时候，才发现护照忘在家里了。 | When I got to the airport, I realised I had left my passport at home.
+
+# g33 | B1 | tense | 我猜 | 拿不准用 may，很有把握用 must
+= 可能：may、might、could。八九不离十：must。不可能：can't。
+= maybe 放句首；may be 是两个词，放在主语后面。
+/ may / might / must / can't + 原形
++ He may be in a meeting. ¦ 他可能在开会。
++ There must be a mistake. ¦ 肯定哪儿弄错了。
++ That can't be right. ¦ 那不可能对。
+- He maybe is in a meeting. → He may be in a meeting. ¦ maybe 放句首，放中间用 may be。
+- He must not be at home.（想说不可能） → He can't be at home. ¦ 推测不可能，用 can't。
+? She's not answering. She ___ be asleep. | might | can | must to ¦ 拿不准，用 might。
+? You've worked all day. You ___ be tired. | must | can't | may to ¦ 很有把握，用 must。
+? That ___ be Tom. He's in Japan. | can't | mustn't | may ¦ 不可能，用 can't。
+~ There/must/be/a/mistake ¦ 肯定哪儿弄错了。
+~ He/may/be/in/a/meeting ¦ 他可能在开会。
+× He [maybe>may be] on the next train. ¦ maybe 放句首；放中间要拆成两个词 may be。
+× It's midnight. The shop [mustn't>can't] be open. ¦ 推测不可能，用 can't。
+> 包裹没到，你猜：可能卡在海关了。 | It might be stuck at customs.
+
+# g34 | B1 | clause | 什么样的人和东西 | “的”放在后面说
+= 中文“昨天打电话来的那位”，英文先说那位，再用 who 补：the man who called yesterday。
+= 人用 who，东西用 which，that 都行。它当宾语时能省，后面别再补 it。
+/ 名词 + who / which / that + 缺一块的句子
++ The man who called yesterday is our agent. ¦ 昨天打电话来的那位是我们的代理。
++ This is the bag I bought in Rome. ¦ 这是我在罗马买的包。
++ Do you have anything that is cheaper? ¦ 有没有便宜点的？
+- The man called yesterday is our agent. → The man who called yesterday is our agent. ¦ 那位自己打的电话，who 当主语，不能省。
+- the bag that I bought it → the bag that I bought ¦ that 已经是那个包了，别再说 it。
+? The woman ___ runs this café is my aunt. | who | which | 不用加 ¦ 人，而且当主语，用 who。
+? The hotel ___ was great. | we stayed in | we stayed in it | which we stayed it ¦ 别再补 it。
+? I need a phone ___ takes good photos. | that | who | it ¦ 东西，当主语，用 that。
+~ This/is/the/bag/I/bought/in Rome ¦ 这是我在罗马买的包。
+~ The/man/who/called/yesterday/is/our/agent ¦ 昨天打电话来的那位是我们的代理。
+× The samples that you sent [them last week>last week] look great. ¦ that 已经是样品了，不要 them。
+× I know a restaurant [opens>that opens] until two. ¦ 餐厅当主语，that 不能省。
+> 找人：请问昨天跟我谈的那位女士在吗？ | Is the woman who I spoke to yesterday here?
+
+# g35 | B1 | clause | 问句装进句子里 | 装进去，词序就变回来
+= Do you know 后面的问句，要变回平常的次序：where the room is，不是 where is the room。
+= 没有疑问词，用 if 接。转述过去的话，时态往回退一步：He said he was busy。
+/ Do you know + 疑问词 + 主语 + 动词
++ Do you know where the meeting room is? ¦ 你知道会议室在哪儿吗？
++ Could you tell me how much it costs? ¦ 能告诉我多少钱吗？
++ I don't think he's right. ¦ 我觉得他不对。
+- Do you know where is the meeting room? → Do you know where the meeting room is? ¦ 前面已经在问了，后面不用再倒。
+- I think he isn't right. → I don't think he's right. ¦ 英文习惯把 not 提前。
+? Can you tell me what time ___? | it starts | does it start | starts it ¦ 装进句子里，不要 does。
+? I'm not sure ___ he's coming. | if | that if | what ¦ 是不是，用 if。
+? She said she ___ call me back. | would | will | can ¦ 转述过去的话，will 变 would。
+~ Could/you/tell/me/how/much/it/costs ¦ 能告诉我多少钱吗？
+~ I/don't/think/he's/right ¦ 我觉得他不对。
+× Do you know when [does the shop close>the shop closes]? ¦ 变回平常的次序。
+× I'd like to know what [is the price>the price is]. ¦ 主语在前，is 在后。
+> 前台问路：请问电梯在哪儿？用 Could you tell me 开头。 | Could you tell me where the lift is?
+
+# g36 | B1 | clause | 要是……就好了 | 不是真的，动词往回退一步
+= 眼下不是真的，用过去式来说：If I were you。结果那半句用 would。
+= 但愿现在不是这样，用 I wish 加过去式。
+/ If + 过去式, 主语 + would + 原形
++ If I were you, I'd ask for a discount. ¦ 我要是你，就要个折扣。
++ I wish I had more time. ¦ 我要是时间再多点就好了。
++ What would you do if you lost your job? ¦ 你要是丢了工作怎么办？
+- If I am you, I will ask for a discount. → If I were you, I'd ask for a discount. ¦ 我不可能是你，用 were 和 would。
+- I wish I can come. → I wish I could come. ¦ 来不了，用 could。
+? If I ___ more money, I'd travel more. | had | have | will have ¦ 其实没有，用过去式。
+? I wish it ___ so hot. | weren't | isn't | won't be ¦ 其实很热，用过去式。
+? If you lived closer, we ___ meet more often. | could | can | will ¦ 结果也是假的，用 could。
+~ If/I/were/you,/I'd/ask/for/a/discount ¦ 我要是你，就要个折扣。
+~ I/wish/I/had/more/time ¦ 我要是时间再多点就好了。
+× If we had a bigger team, we [will finish>would finish] sooner. ¦ 假设的结果，用 would。
+× I wish I [know>knew] the answer. ¦ 其实不知道，用 knew。
+> 给朋友出主意：我要是你，就先问清楚交货时间。 | If I were you, I'd ask about the delivery time first.

@@ -1,0 +1,436 @@
+# 格式：# 编号 | 级 | 类 | 课名 | 一句话
+# = 规矩   / 版式   + 例句 ¦ 中文   - 错 → 对 ¦ 为什么
+# ? 挖空 | 对 | 错 | 错 ¦ 讲解   ~ 排句 ¦ 中文   × 勘误，[错>对] ¦ 讲解   > 中文 | 参考说法
+
+# g01 | A1 | pos | 数得清的加 s | 名词分两堆：能数的，不能数的
+= 能一个一个数的东西，多于一个就加 -s：two books。
+= 水、钱、建议、家具不能一个一个数，永远不加 s，用 some 或 a cup of 来量。
+/ 数词 + 名词-s　|　some + 不可数名词
++ I bought two books and some water. ¦ 我买了两本书和一些水。
++ We need three boxes. ¦ 我们要三个箱子。
++ Can I have some advice? ¦ 能给我点建议吗？
+- I bought two book. → I bought two books. ¦ 中文的名词不变形，数量全靠“两本”，所以 s 最容易丢。
+- She gave me an advice. → She gave me some advice. ¦ advice 数不了，前面不能放 an。
+? I have two ___. | brothers | brother | brotheres ¦ 两个，加 s。
+? Can I have some ___? | water | waters | a water ¦ 水不能数，前面有 some 就够了。
+? There are five ___ in the room. | people | peoples | person ¦ person 的复数是 people，不加 s。
+~ We/need/three/boxes ¦ 我们要三个箱子。
+~ I/have/some/good/news ¦ 我有些好消息。
+× She has two [childs>children]. ¦ child 的复数是 children，得单独记。
+× We need some new [furnitures>furniture]. ¦ furniture 是一整类东西，不加 s。
+> 你在咖啡店，要两杯咖啡和一些水。 | Two coffees and some water, please.
+
+# g02 | A1 | pos | 我、我的、我（宾语） | 代词看它站在哪儿
+= 站在动词前面，用 I、he、she、we、they。
+= 站在动词或介词后面，用 me、him、her、us、them。后面跟着东西，用 my、his、her、our、their。
+/ 主格 + 动词 + 宾格　|　所有格 + 名词
++ She called me about her order. ¦ 她打电话跟我说她的订单。
++ They like our design. ¦ 他们喜欢我们的设计。
++ I sent him a photo. ¦ 我给他发了张照片。
+- My sister is a nurse. He works at night. → My sister is a nurse. She works at night. ¦ 口语里“他、她”同音，说快了就混。姐姐是 she。
+- Me and Tom is friend. → Tom and I are friends. ¦ 站在动词前面，要用 I，“我”放在别人后面。
+? This is my brother. ___ lives in Paris. | He | She | Him ¦ 哥哥是 he，站在动词前面。
+? Can you help ___? | us | we | our ¦ 在动词 help 后面，用宾格 us。
+? Is this ___ bag? | your | you | yours ¦ 后面跟着 bag，用 your。
+~ She/called/me/about/her/order ¦ 她打电话跟我说她的订单。
+~ They/like/our/new/office ¦ 他们喜欢我们的新办公室。
+× My mother is a doctor. [He>She] works in a hospital. ¦ 妈妈是 she。
+× Please give [they>them] the key. ¦ 在 give 后面，用 them。
+> 告诉别人：我姐姐在伦敦工作，我很想她。 | My sister works in London. I miss her a lot.
+
+# g03 | A1 | pos | a 还是 the | 头一回提用 a，彼此都知道用 the
+= 说一个、随便哪一个，用 a；元音开头的音前面用 an。
+= 双方都知道是哪一个，用 the。说职业要带 a：She is a teacher。
+= 泛指一类东西的复数，什么都不用加：I like dogs。
+/ a / an / the / 不加 + 名词
++ She is a teacher at the school near my home. ¦ 她是我家附近那所学校的老师。
++ I bought a shirt. The shirt is blue. ¦ 我买了件衬衫。那件衬衫是蓝的。
++ I like dogs. ¦ 我喜欢狗。
+- She is teacher. → She is a teacher. ¦ 中文没有冠词，说职业时最容易整个漏掉。
+- I am student. → I am a student. ¦ 一个学生，要有 a。
+? He is ___ engineer. | an | a | 不用加 ¦ engineer 以元音开头，用 an。
+? Can you close ___ door? | the | a | an ¦ 说的就是眼前那扇门，彼此都知道。
+? I like ___ coffee. | 不用加 | a | an ¦ 泛指咖啡这种东西，不加。
+~ She/is/a/teacher ¦ 她是老师。
+~ The/bank/is/near/the/station ¦ 银行在车站附近。
+× My father is [doctor>a doctor]. ¦ 说职业，前面要有 a。
+× I live in a small flat. [A>The] flat is very quiet. ¦ 第二回提到同一套房，用 the。
+> 介绍你的工作和公司：我是设计师，公司在机场附近。 | I'm a designer. The company is near the airport.
+
+# g04 | A1 | pos | 要 be，还是要动词 | 一句话只要一个当家的
+= 说“是什么、怎么样”，用 am、is、are：I am busy。
+= 说“做什么”，直接用动词：I agree。两个不能一起上。
+/ 主语 + be + 身份或样子　|　主语 + 动词
++ I am busy today. ¦ 我今天很忙。
++ I agree with you. ¦ 我同意你。
++ These shoes are too small. ¦ 这双鞋太小了。
+- She very busy. → She is very busy. ¦ 中文“她很忙”没有“是”，英文得补上 is。
+- I am agree with you. → I agree with you. ¦ agree 自己就是动词，前面不能再放 am。
+? The room ___ very clean. | is | are | 不用加 ¦ 说房间怎么样，要 is。
+? I ___ with your idea. | agree | am agree | agreeing ¦ agree 已经是动词了。
+? They ___ from China. | are | is | be ¦ they 配 are。
+~ I/am/very/hungry ¦ 我很饿。
+~ These/shoes/are/too/small ¦ 这双鞋太小了。
+× I [am like>like] this color. ¦ like 是动词，不要 am。
+× The train [late>is late] today. ¦ 说火车怎么样，要补 is。
+> 你迟到了，跟同事说：对不起，我迟到了，路上很堵。 | Sorry, I'm late. The traffic is terrible.
+
+# g05 | A1 | slot | 名词前面排队 | 谁的 → 什么样 → 什么东西
+= 名词前面的位置有顺序：先说哪一个，再说什么样，最后是东西。
+= “哪一个”那个位子只坐得下一个词：my、this、the、a 不能挤在一起。
+/ 限定词 + 形容词 + 名词
++ I like this small blue bag. ¦ 我喜欢这个蓝色小包。
++ She has a beautiful old house. ¦ 她有一座漂亮的老房子。
++ A friend of mine works there. ¦ 我一个朋友在那儿上班。
+- the my new phone → my new phone ¦ the 和 my 抢一个位子，只能留一个。
+- a car red → a red car ¦ 颜色站在东西前面。
+? I love your ___. | new red dress | red dress new | dress new red ¦ 形容词都在名词前，新旧在颜色前。
+? ___ is very kind. | My boss | The my boss | My the boss ¦ 限定词只坐一个。
+? He is ___. | a friend of mine | my a friend | a my friend ¦ 要说“我的一个朋友”，绕到后面去。
+~ I/like/this/small/blue/bag ¦ 我喜欢这个蓝色小包。
+~ She/has/a/beautiful/old/house ¦ 她有一座漂亮的老房子。
+× [The my>My] office is on the third floor. ¦ the 和 my 只能留一个。
+× We want a [table big>big table]. ¦ big 站到 table 前面。
+> 在店里问：有没有大一点的黑色包？ | Do you have a bigger black bag?
+
+# g06 | A1 | slot | 在哪儿、什么时候 | 地点时间放句尾，小点用 at
+= 中文“我在家吃饭”，英文把“在家”挪到最后：I have dinner at home。先地点，后时间。
+= at 指一个点（at six、at the door），on 指某一天或表面（on Monday），in 指里面或一段（in May、in the box）。
+/ 主语 + 动词 + 东西 + 地点 + 时间
++ I have a meeting at the office on Monday. ¦ 我周一在办公室有个会。
++ We open at nine in the morning. ¦ 我们早上九点开门。
++ The keys are on the table. ¦ 钥匙在桌上。
+- I at home have dinner. → I have dinner at home. ¦ 地点别照中文放在动词前面。
+- in Monday → on Monday ¦ 某一天用 on。
+? The meeting is ___ Friday. | on | in | at ¦ 某一天，on。
+? I usually get up ___ seven. | at | on | in ¦ 几点钟是一个点，at。
+? My birthday is ___ May. | in | on | at ¦ 一个月是一段，in。
+~ I/have/dinner/at home/every day ¦ 我每天在家吃晚饭。
+~ We/open/at nine/in the morning ¦ 我们早上九点开门。
+× Let's meet [in>at] six o'clock. ¦ 几点用 at。
+× I [at the office work>work at the office] on Saturdays. ¦ 先说动作，再说地点。
+> 约人：周五晚上七点，在酒店门口见。 | Let's meet at the hotel at seven on Friday evening.
+
+# g07 | A1 | pattern | 谁、做、什么 | 三个位子，一个都不能空
+= 英文句子的骨架是三个位子：谁，做，什么。次序不动。
+= 中文能省“我”和“它”，英文得说全：I like it。
+/ 主语 + 动词 + 宾语
++ I like this design. I'll take it. ¦ 我喜欢这款，我要了。
++ My team checks every order. ¦ 我们组每张单都查。
++ She speaks three languages. ¦ 她会说三种语言。
+- This design I like. → I like this design. ¦ 中文能把话题提到最前面，英文别这么说。
+- I like, I buy. → I like it. I'll buy it. ¦ 喜欢什么、买什么，要补一个 it。
+? ___ very much. | I like this song | This song I like | Like I this song ¦ 谁、做、什么，按顺序来。
+? Your coat is nice. Where did you buy ___? | it | 不用加 | him ¦ 买的东西不能省，补 it。
+? ___ is raining. | It | 不用加 | There ¦ 说天气也要有主语，用 it 占位。
+~ My/team/checks/every/order ¦ 我们组每张单都查。
+~ She/speaks/three/languages ¦ 她会说三种语言。
+× [Is>It is] very cold today. ¦ 主语的位子不能空，用 it 占住。
+× This film is great. I really like [very much>it very much]. ¦ like 后面要有东西。
+> 店员问你要不要，你说：我喜欢，要两件。 | I like it. I'll take two.
+
+# g08 | A1 | pattern | 某地有某物 | 用 there is，别用 have
+= “车站附近有家银行”，说的是存在，用 there is。东西多，用 there are。
+= “我有一辆车”，说的是拥有，才用 have。
+/ There is / are + 东西 + 地点
++ There is a bank near the station. ¦ 车站附近有家银行。
++ There are two problems with this order. ¦ 这张单有两个问题。
++ Is there a toilet on this floor? ¦ 这层有洗手间吗？
+- There have a bank near the station. → There is a bank near the station. ¦ 中文一个“有”，英文分两个：存在用 there is。
+- Here has a mistake. → There is a mistake here. ¦ 地方不能“拥有”东西。
+? ___ a café on the corner. | There is | There has | It has ¦ 一家，说存在。
+? ___ any questions? | Are there | Is there | Have there ¦ questions 是复数，用 are。
+? She ___ two children. | has | there is | there are ¦ 说的是拥有，用 has。
+~ There/is/a/bank/near/the/station ¦ 车站附近有家银行。
+~ Is/there/a/toilet/on this floor ¦ 这层有洗手间吗？
+× There [is>are] three people outside. ¦ 三个人，用 are。
+× There [have>are] many shops in this street. ¦ 说存在，用 there are。
+> 问路：这附近有药店吗？ | Is there a pharmacy near here?
+
+# g09 | A1 | pattern | 问和不：请 do 帮忙 | 动词自己不会问，也不会否定
+= 动词要提问或说“不”，得请 do 来：Do you like it? I don't like it.
+= 主语是 he、she、it，用 does，后面的动词变回原样。疑问词站最前面。
+/ 疑问词 + do / does + 主语 + 动词原形
++ Where do you work? ¦ 你在哪儿上班？
++ I don't work on Sundays. ¦ 我周日不上班。
++ Does she speak Chinese? ¦ 她会说中文吗？
+- Where you work? → Where do you work? ¦ 中文提问不挪词，英文要补 do。
+- I no like it. → I don't like it. ¦ “不”不是 no，是 don't。
+? What ___ you do on weekends? | do | are | does ¦ you 配 do。
+? He ___ eat meat. | doesn't | don't | isn't ¦ he 配 doesn't。
+? Does she ___ here? | work | works | working ¦ does 已经带了 s，动词用原样。
+~ Where/do/you/work ¦ 你在哪儿上班？
+~ I/don't/work/on Sundays ¦ 我周日不上班。
+× Does he [likes>like] coffee? ¦ 有 does，动词就变回原样。
+× [How much this costs>How much does this cost]? ¦ 问价钱，要请 does 来帮忙。
+> 在店里问：这个多少钱？你们收现金吗？ | How much does this cost? Do you take cash?
+
+# g10 | A1 | tense | 他做，加 s | he、she、it 后面的动词加 -s
+= 说习惯和事实，用动词原样：I work here。
+= 主语换成 he、she、it 或一个人、一样东西，动词加 -s：She works here。
+/ he / she / it + 动词-s
++ She works from nine to five. ¦ 她朝九晚五。
++ My brother lives in Berlin. ¦ 我弟弟住在柏林。
++ This machine makes a lot of noise. ¦ 这台机器很吵。
+- She work from nine to five. → She works from nine to five. ¦ 这个 s 不影响意思，所以学了很久还会漏。盯住它。
+- He have a car. → He has a car. ¦ have 遇到 he 变成 has。
+? My father ___ tea every morning. | drinks | drink | drinking ¦ 父亲是 he，加 s。
+? The shop ___ at ten. | opens | open | is open at ¦ 一家店是 it，加 s。
+? My parents ___ near me. | live | lives | living ¦ 父母是两个人，不加 s。
+~ She/works/from nine/to five ¦ 她朝九晚五。
+~ My/brother/lives/in/Berlin ¦ 我弟弟住在柏林。
+× My boss [speak>speaks] very fast. ¦ boss 是一个人，加 s。
+× She [study>studies] English at night. ¦ 辅音加 y 结尾，变成 ies。
+> 说说你的一个朋友：他在银行上班，每天七点起床。 | He works in a bank. He gets up at seven every day.
+
+# g11 | A1 | tense | 正在做 | be 和 -ing，两件一起上
+= 正在发生的事，要两件东西：am、is、are，再加动词的 -ing。
+= 约好的近事也能这么说：I'm meeting him tomorrow。
+/ am / is / are + 动词-ing
++ I'm waiting for the bus. ¦ 我在等公交。
++ They are checking the samples now. ¦ 他们正在查样品。
++ What are you looking for? ¦ 你在找什么？
+- I waiting for the bus. → I'm waiting for the bus. ¦ 中文一个“在”就够，英文少了 I'm 就不成句。
+- I am wait. → I am waiting. ¦ 有了 am，后面还要 -ing。
+? She ___ to a customer now. | is talking | talking | is talk ¦ be 和 -ing 都要有。
+? Look! It ___. | is raining | rains | raining ¦ 正在下。
+? I ___ the answer. | know | am knowing | knowing ¦ know 说的是状态，不用 -ing。
+~ I'm/waiting/for/the/bus ¦ 我在等公交。
+~ What/are/you/looking/for ¦ 你在找什么？
+× We [having>are having] lunch now. ¦ 少了 are。
+× He is [sleep>sleeping]. ¦ 有了 is，动词要加 -ing。
+> 有人打电话来，你说：我在开车，等会儿打给你。 | I'm driving. I'll call you back later.
+
+# g12 | A1 | tense | 过去了，动词要变 | 说了昨天，动词也得改
+= 过去的事，动词要变：多数加 -ed，常用的要单独记：go → went，see → saw，buy → bought。
+= 问和否定用 did，后面动词变回原样。
+/ 动词过去式　|　did + 动词原形
++ We visited the factory yesterday. ¦ 我们昨天去看了工厂。
++ I went to Shanghai last week. ¦ 我上周去了上海。
++ Did you see my message? ¦ 你看到我的消息了吗？
+- Yesterday we visit the factory. → Yesterday we visited the factory. ¦ 中文说了“昨天”就够了，英文的动词还要跟着变。
+- I didn't went. → I didn't go. ¦ did 已经是过去了，后面用原样。
+? I ___ him two days ago. | saw | see | seen ¦ two days ago 是过去，see 变 saw。
+? Did you ___ the email? | get | got | getting ¦ 有 did，后面用原样。
+? We ___ at a small hotel last night. | stayed | stay | staying ¦ 昨晚的事，加 -ed。
+~ I/went/to/Shanghai/last week ¦ 我上周去了上海。
+~ Did/you/see/my/message ¦ 你看到我的消息了吗？
+× She [buy>bought] a new phone yesterday. ¦ 昨天的事，buy 变 bought。
+× I didn't [heard>hear] you. ¦ didn't 后面用原样。
+> 朋友问你周末干什么了：我去看了场电影，还见了个老同学。 | I saw a film and met an old classmate.
+
+# g13 | A1 | tense | 能不能 | can 后面跟原样，不加 to
+= can 说能力，也用来请人帮忙：Can you help me?
+= can 不管谁说都一个样，后面的动词用原样，中间不放 to。
+/ can + 动词原形
++ Can you send me a photo? ¦ 你能发张照片给我吗？
++ She can speak a little Spanish. ¦ 她会说一点西班牙语。
++ I can't find my passport. ¦ 我找不到护照了。
+- I can to help you. → I can help you. ¦ can 后面直接跟动词。
+- He cans swim. → He can swim. ¦ can 自己不变形。
+? ___ I sit here? | Can | Do | Am ¦ 问可不可以，用 can。
+? He can ___ very well. | cook | cooks | to cook ¦ can 后面用原样。
+? I ___ hear you. The line is bad. | can't | don't can | no can ¦ can 的否定是 can't。
+~ Can/you/send/me/a/photo ¦ 你能发张照片给我吗？
+~ I/can't/find/my/passport ¦ 我找不到护照了。
+× My daughter can [plays>play] the piano. ¦ can 后面用原样。
+× Can you [to open>open] the window? ¦ 中间不要 to。
+> 请服务员帮忙：你能帮我们拍张照吗？ | Can you take a photo of us, please?
+
+# g14 | A2 | pos | 形容词还是副词 | 说东西用形容词，说动作用副词
+= 说一样东西什么样，用形容词；说一个动作做得怎么样，用副词，多半加 -ly。
+= look、feel、sound、smell、taste 后面说的还是东西，用形容词。good 的副词是 well。
+/ 动词 + 副词　|　look / feel / sound + 形容词
++ The bed feels soft. ¦ 这床很软。
++ She speaks English well. ¦ 她英语说得好。
++ Please drive carefully. ¦ 请小心开车。
+- She speaks English very good. → She speaks English very well. ¦ 中文“好”两边都能用，英文说动作要 well。
+- It looks beautifully. → It looks beautiful. ¦ looks 后面说的是东西，用形容词。
+? This soup smells ___. | good | well | goodly ¦ 说的是汤，用形容词。
+? He answered my question ___. | quickly | quick | quickness ¦ 说的是“回答”这个动作。
+? The music is too ___. | loud | loudly | loudness ¦ is 后面用形容词。
+~ She/speaks/English/very/well ¦ 她英语说得很好。
+~ Please/drive/carefully ¦ 请小心开车。
+× The price sounds [reasonably>reasonable]. ¦ sounds 后面说的是价格，用形容词。
+× They work very [careful>carefully]. ¦ 说怎么干活，用副词。
+> 夸同事：你英语说得真好，听着很自然。 | You speak English really well. It sounds very natural.
+
+# g15 | A2 | pos | 多少 | many 数个数，much 量分量
+= 能数的用 many、a few；不能数的用 much、a little。a lot of 两边都行。
+= 差一个 a，意思反过来：a few 是有几个，few 是几乎没有。
+/ many / a few + 复数　|　much / a little + 不可数
++ We have a few questions but not much time. ¦ 我们有几个问题，但时间不多。
++ How many pieces do you need? ¦ 您要多少件？
++ I only have a little money with me. ¦ 我身上只带了一点钱。
+- We don't have many time. → We don't have much time. ¦ time 在这里不能数，用 much。
+- I have few friends here.（想说有几个） → I have a few friends here. ¦ 少了 a，就成了“几乎没朋友”。
+? How ___ does it cost? | much | many | few ¦ 问价钱，用 much。
+? There are only ___ seats left. | a few | a little | much ¦ 座位能数。
+? Could I have ___ more milk? | a little | a few | many ¦ 牛奶不能数。
+~ How/many/pieces/do/you/need ¦ 您要多少件？
+~ We/don't/have/much/time ¦ 我们时间不多。
+× There isn't [many>much] information on the website. ¦ information 不能数。
+× I have [a little>a few] ideas. ¦ 主意能数，用 a few。
+> 客户问你，你反问：您要多少件，什么时候要？ | How many pieces do you need, and when do you need them?
+
+# g16 | A2 | slot | 比一比 | -er 或 more，二选一，加 than
+= 短词加 -er：cheaper。长词前面放 more：more expensive。两样不能一起上。
+= 跟谁比，用 than 接。最怎么样，用 the -est 或 the most。
+/ A + be + 比较级 + than + B
++ This one is cheaper than the last one. ¦ 这个比上一个便宜。
++ It's the best price we can offer. ¦ 这是我们能给的最低价了。
++ The new system is more reliable. ¦ 新系统更稳。
+- This one is more cheaper. → This one is cheaper. ¦ -er 和 more 只能选一个。
+- This one is cheap than that. → This one is cheaper than that. ¦ 有 than，形容词就要变。
+? My room is ___ than yours. | bigger | more big | big ¦ 短词，双写 g 加 -er。
+? This is the ___ hotel in town. | oldest | older | most old ¦ 最老的，用 -est。
+? The train is ___ than the bus. | more comfortable | comfortabler | most comfortable ¦ 长词用 more。
+~ This/one/is/cheaper/than/the/last/one ¦ 这个比上一个便宜。
+~ It's/the/best/price/we/can/offer ¦ 这是我们能给的最低价了。
+× Today is [more hot>hotter] than yesterday. ¦ hot 是短词，加 -er。
+× She is the [more>most] experienced person here. ¦ 三个以上比，用 most。
+> 砍价：另一家更便宜，质量也差不多。 | The other shop is cheaper, and the quality is about the same.
+
+# g17 | A2 | slot | 接 to do 还是 -ing | 第二个动词换什么形，看第一个
+= want、decide、plan、hope、need 后面接 to do，多半是还没做的事。
+= enjoy、finish、avoid、mind、keep 后面接 -ing。
+/ want + to do　|　enjoy + -ing
++ I want to change the size. ¦ 我想换尺码。
++ I enjoy working here. ¦ 我喜欢在这儿工作。
++ Have you finished packing? ¦ 你打包完了吗？
+- I want change the size. → I want to change the size. ¦ 中文两个动词能直接连着说，英文中间要有 to。
+- I enjoy to work here. → I enjoy working here. ¦ enjoy 后面只接 -ing。
+? We decided ___ earlier. | to leave | leaving | leave ¦ decide 接 to do。
+? Do you mind ___ a few minutes? | waiting | to wait | wait ¦ mind 接 -ing。
+? I hope ___ you again. | to see | seeing | see ¦ hope 接 to do。
+~ I/want/to/change/the/size ¦ 我想换尺码。
+~ Have/you/finished/packing ¦ 你打包完了吗？
+× We plan [visiting>to visit] the factory in May. ¦ plan 接 to do。
+× Please avoid [to call>calling] after ten. ¦ avoid 接 -ing。
+> 跟朋友说：我想学做饭，但是不喜欢洗碗。 | I want to learn to cook, but I don't enjoy washing the dishes.
+
+# g18 | A2 | pattern | 给谁什么 | 人在前，或者东西在前加 to
+= give、send、show、tell 能连着跟两样：先人后物。
+= 东西先说，人前面要加 to。explain、say 不能直接跟人：explain it to me。
+/ send + 人 + 物　|　send + 物 + to + 人
++ Could you send me the price list? ¦ 能把价目表发给我吗？
++ She showed the photos to her boss. ¦ 她把照片给老板看了。
++ Can you explain this to me? ¦ 你能给我讲讲这个吗？
+- Please explain me the problem. → Please explain the problem to me. ¦ explain 后面不能直接跟人。
+- I said him the price. → I told him the price. ¦ say 不直接跟人，tell 才行。
+? He gave ___. | me his card | his card me | to me his card ¦ 先人后物，不加 to。
+? I'll send the photos ___ you tonight. | to | for | 不用加 ¦ 东西在前，人前面加 to。
+? She ___ me the truth. | told | said | spoke ¦ 后面直接跟人，用 tell。
+~ Could/you/send/me/the/price/list ¦ 能把价目表发给我吗？
+~ Can/you/explain/this/to/me ¦ 你能给我讲讲这个吗？
+× He [said>told] me his name. ¦ 直接跟人，用 told。
+× Let me explain [you>to you] the plan. ¦ explain 后面，人前面要有 to。
+> 跟供应商说：请把样品照片发给我。 | Please send me the photos of the samples.
+
+# g19 | A2 | tense | 以后的事 | 临时决定 will，早有打算 going to
+= 当场决定、答应别人，用 will：I'll call you。
+= 早就打算好的，用 be going to。时间地点都约好的，用 be + -ing。
+/ will + 原形　|　be going to + 原形　|　be + -ing
++ I'm meeting the buyer tomorrow. ¦ 我明天见客户。
++ I'll call you after that. ¦ 完了我给你打电话。
++ We're going to open a new shop next year. ¦ 我们打算明年开家新店。
+- I will to call you. → I will call you. ¦ will 后面直接跟动词。
+- I going to meet him. → I'm going to meet him. ¦ going to 前面少了 I'm。
+? The phone is ringing. — I ___ it! | 'll get | 'm going to get | get ¦ 当场决定，用 will。
+? We ___ to move next month. | are going | going | will going ¦ be going to 缺一不可。
+? I ___ the doctor at three today. | 'm seeing | will seeing | going see ¦ 约好了的，用 be + -ing。
+~ I'm/meeting/the/buyer/tomorrow ¦ 我明天见客户。
+~ We're/going/to/open/a/new/shop ¦ 我们打算开家新店。
+× Don't worry, I [will helping>will help] you. ¦ will 后面用原样。
+× They [going>are going] to change the price. ¦ 少了 are。
+> 答应客户：我今天下午把报价发给你。 | I'll send you the quote this afternoon.
+
+# g20 | A2 | tense | 必须、不必、最好 | don't have to 是不必，不是不许
+= must、have to 是必须；should 是最好；mustn't 是不许。
+= don't have to 是“不必”。跟 mustn't 差得很远。
+/ must / should + 原形　|　have to + 原形
++ You don't have to pay today. ¦ 今天不用付款。
++ You should confirm the order first. ¦ 你最好先确认订单。
++ I have to leave now. ¦ 我得走了。
+- You must to confirm. → You must confirm. ¦ must 后面不加 to。
+- You don't have to smoke here.（想说禁止） → You mustn't smoke here. ¦ don't have to 是“不必抽”，不是“不许抽”。
+? It's free. You ___ pay. | don't have to | mustn't | shouldn't to ¦ 免费，所以不必付。
+? You ___ see a doctor. You look terrible. | should | should to | don't have to ¦ 给建议，用 should。
+? He ___ work on Sundays. | has to | have to | must to ¦ he 配 has to。
+~ You/don't/have/to/pay/today ¦ 今天不用付款。
+~ You/should/confirm/the/order/first ¦ 你最好先确认订单。
+× You [must to show>must show] your passport. ¦ must 后面不加 to。
+× She [have>has] to finish it by Friday. ¦ she 配 has。
+> 提醒朋友：你不用带伞，但最好带件外套。 | You don't have to bring an umbrella, but you should bring a jacket.
+
+# g21 | A2 | tense | 做过了，影响还在 | have + 过去分词
+= 事情做完了，结果现在还有用，用 have done：I've sent it（所以你快收到了）。
+= 话里有 yesterday、last week 这种过去的时间，就不能用它，用过去式。
+/ have / has + 过去分词
++ I've already sent the sample. ¦ 样品我已经寄了。
++ Have you ever been to Italy? ¦ 你去过意大利吗？
++ She hasn't replied yet. ¦ 她还没回。
+- I already send the sample. → I've already sent the sample. ¦ 有 already，动作做完了，用 have sent。
+- I have sent it yesterday. → I sent it yesterday. ¦ 说了 yesterday，就用过去式。
+? I ___ my keys. I can't get in. | have lost | lose | losed ¦ 丢了，现在还进不去，影响还在。
+? We ___ him last Friday. | met | have met | meet ¦ last Friday 是过去的时间点。
+? Have you ___ lunch yet? | had | have | having ¦ have 后面用过去分词 had。
+~ I've/already/sent/the/sample ¦ 样品我已经寄了。
+~ Have/you/ever/been/to/Italy ¦ 你去过意大利吗？
+× She has [went>gone] home. ¦ go 的过去分词是 gone。
+× I [have seen>saw] that film last week. ¦ last week 是过去，用过去式。
+> 客户催单，你说：我们昨天已经发货了，您收到单号了吗？ | We shipped it yesterday. Have you received the tracking number?
+
+# g22 | A2 | clause | 两句连一句 | 连词只留一个
+= 用 because、so、but、although、when 把两句接起来。
+= 中文成双成对：“因为……所以”“虽然……但是”。英文只留一个。
+/ 句子 + 连词 + 句子
++ Because it was late, we took a taxi. ¦ 因为太晚了，我们打了车。
++ It was late, so we took a taxi. ¦ 太晚了，所以我们打了车。
++ Call me when you arrive. ¦ 到了给我打电话。
+- Because it was late, so we took a taxi. → Because it was late, we took a taxi. ¦ because 和 so 只留一个。
+- Although it's small, but it's nice. → Although it's small, it's nice. ¦ although 和 but 只留一个。
+? ___ I was tired, I finished the work. | Although | But | So ¦ 虽然累，还是做完了。
+? I was hungry, ___ I made some noodles. | so | because | although ¦ 饿了，所以煮面。
+? I'll tell you ___ I know more. | when | but | so ¦ 等我知道了就告诉你。
+~ Because/it/was/late,/we/took/a/taxi ¦ 因为太晚了，我们打了车。
+~ Call/me/when/you/arrive ¦ 到了给我打电话。
+× Although it was raining, [but we>we] went out. ¦ 有 although，就不要 but。
+× Because the bus was late, [so I>I] missed the train. ¦ 有 because，就不要 so。
+> 解释迟到：因为飞机晚点，我没赶上火车。 | I missed the train because my flight was late.
+
+# g23 | A2 | clause | 如果……就…… | if 那半句用现在时
+= 真有可能发生的事：if 那半句用现在时，另一半用 will。
+= 中文两边都能说“会”，英文 if 后面不放 will。
+/ If + 现在时, 主语 + will + 原形
++ If you order today, we'll ship it on Friday. ¦ 今天下单，我们周五发货。
++ I'll wait if you want. ¦ 你要的话我可以等。
++ If it rains, we won't go. ¦ 下雨我们就不去了。
+- If you will order today, we ship on Friday. → If you order today, we'll ship on Friday. ¦ will 放错边了。
+- If it will rain, I stay home. → If it rains, I'll stay home. ¦ if 后面用现在时表示将来。
+? If you ___ now, you'll catch the train. | leave | will leave | left ¦ if 后面用现在时。
+? We ___ you a discount if you buy fifty. | 'll give | gave | giving ¦ 结果那半句用 will。
+? What will you do if he ___ no? | says | will say | said ¦ if 后面 he 配 says。
+~ If/you/order/today,/we'll/ship/it/on Friday ¦ 今天下单，我们周五发货。
+~ If/it/rains,/we/won't/go ¦ 下雨我们就不去了。
+× If the weather [will be>is] good, we'll eat outside. ¦ if 后面不放 will。
+× If you need help, I [am come>will come]. ¦ 结果用 will 加原样。
+> 谈条件：您今天确认的话，我们下周一就能发货。 | If you confirm today, we can ship next Monday.
+
+# g24 | A2 | discourse | 客气地开口 | 把命令换成问句
+= 光加 please 还是像命令。换成 Could you…、Can I…、Would you mind…，口气就软了。
+= Would you mind 后面接 -ing。别人这么问，答 No 或 Not at all 才是“不介意”。
+/ Could you + 原形 …?　|　Would you mind + -ing …?
++ Could you speak a little more slowly? ¦ 您能说慢一点吗？
++ Would you mind waiting a few minutes? ¦ 您介意等几分钟吗？
++ Shall we start? ¦ 咱们开始吧？
+- Give me the menu. → Could I have the menu, please? ¦ 这么说在餐厅很冲。
+- Would you mind to wait? → Would you mind waiting? ¦ mind 后面接 -ing。
+? ___ I have the bill, please? | Could | Would | Do ¦ 问自己能不能要，用 could。
+? Would you mind ___ the door? | closing | to close | close ¦ mind 接 -ing。
+? Do you mind if I sit here? — ___. Please do. | Not at all | Yes, I do | Yes, please ¦ 不介意，答 not at all。
+~ Could/you/speak/a little/more/slowly ¦ 您能说慢一点吗？
+~ Would/you/mind/waiting/a/few/minutes ¦ 您介意等几分钟吗？
+× Could you [to send>send] it again? ¦ could 后面用原样。
+× [I want>Could I have] a glass of water, please? ¦ 问句才客气。
+> 电话听不清，客气地请对方再说一遍。 | Sorry, could you say that again, please?

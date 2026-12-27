@@ -1,0 +1,16 @@
+<view class="p">
+  <view class="q">What does this machine do?</view>
+  <button id="play" bindtap="play">{{playing ? '播放中' : '听原声'}}</button>
+  <button id="rec" class="{{recording ? 'on' : ''}}" bindtap="toggle">{{recording ? '停' : '录音'}}</button>
+  <button wx:if="{{file}}" id="back" bindtap="playback">回放我的录音</button>
+  <input id="say" value="{{say}}" bindinput="onSay" placeholder="把你说的写下来" confirm-type="send" />
+  <view id="echo">{{say}}</view>
+  <view id="log" class="log">{{log}}</view>
+  <view wx:if="{{askPrivacy}}" class="sheet" id="sheet">
+    <view class="sheet__t">录音要先看一眼隐私说明</view>
+    <view class="sheet__d">录音只留在这台手机里，用来对比发音。</view>
+    <button size="mini" bindtap="readPrivacy">看《隐私保护指引》</button>
+    <button id="agree-btn" size="mini" type="primary" open-type="agreePrivacyAuthorization" bindagreeprivacyauthorization="agree">同意</button>
+    <button id="refuse-btn" size="mini" bindtap="refuse">不同意</button>
+  </view>
+</view>

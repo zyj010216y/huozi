@@ -1,0 +1,4 @@
+<view class="tile tile--{{lang}} tile--{{state}}" bindtap="onTap">
+  <text class="tile__t">{{text}}</text>
+  <slot></slot>
+</view>

@@ -1,0 +1,1702 @@
+{
+ "version": "draft-1",
+ "date": "2026-12-28",
+ "about_zh": "48 个语法点，先按等级排，同级里按“词性→槽位→句型→时态和语气→从句→语篇”走。例句、错句、讲解都是自己写的，没有照抄任何教材。",
+ "stages": [
+  {
+   "id": "pos",
+   "zh": "词性"
+  },
+  {
+   "id": "slot",
+   "zh": "槽位"
+  },
+  {
+   "id": "pattern",
+   "zh": "句型"
+  },
+  {
+   "id": "tense",
+   "zh": "时态和语气"
+  },
+  {
+   "id": "clause",
+   "zh": "从句"
+  },
+  {
+   "id": "discourse",
+   "zh": "语篇"
+  }
+ ],
+ "level_source_zh": "等级参照 CEFR-J Grammar Profile（使用时须引用）。cefrj_items 是它的条目编号。没有对应条目的写了 note_zh。",
+ "sources": {
+  "cefrj_gp": {
+   "cite": "投野由紀夫研究室（東京外国語大学）(2020). CEFR-J Grammar Profile 教員版；Ishii, Y. (2025). CEFR-J Grammar Profile 2025 [Data set].",
+   "url": "http://www.cefr-j.org/download.html",
+   "used_for": "等级"
+  },
+  "sjsu": {
+   "cite": "San José State University, Writing Across the Curriculum. Mandarin–English guide (PDF).",
+   "url": "https://gcp-web.sjsu.edu/wac/docs/MandarinEnglishGuide.pdf",
+   "used_for": "错因；教学手册，不是实证研究"
+  },
+  "sun2014": {
+   "cite": "Sun, X. (2014). Ungrammatical Patterns in Chinese EFL Learners' Free Writing. English Language Teaching 7(3).",
+   "url": "https://ccsenet.org/journal/index.php/elt/article/view/34251",
+   "used_for": "限定词误用最多，其次时态、介词等"
+  },
+  "zhan2015": {
+   "cite": "Frequent Errors in Chinese EFL Learners' Topic-Based Writings (2015). English Language Teaching 8(5).",
+   "url": "https://ideas.repec.org/a/ibn/eltjnl/v8y2015i5p72.html",
+   "used_for": "时态和动词形式错误最多"
+  },
+  "nucle2013": {
+   "cite": "Dahlmeier, D., Ng, H. T., & Wu, S. M. (2013). Building a Large Annotated Corpus of Learner English: The NUS Corpus of Learner English.",
+   "url": "https://aclanthology.org/W13-1703.pdf",
+   "used_for": "错误占比：搭配与介词 15.69%，冠词 12.88%，名词单复数 8.49%，时态 7.06%，词形 4.81%，主谓一致 3.38%。写作者是新加坡国立大学学生，不全是中文母语"
+  },
+  "jiang2022": {
+   "cite": "Jiang, S., & Zhang, H. (2022). The features and factors in the acquisition of English existential constructions … by Chinese learners. Frontiers in Psychology.",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.983547/full",
+   "used_for": "300 名中国学习者的存在句研究"
+  },
+  "li2022": {
+   "cite": "Li, N., & Yang, L. (2022). Testing the Representational Deficit Hypothesis … '-s' for Third Person Singular Verbs and Plural Nouns. Frontiers in Psychology.",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.930504",
+   "used_for": "三单 -s 和复数 -s"
+  },
+  "pae2022": {
+   "cite": "Pae, H. K., Sun, J., & Xia, D. (2022). The Tendencies of Overpassivisation and Overuse of Be Verbs in the Writing of Chinese Learners of English.",
+   "url": "https://scholar.xjtlu.edu.cn/en/publications/the-tendencies-of-overpassivisation-and-overuse-of-be-verbs-in-th/",
+   "used_for": "1,541 例过度被动里，不该用被动的不及物动词占 45%"
+  },
+  "clec_although": {
+   "cite": "CLEC 语料里的 although 错误研究。只看到检索摘要，原文没打开。",
+   "url": "https://core.ac.uk/download/268085031.pdf",
+   "used_for": "although 后面多加 but 或 yet 是四大类错误之一"
+  },
+  "relclause": {
+   "cite": "中国学习者定语从句错误研究。只看到检索摘要，原文没打开。",
+   "url": "https://core.ac.uk/download/388513307.pdf",
+   "used_for": "关系词误用、多余代词、一致错误"
+  },
+  "judgement": {
+   "cite": "没找到直接研究，按汉英差异和教学经验判断。上线前请老师过一遍。",
+   "url": null,
+   "used_for": "错因"
+  }
+ },
+ "points": [
+  {
+   "id": "g01",
+   "order": 1,
+   "level": "A1",
+   "stage": "pos",
+   "zh": "名词：能数的和不能数的",
+   "en": "Nouns: countable, uncountable, plural -s",
+   "slot": "数词 / some + [名词(-s)]",
+   "example": {
+    "en": "I bought two books and some water.",
+    "zh": "我买了两本书和一些水。"
+   },
+   "typical_error": {
+    "wrong": "I bought two book.",
+    "right": "I bought two books.",
+    "why_zh": "中文名词不变形，数量全靠数词，所以容易漏 -s。advice、furniture 这类不可数名词又常被多加 -s。"
+   },
+   "error_basis": [
+    "sjsu",
+    "li2022",
+    "nucle2013"
+   ],
+   "prereq": [],
+   "level_basis": {
+    "cefrj_items": [
+     "18"
+    ],
+    "cefrj_level": "A1.3",
+    "note_zh": "CEFR-J 没有单列名词复数，这里参照相邻条目。"
+   }
+  },
+  {
+   "id": "g02",
+   "order": 2,
+   "level": "A1",
+   "stage": "pos",
+   "zh": "代词：主格、宾格、所有格",
+   "en": "Pronouns: subject, object, possessive",
+   "slot": "[主格] + 动词 + [宾格]；[所有格] + 名词",
+   "example": {
+    "en": "She called me about her order.",
+    "zh": "她打电话跟我说她的订单。"
+   },
+   "typical_error": {
+    "wrong": "My sister is a nurse. He works at night.",
+    "right": "My sister is a nurse. She works at night.",
+    "why_zh": "口语里“他、她、它”同音，说快了 he 和 she 就混。"
+   },
+   "error_basis": [
+    "sjsu"
+   ],
+   "prereq": [],
+   "level_basis": {
+    "cefrj_items": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "22"
+    ],
+    "cefrj_level": "A1.1–A1.3",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g03",
+   "order": 3,
+   "level": "A1",
+   "stage": "pos",
+   "zh": "冠词：a、the 和不用冠词",
+   "en": "Articles: a/an, the, zero article",
+   "slot": "[a / the / 不用] + 名词",
+   "example": {
+    "en": "She is a teacher at the school near my home.",
+    "zh": "她是我家附近那所学校的老师。"
+   },
+   "typical_error": {
+    "wrong": "She is teacher.",
+    "right": "She is a teacher.",
+    "why_zh": "中文没有冠词，最常见的是整个漏掉，其次是 a 和 the 选错。"
+   },
+   "error_basis": [
+    "sjsu",
+    "sun2014",
+    "nucle2013"
+   ],
+   "prereq": [
+    "g01"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "13",
+     "14"
+    ],
+    "cefrj_level": "A1.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g04",
+   "order": 4,
+   "level": "A1",
+   "stage": "pos",
+   "zh": "动词分两家：be 和实义动词",
+   "en": "Two kinds of verbs: be and main verbs",
+   "slot": "主语 + be + 是什么、怎么样；主语 + 实义动词",
+   "example": {
+    "en": "I am busy. I agree with you.",
+    "zh": "我很忙。我同意你。"
+   },
+   "typical_error": {
+    "wrong": "I am agree with you. / She very busy.",
+    "right": "I agree with you. / She is busy.",
+    "why_zh": "中文形容词能直接当谓语，be 就容易漏；反过来又把 be 当万能词，加在实义动词前面。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g02"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "58",
+     "59"
+    ],
+    "cefrj_level": "A1.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g05",
+   "order": 5,
+   "level": "A1",
+   "stage": "slot",
+   "zh": "名词短语的槽位",
+   "en": "The noun phrase slot: determiner + adjective + noun",
+   "slot": "[限定词] + [形容词] + [名词]",
+   "example": {
+    "en": "this small blue bag",
+    "zh": "这个蓝色小包"
+   },
+   "typical_error": {
+    "wrong": "my a friend / the my new phone",
+    "right": "a friend of mine / my new phone",
+    "why_zh": "一个限定词槽只能放一个词。my、this、the、a 不能挤在一起。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g01",
+    "g03"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "6",
+     "11",
+     "12"
+    ],
+    "cefrj_level": "A1.1–A1.3",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g06",
+   "order": 6,
+   "level": "A1",
+   "stage": "slot",
+   "zh": "时间和地点放哪儿，用 in、on 还是 at",
+   "en": "Time and place slots: in, on, at",
+   "slot": "主语 + 动词 + 宾语 + [地点] + [时间]",
+   "example": {
+    "en": "I have a meeting at the office on Monday.",
+    "zh": "我周一在办公室有个会。"
+   },
+   "typical_error": {
+    "wrong": "I at home have dinner. / in Monday",
+    "right": "I have dinner at home. / on Monday",
+    "why_zh": "中文把地点放在动词前，英文一般放句尾。中文一个“在”，英文要分 in、on、at。"
+   },
+   "error_basis": [
+    "sjsu",
+    "sun2014",
+    "nucle2013"
+   ],
+   "prereq": [
+    "g03"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "21",
+     "32"
+    ],
+    "cefrj_level": "A1.1–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g07",
+   "order": 7,
+   "level": "A1",
+   "stage": "pattern",
+   "zh": "主谓宾：英文句子的骨架",
+   "en": "Subject + verb + object",
+   "slot": "[主语] + [动词] + [宾语]",
+   "example": {
+    "en": "I like this design. I'll take it.",
+    "zh": "我喜欢这款，我要了。"
+   },
+   "typical_error": {
+    "wrong": "This design I like. / I like, I buy.",
+    "right": "I like this design. I'll buy it.",
+    "why_zh": "中文可以把话题提到最前，也可以省主语和宾语。英文的主语槽和宾语槽一般不能空。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g02",
+    "g04"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "194",
+     "196"
+    ],
+    "cefrj_level": "A1.1–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g08",
+   "order": 8,
+   "level": "A1",
+   "stage": "pattern",
+   "zh": "存在句：there is / there are",
+   "en": "Existential there is / there are",
+   "slot": "There + is / are + [某物] + [地点]",
+   "example": {
+    "en": "There is a bank near the station.",
+    "zh": "车站附近有家银行。"
+   },
+   "typical_error": {
+    "wrong": "There have a bank near the station.",
+    "right": "There is a bank near the station.",
+    "why_zh": "中文“有”既表示存在，也表示拥有。英文拥有用 have，存在用 there be。"
+   },
+   "error_basis": [
+    "jiang2022",
+    "judgement"
+   ],
+   "prereq": [
+    "g06",
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "146"
+    ],
+    "cefrj_level": "A1.2",
+    "note_zh": "jiang2022 说的是存在句受母语影响、用得偏多；there have 这个具体写法是经验判断。"
+   }
+  },
+  {
+   "id": "g09",
+   "order": 9,
+   "level": "A1",
+   "stage": "pattern",
+   "zh": "否定和疑问：请 do 来帮忙",
+   "en": "Negatives and questions: do-support and wh- fronting",
+   "slot": "do / does + not + 动词；[疑问词] + do / be + 主语 + 动词",
+   "example": {
+    "en": "Where do you work? I don't work on Sundays.",
+    "zh": "你在哪儿上班？我周日不上班。"
+   },
+   "typical_error": {
+    "wrong": "Where you work? / I no like it.",
+    "right": "Where do you work? / I don't like it.",
+    "why_zh": "中文提问不挪词序，否定只加一个“不”。英文要把疑问词提前，还要补 do。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g04",
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "117-1",
+     "235",
+     "236",
+     "237",
+     "239",
+     "245",
+     "246"
+    ],
+    "cefrj_level": "A1.1–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g10",
+   "order": 10,
+   "level": "A1",
+   "stage": "tense",
+   "zh": "一般现在时和第三人称单数",
+   "en": "Present simple and third person -s",
+   "slot": "he / she / it + 动词-s",
+   "example": {
+    "en": "She works from nine to five.",
+    "zh": "她朝九晚五。"
+   },
+   "typical_error": {
+    "wrong": "She work from nine to five.",
+    "right": "She works from nine to five.",
+    "why_zh": "中文动词不随人称变化。这个 -s 不影响意思，所以学了很久还会漏。"
+   },
+   "error_basis": [
+    "sjsu",
+    "li2022",
+    "nucle2013"
+   ],
+   "prereq": [
+    "g04"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "60"
+    ],
+    "cefrj_level": "A1.1–A1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g11",
+   "order": 11,
+   "level": "A1",
+   "stage": "tense",
+   "zh": "现在进行时",
+   "en": "Present continuous",
+   "slot": "am / is / are + 动词-ing",
+   "example": {
+    "en": "I'm waiting for the bus.",
+    "zh": "我在等公交。"
+   },
+   "typical_error": {
+    "wrong": "I waiting for the bus. / I am wait.",
+    "right": "I'm waiting for the bus.",
+    "why_zh": "中文一个“在”就够了，英文要两件：be 加 -ing，常常漏掉一件。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g04",
+    "g10"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "61"
+    ],
+    "cefrj_level": "A1.2–A1.3",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g12",
+   "order": 12,
+   "level": "A1",
+   "stage": "tense",
+   "zh": "一般过去时",
+   "en": "Past simple",
+   "slot": "动词过去式；did + 动词原形",
+   "example": {
+    "en": "We visited the factory yesterday.",
+    "zh": "我们昨天去看了工厂。"
+   },
+   "typical_error": {
+    "wrong": "Yesterday we visit the factory.",
+    "right": "Yesterday we visited the factory.",
+    "why_zh": "中文说了“昨天”就够了，英文的动词也要跟着变。"
+   },
+   "error_basis": [
+    "sjsu",
+    "zhan2015",
+    "sun2014"
+   ],
+   "prereq": [
+    "g10"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "64",
+     "65"
+    ],
+    "cefrj_level": "A1.2–A1.3",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g13",
+   "order": 13,
+   "level": "A1",
+   "stage": "tense",
+   "zh": "can：能力和请求",
+   "en": "Can for ability and requests",
+   "slot": "can + 动词原形；Can I / Can you …?",
+   "example": {
+    "en": "Can you send me a photo?",
+    "zh": "你能发张照片给我吗？"
+   },
+   "typical_error": {
+    "wrong": "He cans swim. / I can to help you.",
+    "right": "He can swim. / I can help you.",
+    "why_zh": "情态动词自己不变形，后面直接跟原形，不加 to。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g09",
+    "g10"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "123",
+     "249",
+     "253"
+    ],
+    "cefrj_level": "A1.2–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g14",
+   "order": 14,
+   "level": "A2",
+   "stage": "pos",
+   "zh": "形容词还是副词，看它进哪个槽",
+   "en": "Adjective or adverb: which slot?",
+   "slot": "look / feel / sound + [形容词]；动词 + [副词]",
+   "example": {
+    "en": "The bed feels soft. She speaks English well.",
+    "zh": "这床很软。她英语说得好。"
+   },
+   "typical_error": {
+    "wrong": "She speaks English very good. / It looks beautifully.",
+    "right": "She speaks English very well. / It looks beautiful.",
+    "why_zh": "中文“好”两边都能用。英文修饰动作用副词，look、feel 后面用形容词。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g04",
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "33",
+     "195"
+    ],
+    "cefrj_level": "A1.1–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g15",
+   "order": 15,
+   "level": "A2",
+   "stage": "pos",
+   "zh": "数量词：much、many、a few、a little",
+   "en": "Quantifiers",
+   "slot": "many / a few + 可数复数；much / a little + 不可数",
+   "example": {
+    "en": "We have a few questions but not much time.",
+    "zh": "我们有几个问题，但时间不多。"
+   },
+   "typical_error": {
+    "wrong": "We don't have many time. / I have few friends here.（想说有几个）",
+    "right": "We don't have much time. / I have a few friends here.",
+    "why_zh": "中文“很多”不分可数不可数。few 是“几乎没有”，a few 是“有几个”，差一个 a 意思相反。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g01",
+    "g05"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "15",
+     "19",
+     "20"
+    ],
+    "cefrj_level": "A1.1–A2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g16",
+   "order": 16,
+   "level": "A2",
+   "stage": "slot",
+   "zh": "比较级和最高级",
+   "en": "Comparatives and superlatives",
+   "slot": "A + be + [形容词-er / more …] + than + B",
+   "example": {
+    "en": "This one is cheaper than the last one.",
+    "zh": "这个比上一个便宜。"
+   },
+   "typical_error": {
+    "wrong": "This one is more cheaper. / This one is cheap than that.",
+    "right": "This one is cheaper. / This one is cheaper than that.",
+    "why_zh": "中文用“比”就行，形容词不变。英文 -er 和 more 只能选一个。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g05",
+    "g14"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ],
+    "cefrj_level": "A1.3–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g17",
+   "order": 17,
+   "level": "A2",
+   "stage": "slot",
+   "zh": "动词后面接 to do 还是 -ing",
+   "en": "Verb + to do or -ing",
+   "slot": "want / decide / plan + to do；enjoy / finish / avoid + -ing",
+   "example": {
+    "en": "I want to change the size. I enjoy working here.",
+    "zh": "我想换尺码。我喜欢在这儿工作。"
+   },
+   "typical_error": {
+    "wrong": "I want change the size. / I enjoy to work here.",
+    "right": "I want to change the size. / I enjoy working here.",
+    "why_zh": "中文两个动词能直接连着说。英文第二个动词要换形，换哪种由第一个动词决定。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "88",
+     "101",
+     "112"
+    ],
+    "cefrj_level": "A1.1–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g18",
+   "order": 18,
+   "level": "A2",
+   "stage": "pattern",
+   "zh": "给谁什么：双宾语",
+   "en": "Verbs with two objects",
+   "slot": "give / send / show + [人] + [物]；… + [物] + to + [人]",
+   "example": {
+    "en": "Could you send me the price list?",
+    "zh": "能把价目表发给我吗？"
+   },
+   "typical_error": {
+    "wrong": "Please explain me the problem. / I said him the price.",
+    "right": "Please explain the problem to me. / I told him the price.",
+    "why_zh": "中文“告诉我、解释给我、说给我”差别不大。英文 explain、say 后面不能直接跟人。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "197",
+     "198"
+    ],
+    "cefrj_level": "A1.3–B1.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g19",
+   "order": 19,
+   "level": "A2",
+   "stage": "tense",
+   "zh": "说将来：will、be going to、现在进行时",
+   "en": "Talking about the future",
+   "slot": "will + 原形；be going to + 原形；be + -ing（已约好）",
+   "example": {
+    "en": "I'm meeting the buyer tomorrow. I'll call you after that.",
+    "zh": "我明天见客户，完了给你打电话。"
+   },
+   "typical_error": {
+    "wrong": "I will to call you. / I going to meet him.",
+    "right": "I'll call you. / I'm going to meet him.",
+    "why_zh": "中文一个“会、要”全管。常见问题是全用 will，或者漏掉 be。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g11",
+    "g13"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "69",
+     "122",
+     "141"
+    ],
+    "cefrj_level": "A1.2–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g20",
+   "order": 20,
+   "level": "A2",
+   "stage": "tense",
+   "zh": "必须、不必、应该",
+   "en": "Obligation and advice: must, have to, should",
+   "slot": "must / should + 原形；have to + 原形；don't have to = 不必",
+   "example": {
+    "en": "You don't have to pay today, but you should confirm the order.",
+    "zh": "今天不用付款，但最好先确认订单。"
+   },
+   "typical_error": {
+    "wrong": "You must to confirm. / You don't have to smoke here.（想说禁止）",
+    "right": "You must confirm. / You mustn't smoke here.",
+    "why_zh": "must 后面不加 to。don't have to 是“不必”，不是“不许”。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g13"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "127",
+     "135",
+     "139"
+    ],
+    "cefrj_level": "A2.1–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g21",
+   "order": 21,
+   "level": "A2",
+   "stage": "tense",
+   "zh": "现在完成时入门：经历和结果",
+   "en": "Present perfect: experience and result",
+   "slot": "have / has + 过去分词",
+   "example": {
+    "en": "I've already sent the sample.",
+    "zh": "样品我已经寄了。"
+   },
+   "typical_error": {
+    "wrong": "I already send the sample. / I have sent it yesterday.",
+    "right": "I've already sent the sample. / I sent it yesterday.",
+    "why_zh": "中文“了、过”和完成时不是一回事。有 yesterday 这种过去时间点，就不能用完成时。"
+   },
+   "error_basis": [
+    "zhan2015",
+    "judgement"
+   ],
+   "prereq": [
+    "g12"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "62"
+    ],
+    "cefrj_level": "A2.1–A2.2",
+    "note_zh": "各家分歧大：CEFR-J 放 A2，EGP 从 B1 起。所以拆成两点，深入部分在 g31。"
+   }
+  },
+  {
+   "id": "g22",
+   "order": 22,
+   "level": "A2",
+   "stage": "clause",
+   "zh": "把句子连起来：and、but、so、because、when",
+   "en": "Joining clauses",
+   "slot": "[句子] + 连词 + [句子]，一对句子只用一个连词",
+   "example": {
+    "en": "Because it was late, we took a taxi.",
+    "zh": "因为太晚了，我们打了车。"
+   },
+   "typical_error": {
+    "wrong": "Because it was late, so we took a taxi.",
+    "right": "Because it was late, we took a taxi.",
+    "why_zh": "中文“因为……所以”“虽然……但是”成对用。英文只留一个。"
+   },
+   "error_basis": [
+    "sjsu",
+    "clec_although",
+    "judgement"
+   ],
+   "prereq": [
+    "g07"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "150",
+     "155",
+     "161"
+    ],
+    "cefrj_level": "A1.1–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g23",
+   "order": 23,
+   "level": "A2",
+   "stage": "clause",
+   "zh": "真实条件：如果……就……",
+   "en": "Real conditions: if + present, will",
+   "slot": "If + 一般现在时, will + 原形",
+   "example": {
+    "en": "If you order today, we'll ship it on Friday.",
+    "zh": "今天下单，我们周五发货。"
+   },
+   "typical_error": {
+    "wrong": "If you will order today, we ship on Friday.",
+    "right": "If you order today, we'll ship on Friday.",
+    "why_zh": "中文两边都能说“会”。英文 if 那半句用现在时表示将来。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g19",
+    "g22"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "156"
+    ],
+    "cefrj_level": "A1.3–A2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g24",
+   "order": 24,
+   "level": "A2",
+   "stage": "discourse",
+   "zh": "礼貌开口：could、would、shall we",
+   "en": "Polite requests and offers",
+   "slot": "Could you + 原形 …?；Would you mind + -ing?；Shall we …?",
+   "example": {
+    "en": "Could you speak a little more slowly?",
+    "zh": "您能说慢一点吗？"
+   },
+   "typical_error": {
+    "wrong": "Give me the menu. / Would you mind to wait?",
+    "right": "Could I have the menu, please? / Would you mind waiting?",
+    "why_zh": "中文加个“请”就客气了。英文靠 could、would 降调子，光加 please 还是像命令。另外 Do you mind…? 答 No 才是“不介意”。"
+   },
+   "error_basis": [
+    "sjsu",
+    "judgement"
+   ],
+   "prereq": [
+    "g13",
+    "g17"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "250",
+     "252",
+     "254",
+     "256",
+     "257"
+    ],
+    "cefrj_level": "A1.3–A2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g25",
+   "order": 25,
+   "level": "B1",
+   "stage": "pos",
+   "zh": "换后缀就换词性",
+   "en": "Changing word class with suffixes",
+   "slot": "动词 + -tion / -ment → 名词槽；名词 + -ful / -ous → 形容词槽",
+   "example": {
+    "en": "The product was a success, and the launch was successful.",
+    "zh": "产品成功了，发布也很成功。"
+   },
+   "typical_error": {
+    "wrong": "The launch was very success.",
+    "right": "The launch was very successful.",
+    "why_zh": "中文“成功”能当名词、动词、形容词。英文换个槽就要换后缀。"
+   },
+   "error_basis": [
+    "nucle2013",
+    "zhan2015"
+   ],
+   "prereq": [
+    "g05",
+    "g14"
+   ],
+   "level_basis": {
+    "cefrj_items": [],
+    "cefrj_level": null,
+    "note_zh": "CEFR-J 没有这一项，等级是判断。NUCLE 里词形错误排第七，占 4.81%。"
+   }
+  },
+  {
+   "id": "g26",
+   "order": 26,
+   "level": "B1",
+   "stage": "slot",
+   "zh": "介词搭配：跟着动词和形容词走",
+   "en": "Dependent prepositions",
+   "slot": "动词 / 形容词 + [固定介词] + 名词 / -ing",
+   "example": {
+    "en": "We're good at solving problems like this, and we specialise in small orders.",
+    "zh": "这类问题我们擅长，我们专做小单。"
+   },
+   "typical_error": {
+    "wrong": "Let's discuss about the price. / She is married with a doctor.",
+    "right": "Let's discuss the price. / She is married to a doctor.",
+    "why_zh": "介词由前面的词决定，不能按中文逐字翻。学习者语料里，搭配和介词错误排第一。"
+   },
+   "error_basis": [
+    "nucle2013",
+    "sun2014",
+    "sjsu"
+   ],
+   "prereq": [
+    "g06",
+    "g17"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "21",
+     "110"
+    ],
+    "cefrj_level": "A1.1–A2.2",
+    "note_zh": "CEFR-J 按出现频率给得低，主动用对要晚得多，放 B1。"
+   }
+  },
+  {
+   "id": "g27",
+   "order": 27,
+   "level": "B1",
+   "stage": "slot",
+   "zh": "短语动词和代词的位置",
+   "en": "Phrasal verbs and pronoun position",
+   "slot": "动词 + [代词] + 小品词；动词 + 小品词 + [名词]",
+   "example": {
+    "en": "Please fill in the form, then hand it in.",
+    "zh": "请填表，然后交上来。"
+   },
+   "typical_error": {
+    "wrong": "Please fill in it.",
+    "right": "Please fill it in.",
+    "why_zh": "宾语是 it、them 这类代词时，只能放中间。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g07",
+    "g26"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "55",
+     "56",
+     "57"
+    ],
+    "cefrj_level": "A1.1–B2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g28",
+   "order": 28,
+   "level": "B1",
+   "stage": "slot",
+   "zh": "interested 还是 interesting",
+   "en": "-ed and -ing adjectives",
+   "slot": "人 + be + -ed（感受）；事物 + be + -ing（特点）",
+   "example": {
+    "en": "I'm interested in history. It's an interesting subject.",
+    "zh": "我对历史感兴趣。这门课有意思。"
+   },
+   "typical_error": {
+    "wrong": "I am very interesting in it.",
+    "right": "I am very interested in it.",
+    "why_zh": "中文都说“感兴趣、有意思”，不标谁在感受。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g14"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "168",
+     "170"
+    ],
+    "cefrj_level": "A1.3",
+    "note_zh": "CEFR-J 按频率给 A1.3，指读得到；用对放 B1。"
+   }
+  },
+  {
+   "id": "g29",
+   "order": 29,
+   "level": "B1",
+   "stage": "pattern",
+   "zh": "让、使、叫别人做事",
+   "en": "Verb + object + (to) do",
+   "slot": "make / let + 人 + 原形；ask / tell / want + 人 + to do",
+   "example": {
+    "en": "The client asked us to change the label.",
+    "zh": "客户让我们改标签。"
+   },
+   "typical_error": {
+    "wrong": "He made me to wait. / He suggested me to go.",
+    "right": "He made me wait. / He suggested that I go.",
+    "why_zh": "中文都是“让”。英文 make、let 不加 to，ask、tell 要加，suggest 不能这么接。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g17",
+    "g18"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "103",
+     "199",
+     "206",
+     "209"
+    ],
+    "cefrj_level": "A1.3–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g30",
+   "order": 30,
+   "level": "B1",
+   "stage": "pattern",
+   "zh": "被动语态",
+   "en": "The passive",
+   "slot": "be + 过去分词 (+ by …)",
+   "example": {
+    "en": "The goods were shipped on Monday.",
+    "zh": "货周一发出去了。"
+   },
+   "typical_error": {
+    "wrong": "The goods have shipped. / The accident was happened yesterday.",
+    "right": "The goods have been shipped. / The accident happened yesterday.",
+    "why_zh": "中文常不写“被”，所以该用被动时漏 be。又容易过头，把 happen、appear 这类词也变成被动。"
+   },
+   "error_basis": [
+    "pae2022"
+   ],
+   "prereq": [
+    "g12",
+    "g21"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "73",
+     "76",
+     "82"
+    ],
+    "cefrj_level": "A1.2–B1.2",
+    "note_zh": "英国文化协会的核心清单把过去时被动放在 B1–C1。"
+   }
+  },
+  {
+   "id": "g31",
+   "order": 31,
+   "level": "B1",
+   "stage": "tense",
+   "zh": "完成时还是过去时",
+   "en": "Present perfect vs past simple; present perfect continuous",
+   "slot": "have done + for / since；did + 过去时间点；have been doing",
+   "example": {
+    "en": "I've lived here for three years. I moved here in 2023.",
+    "zh": "我在这儿住了三年。我是 2023 年搬来的。"
+   },
+   "typical_error": {
+    "wrong": "I have graduated in 2019. / I live here for three years.",
+    "right": "I graduated in 2019. / I've lived here for three years.",
+    "why_zh": "中文“了”两边都能用。英文看有没有明确的过去时间，还要看动作有没有连到现在。"
+   },
+   "error_basis": [
+    "zhan2015",
+    "judgement"
+   ],
+   "prereq": [
+    "g21"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "62",
+     "63"
+    ],
+    "cefrj_level": "A2.1–B2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g32",
+   "order": 32,
+   "level": "B1",
+   "stage": "tense",
+   "zh": "讲故事的时态：背景、经过、更早的事",
+   "en": "Narrative tenses and used to",
+   "slot": "was / were + -ing（背景）；did（经过）；had + 过去分词（更早）；used to + 原形",
+   "example": {
+    "en": "I was packing when they called. The truck had already left.",
+    "zh": "他们来电话时我正在打包，货车早就开走了。"
+   },
+   "typical_error": {
+    "wrong": "When we arrived, the truck already left.",
+    "right": "When we arrived, the truck had already left.",
+    "why_zh": "中文靠“正在、已经”和先后顺序。英文要用动词形式标出先后。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g11",
+    "g12",
+    "g21"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "66",
+     "67",
+     "140"
+    ],
+    "cefrj_level": "A2.1–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g33",
+   "order": 33,
+   "level": "B1",
+   "stage": "tense",
+   "zh": "推测：may、might、must、can't",
+   "en": "Modals of deduction",
+   "slot": "may / might / must / can't + 原形",
+   "example": {
+    "en": "He may be in a meeting. There must be a mistake.",
+    "zh": "他可能在开会。肯定哪儿弄错了。"
+   },
+   "typical_error": {
+    "wrong": "He maybe is in a meeting. / He must not be at home.（想说不可能）",
+    "right": "He may be in a meeting. / He can't be at home.",
+    "why_zh": "maybe 是副词，may be 是情态动词加 be。推测“不可能”用 can't，不用 mustn't。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g20"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "129",
+     "132",
+     "135"
+    ],
+    "cefrj_level": "A2.1–B1.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g34",
+   "order": 34,
+   "level": "B1",
+   "stage": "clause",
+   "zh": "定语从句",
+   "en": "Relative clauses: who, which, that",
+   "slot": "[名词] + who / which / that + 缺一块的句子",
+   "example": {
+    "en": "The man who called yesterday is our agent.",
+    "zh": "昨天打电话来的那位是我们的代理。"
+   },
+   "typical_error": {
+    "wrong": "The man called yesterday is our agent. / the bag that I bought it",
+    "right": "The man who called yesterday is our agent. / the bag that I bought",
+    "why_zh": "中文用“的”放在名词前。英文放后面。关系词当主语时不能省，当宾语时后面别再补 it。"
+   },
+   "error_basis": [
+    "relclause",
+    "judgement"
+   ],
+   "prereq": [
+    "g07",
+    "g22"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "172",
+     "173",
+     "174",
+     "175",
+     "176",
+     "177",
+     "178",
+     "179"
+    ],
+    "cefrj_level": "A1.2–B2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g35",
+   "order": 35,
+   "level": "B1",
+   "stage": "clause",
+   "zh": "把句子当宾语：that、间接疑问、转述",
+   "en": "Noun clauses, indirect questions, reported speech",
+   "slot": "动词 + that + 句子；动词 + 疑问词 + [主语 + 动词]",
+   "example": {
+    "en": "Do you know where the meeting room is?",
+    "zh": "你知道会议室在哪儿吗？"
+   },
+   "typical_error": {
+    "wrong": "Do you know where is the meeting room? / I think he isn't right.",
+    "right": "Do you know where the meeting room is? / I don't think he's right.",
+    "why_zh": "放进句子里的问句要恢复正常语序。表达否定看法时，英文习惯把 not 提到 think 前面。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g09",
+    "g22"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "152",
+     "153",
+     "162",
+     "200",
+     "201",
+     "202",
+     "203"
+    ],
+    "cefrj_level": "A1.2–B1.2",
+    "note_zh": "别的母语背景也常犯语序这个错，不全是中文影响。"
+   }
+  },
+  {
+   "id": "g36",
+   "order": 36,
+   "level": "B1",
+   "stage": "clause",
+   "zh": "假设：要是……就好了",
+   "en": "Unreal present: second conditional and wish",
+   "slot": "If + 过去式, would + 原形；I wish + 过去式",
+   "example": {
+    "en": "If I were you, I'd ask for a discount.",
+    "zh": "我要是你，就要个折扣。"
+   },
+   "typical_error": {
+    "wrong": "If I am you, I will ask for a discount.",
+    "right": "If I were you, I'd ask for a discount.",
+    "why_zh": "中文假设不改动词，靠上下文。英文用过去式表示“不是真的”。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g12",
+    "g23"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "215",
+     "218"
+    ],
+    "cefrj_level": "B1.1–B2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g37",
+   "order": 37,
+   "level": "B2",
+   "stage": "slot",
+   "zh": "长名词短语：修饰语往后放",
+   "en": "Long noun phrases with post-modifiers",
+   "slot": "[限定词 + 形容词] + 名词 + [介词短语 / 分词短语 / to do]",
+   "example": {
+    "en": "the samples sent to your office last week",
+    "zh": "上周寄到你办公室的样品"
+   },
+   "typical_error": {
+    "wrong": "the last week sent to your office samples",
+    "right": "the samples sent to your office last week",
+    "why_zh": "中文修饰语不管多长都堆在名词前。英文短的在前，长的在后。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g05",
+    "g34"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "151",
+     "169",
+     "171"
+    ],
+    "cefrj_level": "A1.3–B2.1",
+    "note_zh": "分词后置在 CEFR-J 里按频率给 A1.3；自己写出长短语放 B2。"
+   }
+  },
+  {
+   "id": "g38",
+   "order": 38,
+   "level": "B2",
+   "stage": "tense",
+   "zh": "本来应该、肯定已经：情态动词加完成时",
+   "en": "Modal perfects",
+   "slot": "should / could / must / might + have + 过去分词",
+   "example": {
+    "en": "We should have checked the size first.",
+    "zh": "我们本该先核对尺寸。"
+   },
+   "typical_error": {
+    "wrong": "We should checked the size first.",
+    "right": "We should have checked the size first.",
+    "why_zh": "中文“本来应该”靠副词。英文要用 have 加过去分词把时间推回过去。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g32",
+    "g33"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "145"
+    ],
+    "cefrj_level": "B1.2–B2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g39",
+   "order": 39,
+   "level": "B2",
+   "stage": "clause",
+   "zh": "让步和目的：although、despite、unless、so that",
+   "en": "Concession and purpose",
+   "slot": "although + 句子；despite + 名词 / -ing；so that + 句子",
+   "example": {
+    "en": "Although the price is higher, the quality is worth it.",
+    "zh": "价格虽然高些，质量对得起这个价。"
+   },
+   "typical_error": {
+    "wrong": "Although the price is higher, but it's worth it. / Despite it was late…",
+    "right": "Although the price is higher, it's worth it. / Despite the late hour…",
+    "why_zh": "although 后面不再加 but。despite 后面只能跟名词或 -ing，不能跟句子。"
+   },
+   "error_basis": [
+    "sjsu",
+    "clec_although"
+   ],
+   "prereq": [
+    "g22"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "95",
+     "160",
+     "161"
+    ],
+    "cefrj_level": "A1.3–B2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g40",
+   "order": 40,
+   "level": "B2",
+   "stage": "clause",
+   "zh": "补一句：非限制性 which",
+   "en": "Non-defining clauses and sentence-relative which",
+   "slot": "句子 + , which + 动词",
+   "example": {
+    "en": "They replied the same day, which was a good sign.",
+    "zh": "他们当天就回了，这是个好兆头。"
+   },
+   "typical_error": {
+    "wrong": "They replied the same day, this was a good sign.",
+    "right": "They replied the same day, which was a good sign.",
+    "why_zh": "中文可以一路逗号到底。英文两个完整句子不能只靠逗号连。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g34"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "181"
+    ],
+    "cefrj_level": "B1.1",
+    "note_zh": "核心清单和 GSE 都放 B2。"
+   }
+  },
+  {
+   "id": "g41",
+   "order": 41,
+   "level": "B2",
+   "stage": "clause",
+   "zh": "对过去的假设：第三条件和混合条件",
+   "en": "Third and mixed conditionals",
+   "slot": "If + had done, would have done；If + had done, would do（现在的结果）",
+   "example": {
+    "en": "If we had booked earlier, we would have saved money.",
+    "zh": "要是早点订，就省钱了。"
+   },
+   "typical_error": {
+    "wrong": "If we booked earlier, we will save money.（说的是过去）",
+    "right": "If we had booked earlier, we would have saved money.",
+    "why_zh": "中文“要是早点”自带过去的意思，动词不用动。英文两边都要往过去推一层。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g32",
+    "g36",
+    "g38"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "216"
+    ],
+    "cefrj_level": "B1.2–B2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g42",
+   "order": 42,
+   "level": "B2",
+   "stage": "clause",
+   "zh": "分词短语当状语",
+   "en": "Participle clauses",
+   "slot": "[-ing / 过去分词 …], 主语 + 动词",
+   "example": {
+    "en": "Having checked the invoice, I noticed a mistake.",
+    "zh": "核对发票时，我发现了一处错。"
+   },
+   "typical_error": {
+    "wrong": "Walking into the room, the lights went out.",
+    "right": "Walking into the room, I saw the lights go out.",
+    "why_zh": "开头分词的主语必须和主句一致。中文不查这个，容易写成“灯走进房间”。"
+   },
+   "error_basis": [
+    "sjsu"
+   ],
+   "prereq": [
+    "g30",
+    "g34"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "213",
+     "214"
+    ],
+    "cefrj_level": "B1.1–B2.2",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g43",
+   "order": 43,
+   "level": "B2",
+   "stage": "discourse",
+   "zh": "指代和连接副词",
+   "en": "Reference words and linking adverbs",
+   "slot": "句子. However, / Therefore, / In addition, + 句子",
+   "example": {
+    "en": "The first batch sold out. However, the second one was delayed.",
+    "zh": "第一批卖光了，但第二批延误了。"
+   },
+   "typical_error": {
+    "wrong": "The first batch sold out, however the second was delayed.",
+    "right": "The first batch sold out. However, the second was delayed.",
+    "why_zh": "however 是副词，不是连词，前面要断句。另外中文爱重复名词，英文多用 it、this、one。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g22",
+    "g39"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "25",
+     "34"
+    ],
+    "cefrj_level": "A1.3–B2.2",
+    "note_zh": "CEFR-J 只有零散条目，等级是判断。"
+   }
+  },
+  {
+   "id": "g44",
+   "order": 44,
+   "level": "B2",
+   "stage": "discourse",
+   "zh": "强调：把重点单独拎出来",
+   "en": "Cleft sentences for emphasis",
+   "slot": "It is … that …；What … is …",
+   "example": {
+    "en": "What matters most is delivery time.",
+    "zh": "最要紧的是交期。"
+   },
+   "typical_error": {
+    "wrong": "The most matter is delivery time. / It is I need more time.",
+    "right": "What matters most is delivery time. / What I need is more time.",
+    "why_zh": "中文加“是”就能强调。英文要换成 It is… that 或 What… is 的句式。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g34",
+    "g35"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "204",
+     "205"
+    ],
+    "cefrj_level": "B2.1",
+    "note_zh": ""
+   }
+  },
+  {
+   "id": "g45",
+   "order": 45,
+   "level": "C1",
+   "stage": "clause",
+   "zh": "否定词开头要倒装",
+   "en": "Inversion after negative adverbials",
+   "slot": "Not only / Never / Hardly + 助动词 + 主语 + 动词",
+   "example": {
+    "en": "Not only did they miss the deadline, but they also ignored our emails.",
+    "zh": "他们不但误了期限，还不回我们的邮件。"
+   },
+   "typical_error": {
+    "wrong": "Not only they missed the deadline…",
+    "right": "Not only did they miss the deadline…",
+    "why_zh": "中文“不但”放前面，后面不用动。英文要像提问一样倒装。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g09",
+    "g44"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "234"
+    ],
+    "cefrj_level": "B1.1–B2.2",
+    "note_zh": "核心清单放 C1，EGP 从 B2 到 C2。"
+   }
+  },
+  {
+   "id": "g46",
+   "order": 46,
+   "level": "C1",
+   "stage": "clause",
+   "zh": "省掉 if：正式的条件句",
+   "en": "Formal conditionals without if",
+   "slot": "Should you + 原形；Had + 主语 + 过去分词；Were + 主语 + to do",
+   "example": {
+    "en": "Should you have any questions, please let me know.",
+    "zh": "如有疑问，请告诉我。"
+   },
+   "typical_error": {
+    "wrong": "If should you have any questions…",
+    "right": "Should you have any questions… / If you have any questions…",
+    "why_zh": "商务信里很常见，多数人只会 if。省掉 if，才把助动词提前，两样不能同时用。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g41",
+    "g45"
+   ],
+   "level_basis": {
+    "cefrj_items": [
+     "224",
+     "231"
+    ],
+    "cefrj_level": "B2.1–B2.2",
+    "note_zh": "EGP 把 should 倒装放 C1。"
+   }
+  },
+  {
+   "id": "g47",
+   "order": 47,
+   "level": "C1",
+   "stage": "discourse",
+   "zh": "把话说圆：缓和语气",
+   "en": "Hedging and stance",
+   "slot": "It seems (that) …；… tends to …；I'd be inclined to …",
+   "example": {
+    "en": "It seems there may have been a misunderstanding.",
+    "zh": "看来可能有些误会。"
+   },
+   "typical_error": {
+    "wrong": "You are wrong. / Your price is too high.",
+    "right": "I'm not sure that's quite right. / The price is a little higher than we'd hoped.",
+    "why_zh": "直译中文容易显得生硬。英文用 seem、might、a little 留余地，意思不变，对方好接。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g24",
+    "g33"
+   ],
+   "level_basis": {
+    "cefrj_items": [],
+    "cefrj_level": null,
+    "note_zh": "CEFR-J 没有这一项，等级是判断。"
+   }
+  },
+  {
+   "id": "g48",
+   "order": 48,
+   "level": "C1",
+   "stage": "discourse",
+   "zh": "名词化和信息顺序",
+   "en": "Nominalisation and information flow",
+   "slot": "旧信息在前，新信息在后；动词 → 名词当主语",
+   "example": {
+    "en": "The delay was caused by a shortage of parts. This shortage may last until March.",
+    "zh": "延误是因为缺零件，这种短缺可能到三月。"
+   },
+   "typical_error": {
+    "wrong": "This problem, our factory we can solve it.",
+    "right": "This is a problem our factory can solve.",
+    "why_zh": "中文先抛话题再评论。英文把话题接进句子结构，用被动和名词化让前后句咬住。"
+   },
+   "error_basis": [
+    "judgement"
+   ],
+   "prereq": [
+    "g25",
+    "g30",
+    "g43"
+   ],
+   "level_basis": {
+    "cefrj_items": [],
+    "cefrj_level": null,
+    "note_zh": "CEFR-J 没有这一项，等级是判断。"
+   }
+  }
+ ]
+}

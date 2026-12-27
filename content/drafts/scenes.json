@@ -1,0 +1,1465 @@
+{
+ "version": "draft-1",
+ "date": "2026-12-28",
+ "about_zh": "36 个场景，8 大类，A2 到 C1。每个场景一个交际目标、6 到 8 句关键表达。全部自己写的，等级是判断。急救和报警的号码各国不同，要按用户所在地显示。",
+ "domains": [
+  {
+   "id": "life",
+   "zh": "生活"
+  },
+  {
+   "id": "travel",
+   "zh": "旅行"
+  },
+  {
+   "id": "work",
+   "zh": "职场"
+  },
+  {
+   "id": "trade",
+   "zh": "外贸"
+  },
+  {
+   "id": "study",
+   "zh": "学习"
+  },
+  {
+   "id": "social",
+   "zh": "社交和情感"
+  },
+  {
+   "id": "media",
+   "zh": "媒体"
+  },
+  {
+   "id": "emergency",
+   "zh": "紧急情况"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "domain": "life",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "点餐",
+   "title_en": "Ordering a meal",
+   "goal_zh": "点一份合口味的饭，说清忌口，再结账。",
+   "chunks": [
+    {
+     "en": "A table for two, please.",
+     "zh": "两位，谢谢。"
+    },
+    {
+     "en": "Could we see the menu?",
+     "zh": "能看下菜单吗？"
+    },
+    {
+     "en": "What do you recommend?",
+     "zh": "有什么推荐？"
+    },
+    {
+     "en": "I'll have the chicken, please.",
+     "zh": "我要鸡肉那份。"
+    },
+    {
+     "en": "Does this have nuts in it?",
+     "zh": "这里面有坚果吗？"
+    },
+    {
+     "en": "I'm allergic to seafood.",
+     "zh": "我海鲜过敏。"
+    },
+    {
+     "en": "Could we have the bill, please?",
+     "zh": "买单，谢谢。"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "domain": "life",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "买衣服换尺码",
+   "title_en": "Buying clothes in the right size",
+   "goal_zh": "找到合适的尺码，试穿，决定买不买。",
+   "chunks": [
+    {
+     "en": "I'm just looking, thanks.",
+     "zh": "我先随便看看，谢谢。"
+    },
+    {
+     "en": "Do you have this in a medium?",
+     "zh": "这款有中号吗？"
+    },
+    {
+     "en": "Can I try it on?",
+     "zh": "能试穿吗？"
+    },
+    {
+     "en": "It's a bit tight.",
+     "zh": "有点紧。"
+    },
+    {
+     "en": "Does it come in other colours?",
+     "zh": "还有别的颜色吗？"
+    },
+    {
+     "en": "I'll take it.",
+     "zh": "我要了。"
+    },
+    {
+     "en": "Can I pay by card?",
+     "zh": "能刷卡吗？"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "domain": "life",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "看房租房",
+   "title_en": "Viewing a flat to rent",
+   "goal_zh": "问清租金、押金、合同期，还有东西坏了谁修。",
+   "chunks": [
+    {
+     "en": "Is the flat still available?",
+     "zh": "这套房还在租吗？"
+    },
+    {
+     "en": "Does the rent include bills?",
+     "zh": "租金包水电吗？"
+    },
+    {
+     "en": "How much is the deposit?",
+     "zh": "押金多少？"
+    },
+    {
+     "en": "How long is the contract?",
+     "zh": "合同签多久？"
+    },
+    {
+     "en": "Who pays if something breaks?",
+     "zh": "东西坏了谁出钱修？"
+    },
+    {
+     "en": "When would I be able to move in?",
+     "zh": "我什么时候能搬进来？"
+    },
+    {
+     "en": "I'd like to think it over.",
+     "zh": "我想考虑一下。"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "domain": "life",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "约人上门修",
+   "title_en": "Getting something repaired",
+   "goal_zh": "说清哪儿坏了，约好时间和费用。",
+   "chunks": [
+    {
+     "en": "There's something wrong with the washing machine.",
+     "zh": "洗衣机出了点问题。"
+    },
+    {
+     "en": "It keeps making a strange noise.",
+     "zh": "它老是发出怪声。"
+    },
+    {
+     "en": "It stopped working this morning.",
+     "zh": "今天早上就坏了。"
+    },
+    {
+     "en": "How soon can you come?",
+     "zh": "最快什么时候能来？"
+    },
+    {
+     "en": "Do you charge for the visit?",
+     "zh": "上门收费吗？"
+    },
+    {
+     "en": "Roughly how much will it cost?",
+     "zh": "大概要多少钱？"
+    },
+    {
+     "en": "Could you call me before you come?",
+     "zh": "来之前能打个电话吗？"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "domain": "life",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "退货和投诉",
+   "title_en": "Returning a faulty product",
+   "goal_zh": "不吵架，把问题和要求说清楚，拿到退款或换货。",
+   "chunks": [
+    {
+     "en": "I bought this last week, and it's already stopped working.",
+     "zh": "我上周买的，已经坏了。"
+    },
+    {
+     "en": "I'd like a refund rather than a replacement.",
+     "zh": "我想退款，不想换货。"
+    },
+    {
+     "en": "I've got the receipt here.",
+     "zh": "收据在这儿。"
+    },
+    {
+     "en": "That's not what I was told.",
+     "zh": "当时不是这么跟我说的。"
+    },
+    {
+     "en": "I understand it's not your fault, but …",
+     "zh": "我知道不是你的错，不过……"
+    },
+    {
+     "en": "Could I speak to the manager?",
+     "zh": "能找下经理吗？"
+    },
+    {
+     "en": "When can I expect to hear from you?",
+     "zh": "我什么时候能收到答复？"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "domain": "travel",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "酒店入住",
+   "title_en": "Checking in at a hotel",
+   "goal_zh": "办好入住，问清早餐、网络和退房时间。",
+   "chunks": [
+    {
+     "en": "I have a reservation for two nights.",
+     "zh": "我订了两晚。"
+    },
+    {
+     "en": "Could I have a quiet room?",
+     "zh": "能给我一间安静点的吗？"
+    },
+    {
+     "en": "What time is breakfast?",
+     "zh": "早餐几点？"
+    },
+    {
+     "en": "What's the Wi-Fi password?",
+     "zh": "无线网密码是多少？"
+    },
+    {
+     "en": "The air conditioning isn't working.",
+     "zh": "空调坏了。"
+    },
+    {
+     "en": "What time do I need to check out?",
+     "zh": "几点前要退房？"
+    },
+    {
+     "en": "Can I leave my bags here?",
+     "zh": "行李能放这儿吗？"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "domain": "travel",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "问路和坐地铁",
+   "title_en": "Asking the way",
+   "goal_zh": "问到怎么走，再复述一遍确认。",
+   "chunks": [
+    {
+     "en": "Excuse me, how do I get to the museum?",
+     "zh": "请问博物馆怎么走？"
+    },
+    {
+     "en": "Is it far from here?",
+     "zh": "离这儿远吗？"
+    },
+    {
+     "en": "Which line should I take?",
+     "zh": "我该坐哪条线？"
+    },
+    {
+     "en": "Where do I change trains?",
+     "zh": "在哪儿换车？"
+    },
+    {
+     "en": "Go straight on and turn left.",
+     "zh": "直走，然后左转。"
+    },
+    {
+     "en": "It's next to the bank.",
+     "zh": "在银行旁边。"
+    },
+    {
+     "en": "So I turn left at the lights, right?",
+     "zh": "所以是在红绿灯那儿左转，对吧？"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "domain": "travel",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "改签机票",
+   "title_en": "Changing a flight",
+   "goal_zh": "改到合适的航班，问清差价和行李。",
+   "chunks": [
+    {
+     "en": "I'd like to change my flight.",
+     "zh": "我想改签。"
+    },
+    {
+     "en": "Is there anything earlier?",
+     "zh": "有更早的吗？"
+    },
+    {
+     "en": "Is there a fee for that?",
+     "zh": "要收手续费吗？"
+    },
+    {
+     "en": "Do I need to pay the difference?",
+     "zh": "要补差价吗？"
+    },
+    {
+     "en": "I'd prefer an aisle seat.",
+     "zh": "我想要靠过道的座位。"
+    },
+    {
+     "en": "Will my bags go straight through?",
+     "zh": "行李能直接托运到终点吗？"
+    },
+    {
+     "en": "Could you email me the new ticket?",
+     "zh": "能把新机票发到我邮箱吗？"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "domain": "travel",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "过入境检查",
+   "title_en": "Going through immigration",
+   "goal_zh": "简短、如实地回答来做什么、待多久、住哪儿。",
+   "chunks": [
+    {
+     "en": "I'm here on business.",
+     "zh": "我来出差。"
+    },
+    {
+     "en": "I'm staying for ten days.",
+     "zh": "我待十天。"
+    },
+    {
+     "en": "I'm staying at a hotel near the station.",
+     "zh": "我住车站附近的酒店。"
+    },
+    {
+     "en": "Here's my return ticket.",
+     "zh": "这是我的返程票。"
+    },
+    {
+     "en": "This is my first visit.",
+     "zh": "我第一次来。"
+    },
+    {
+     "en": "I have nothing to declare.",
+     "zh": "我没有要申报的。"
+    },
+    {
+     "en": "I'm sorry, I didn't understand the question.",
+     "zh": "不好意思，我没听懂这个问题。"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "domain": "travel",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "航班取消",
+   "title_en": "When your flight is cancelled",
+   "goal_zh": "问清原因和安排，争取改签、住宿或赔偿。",
+   "chunks": [
+    {
+     "en": "What are my options?",
+     "zh": "我有哪些选择？"
+    },
+    {
+     "en": "When's the next available flight?",
+     "zh": "下一班有位子的是什么时候？"
+    },
+    {
+     "en": "I have a connection to catch.",
+     "zh": "我还要赶转机。"
+    },
+    {
+     "en": "Will you cover the hotel?",
+     "zh": "酒店费用你们出吗？"
+    },
+    {
+     "en": "Am I entitled to compensation?",
+     "zh": "我能拿到赔偿吗？"
+    },
+    {
+     "en": "Is there any way you could put me on another airline?",
+     "zh": "能不能帮我转到别的航空公司？"
+    },
+    {
+     "en": "Could I have that in writing?",
+     "zh": "能给我书面说明吗？"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "domain": "work",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "第一天上班",
+   "title_en": "First day at work",
+   "goal_zh": "介绍自己，记住同事叫什么、负责什么。",
+   "chunks": [
+    {
+     "en": "Hi, I'm new here.",
+     "zh": "你好，我是新来的。"
+    },
+    {
+     "en": "I'm in the sales team.",
+     "zh": "我在销售组。"
+    },
+    {
+     "en": "Sorry, what was your name again?",
+     "zh": "不好意思，你叫什么来着？"
+    },
+    {
+     "en": "What do you work on?",
+     "zh": "你负责哪一块？"
+    },
+    {
+     "en": "Where can I get some water?",
+     "zh": "在哪儿接水？"
+    },
+    {
+     "en": "Who should I ask about this?",
+     "zh": "这个该问谁？"
+    },
+    {
+     "en": "Nice to meet you all.",
+     "zh": "很高兴认识大家。"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "domain": "work",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "改会议时间",
+   "title_en": "Rescheduling a meeting",
+   "goal_zh": "说明原因，给出两个备选时间，最后敲定。",
+   "chunks": [
+    {
+     "en": "Something's come up.",
+     "zh": "临时有点事。"
+    },
+    {
+     "en": "Could we move it to Thursday?",
+     "zh": "能挪到周四吗？"
+    },
+    {
+     "en": "Would ten o'clock work for you?",
+     "zh": "十点你方便吗？"
+    },
+    {
+     "en": "I'm free any time after two.",
+     "zh": "我两点以后都有空。"
+    },
+    {
+     "en": "Sorry for the short notice.",
+     "zh": "抱歉通知得这么急。"
+    },
+    {
+     "en": "I'll send a new invite.",
+     "zh": "我重新发个会议邀请。"
+    },
+    {
+     "en": "So that's Thursday at ten, then.",
+     "zh": "那就是周四十点。"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "domain": "work",
+   "level": "B1",
+   "mode": "speaking",
+   "title_zh": "汇报进度",
+   "title_en": "Giving a progress update",
+   "goal_zh": "一分钟讲清做完什么、卡在哪儿、下一步做什么。",
+   "chunks": [
+    {
+     "en": "So far, we've finished the first part.",
+     "zh": "到目前为止，第一部分做完了。"
+    },
+    {
+     "en": "We're on track to finish by Friday.",
+     "zh": "按进度周五能完成。"
+    },
+    {
+     "en": "We're running a little behind.",
+     "zh": "我们稍微落后了一点。"
+    },
+    {
+     "en": "The main problem is …",
+     "zh": "主要问题是……"
+    },
+    {
+     "en": "I'm still waiting for …",
+     "zh": "我还在等……"
+    },
+    {
+     "en": "The next step is to …",
+     "zh": "下一步是……"
+    },
+    {
+     "en": "Is there anything you'd like me to go over?",
+     "zh": "有哪里要我再讲一下吗？"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "domain": "work",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "求职面试",
+   "title_en": "A job interview",
+   "goal_zh": "用具体例子证明能力，再问出一个好问题。",
+   "chunks": [
+    {
+     "en": "I've been working in this field for five years.",
+     "zh": "我在这行做了五年。"
+    },
+    {
+     "en": "One example that comes to mind is …",
+     "zh": "我想到的一个例子是……"
+    },
+    {
+     "en": "I was responsible for …",
+     "zh": "我当时负责……"
+    },
+    {
+     "en": "What I learned from that was …",
+     "zh": "我从中学到的是……"
+    },
+    {
+     "en": "I work well under pressure.",
+     "zh": "我抗压能力不错。"
+    },
+    {
+     "en": "What does a typical day look like?",
+     "zh": "平时一天的工作是什么样？"
+    },
+    {
+     "en": "What are the next steps?",
+     "zh": "接下来的流程是什么？"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "domain": "work",
+   "level": "C1",
+   "mode": "both",
+   "title_zh": "主持有分歧的会",
+   "title_en": "Chairing a tense meeting",
+   "goal_zh": "让两边都说完，把分歧收窄，定下谁做什么。",
+   "chunks": [
+    {
+     "en": "Let's hear both sides before we decide.",
+     "zh": "先听完两边再决定。"
+    },
+    {
+     "en": "If I could just come in here, …",
+     "zh": "容我插一句，……"
+    },
+    {
+     "en": "I'm conscious of time, so …",
+     "zh": "时间有限，所以……"
+    },
+    {
+     "en": "It sounds as though we agree on the goal.",
+     "zh": "听起来目标上大家是一致的。"
+    },
+    {
+     "en": "Where we differ is …",
+     "zh": "我们的分歧在于……"
+    },
+    {
+     "en": "Let's park that for now.",
+     "zh": "这个先放一放。"
+    },
+    {
+     "en": "Can I suggest a compromise?",
+     "zh": "我提个折中的办法？"
+    },
+    {
+     "en": "Who's going to take this forward?",
+     "zh": "这件事谁来跟？"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "domain": "trade",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "展会接待",
+   "title_en": "Welcoming a visitor to your stand",
+   "goal_zh": "打开话题，问出对方做什么、要什么，留下联系方式。",
+   "chunks": [
+    {
+     "en": "Hello, how can I help you?",
+     "zh": "您好，需要帮忙吗？"
+    },
+    {
+     "en": "Please feel free to look around.",
+     "zh": "您随便看。"
+    },
+    {
+     "en": "What kind of business are you in?",
+     "zh": "您做哪方面的生意？"
+    },
+    {
+     "en": "Where are you based?",
+     "zh": "您公司在哪儿？"
+    },
+    {
+     "en": "This is one of our best sellers.",
+     "zh": "这是我们卖得最好的产品之一。"
+    },
+    {
+     "en": "Here's my card.",
+     "zh": "这是我的名片。"
+    },
+    {
+     "en": "Could I have your email address?",
+     "zh": "方便留个邮箱吗？"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "domain": "trade",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "介绍产品",
+   "title_en": "Presenting a product",
+   "goal_zh": "说清材料、用途，还有跟别家的不同。",
+   "chunks": [
+    {
+     "en": "It's made of …",
+     "zh": "它是用……做的。"
+    },
+    {
+     "en": "It comes in three sizes.",
+     "zh": "有三种尺寸。"
+    },
+    {
+     "en": "What makes it different is …",
+     "zh": "它不一样的地方在于……"
+    },
+    {
+     "en": "It's designed for everyday use.",
+     "zh": "它是为日常使用设计的。"
+    },
+    {
+     "en": "You can try it yourself.",
+     "zh": "您可以亲手试试。"
+    },
+    {
+     "en": "We can add your logo.",
+     "zh": "我们可以加上您的标志。"
+    },
+    {
+     "en": "How many were you thinking of ordering?",
+     "zh": "您大概想订多少？"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "domain": "trade",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "寄样和跟进",
+   "title_en": "Sending samples and following up",
+   "goal_zh": "确认样品要求和地址，寄出后礼貌追问反馈。",
+   "chunks": [
+    {
+     "en": "Which ones would you like samples of?",
+     "zh": "您想要哪几款的样品？"
+    },
+    {
+     "en": "The samples are free, but you pay for shipping.",
+     "zh": "样品免费，运费您付。"
+    },
+    {
+     "en": "We sent them out this morning.",
+     "zh": "今天早上寄出了。"
+    },
+    {
+     "en": "Here's the tracking number.",
+     "zh": "这是快递单号。"
+    },
+    {
+     "en": "Did the samples arrive safely?",
+     "zh": "样品顺利收到了吗？"
+    },
+    {
+     "en": "What did you think of them?",
+     "zh": "您觉得怎么样？"
+    },
+    {
+     "en": "Is there anything you'd like us to change?",
+     "zh": "有什么要我们改的吗？"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "domain": "trade",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "谈价格和起订量",
+   "title_en": "Negotiating price and minimum order",
+   "goal_zh": "不白白降价，拿数量、付款方式或交期来换。",
+   "chunks": [
+    {
+     "en": "What sort of quantity are we talking about?",
+     "zh": "大概要多少数量？"
+    },
+    {
+     "en": "Our minimum order is 1,000 units.",
+     "zh": "我们最低起订 1,000 个。"
+    },
+    {
+     "en": "We could bring the price down if you ordered more.",
+     "zh": "您多订一些，价格可以往下降。"
+    },
+    {
+     "en": "That's below our cost.",
+     "zh": "这价低于我们的成本了。"
+    },
+    {
+     "en": "We can't go any lower without changing the material.",
+     "zh": "不换材料的话，没法再低了。"
+    },
+    {
+     "en": "What if you paid half upfront?",
+     "zh": "如果您先付一半呢？"
+    },
+    {
+     "en": "I'd have to check with my boss on that.",
+     "zh": "这个我得问下老板。"
+    },
+    {
+     "en": "Let's meet in the middle.",
+     "zh": "我们各让一步吧。"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "domain": "trade",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "解释交期延误",
+   "title_en": "Explaining a delay",
+   "goal_zh": "先认错，说明原因，给出新日期和补救办法。",
+   "chunks": [
+    {
+     "en": "I'm afraid I have some bad news.",
+     "zh": "恐怕有个坏消息。"
+    },
+    {
+     "en": "We're going to miss the original date.",
+     "zh": "原定日期赶不上了。"
+    },
+    {
+     "en": "The delay was caused by …",
+     "zh": "延误是因为……"
+    },
+    {
+     "en": "We expect to ship by the 15th.",
+     "zh": "预计 15 号前发货。"
+    },
+    {
+     "en": "We can send part of the order first.",
+     "zh": "我们可以先发一部分。"
+    },
+    {
+     "en": "We'll cover the extra shipping cost.",
+     "zh": "多出来的运费我们承担。"
+    },
+    {
+     "en": "I should have told you sooner.",
+     "zh": "我该早点告诉您的。"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "domain": "trade",
+   "level": "C1",
+   "mode": "both",
+   "title_zh": "处理质量索赔",
+   "title_en": "Handling a quality claim",
+   "goal_zh": "先查清事实，不急着认赔，也不推责，谈出双方都能接受的办法。",
+   "chunks": [
+    {
+     "en": "We take this very seriously.",
+     "zh": "我们很重视这件事。"
+    },
+    {
+     "en": "Could you send us some photos of the damage?",
+     "zh": "能发几张损坏的照片吗？"
+    },
+    {
+     "en": "How many units are affected?",
+     "zh": "有多少件受影响？"
+    },
+    {
+     "en": "Before we go any further, I'd like to establish …",
+     "zh": "往下谈之前，我想先弄清……"
+    },
+    {
+     "en": "That falls outside what we agreed.",
+     "zh": "这不在我们约定的范围内。"
+    },
+    {
+     "en": "We're prepared to offer a partial refund.",
+     "zh": "我们愿意退一部分款。"
+    },
+    {
+     "en": "As a gesture of goodwill, we'd like to …",
+     "zh": "为表诚意，我们愿意……"
+    },
+    {
+     "en": "What would you consider a fair solution?",
+     "zh": "您觉得怎样处理才公平？"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "domain": "study",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "课堂提问",
+   "title_en": "Asking questions in class",
+   "goal_zh": "没听懂时敢开口，问清作业要求。",
+   "chunks": [
+    {
+     "en": "Could you explain that again?",
+     "zh": "能再讲一遍吗？"
+    },
+    {
+     "en": "What page are we on?",
+     "zh": "我们在第几页？"
+    },
+    {
+     "en": "How do you say this in English?",
+     "zh": "这个用英语怎么说？"
+    },
+    {
+     "en": "Is this the right answer?",
+     "zh": "这个答案对吗？"
+    },
+    {
+     "en": "When is the homework due?",
+     "zh": "作业什么时候交？"
+    },
+    {
+     "en": "Can I work with you?",
+     "zh": "我能跟你一组吗？"
+    },
+    {
+     "en": "I haven't finished yet.",
+     "zh": "我还没做完。"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "domain": "study",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "小组分工",
+   "title_en": "Dividing up group work",
+   "goal_zh": "说出想做哪一块，定下分工和截止时间。",
+   "chunks": [
+    {
+     "en": "Shall we divide up the work?",
+     "zh": "我们分下工吧？"
+    },
+    {
+     "en": "I don't mind doing the slides.",
+     "zh": "幻灯片我来做也行。"
+    },
+    {
+     "en": "Who wants to do the introduction?",
+     "zh": "开头谁来讲？"
+    },
+    {
+     "en": "I think we should start with …",
+     "zh": "我觉得应该先从……开始。"
+    },
+    {
+     "en": "That's a good point.",
+     "zh": "说得有道理。"
+    },
+    {
+     "en": "How about meeting on Wednesday?",
+     "zh": "周三碰个头怎么样？"
+    },
+    {
+     "en": "Let's set a deadline.",
+     "zh": "我们定个截止时间吧。"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "domain": "study",
+   "level": "B2",
+   "mode": "listening",
+   "title_zh": "听讲座抓要点",
+   "title_en": "Following a lecture",
+   "goal_zh": "听出结构词，记下三个要点和一个例子。",
+   "chunks": [
+    {
+     "en": "Today I'm going to look at …",
+     "zh": "今天我要讲……"
+    },
+    {
+     "en": "There are three main reasons for this.",
+     "zh": "主要原因有三个。"
+    },
+    {
+     "en": "Let me give you an example.",
+     "zh": "我举个例子。"
+    },
+    {
+     "en": "In other words, …",
+     "zh": "换句话说，……"
+    },
+    {
+     "en": "On the other hand, …",
+     "zh": "另一方面，……"
+    },
+    {
+     "en": "This brings me to my next point.",
+     "zh": "这就引出下一点。"
+    },
+    {
+     "en": "To go back to what I said earlier, …",
+     "zh": "回到我刚才说的，……"
+    },
+    {
+     "en": "The key point here is …",
+     "zh": "这里的关键是……"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "domain": "study",
+   "level": "C1",
+   "mode": "both",
+   "title_zh": "报告后的答疑",
+   "title_en": "Handling questions after a talk",
+   "goal_zh": "接住难题，答不上来也不慌。",
+   "chunks": [
+    {
+     "en": "I'm glad you asked that.",
+     "zh": "很高兴你问到这个。"
+    },
+    {
+     "en": "If I understand your question correctly, …",
+     "zh": "如果我没理解错你的问题，……"
+    },
+    {
+     "en": "There are two parts to that question.",
+     "zh": "这个问题分两部分。"
+    },
+    {
+     "en": "The evidence points to …",
+     "zh": "证据指向……"
+    },
+    {
+     "en": "I'd be cautious about drawing that conclusion.",
+     "zh": "得出这个结论我会很谨慎。"
+    },
+    {
+     "en": "That's beyond the scope of this talk.",
+     "zh": "这超出了今天的范围。"
+    },
+    {
+     "en": "I'm happy to discuss that afterwards.",
+     "zh": "会后我很乐意再聊。"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "domain": "social",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "认识新朋友",
+   "title_en": "Making a new friend",
+   "goal_zh": "聊五分钟，找到一个共同点，留下联系方式。",
+   "chunks": [
+    {
+     "en": "Hi, I don't think we've met.",
+     "zh": "嗨，我们应该没见过。"
+    },
+    {
+     "en": "Where are you from?",
+     "zh": "你是哪里人？"
+    },
+    {
+     "en": "What do you do in your free time?",
+     "zh": "你平时喜欢做什么？"
+    },
+    {
+     "en": "Me too!",
+     "zh": "我也是！"
+    },
+    {
+     "en": "How long have you lived here?",
+     "zh": "你在这儿住多久了？"
+    },
+    {
+     "en": "Do you want to get a coffee sometime?",
+     "zh": "改天一起喝杯咖啡？"
+    },
+    {
+     "en": "Can I add you on WeChat?",
+     "zh": "能加个微信吗？"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "domain": "social",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "婉拒邀请",
+   "title_en": "Turning down an invitation",
+   "goal_zh": "说不，但不伤感情，再留个下次的机会。",
+   "chunks": [
+    {
+     "en": "Thanks for asking, but …",
+     "zh": "谢谢你叫我，不过……"
+    },
+    {
+     "en": "I'd love to, but I can't.",
+     "zh": "我很想去，但去不了。"
+    },
+    {
+     "en": "I've already got plans.",
+     "zh": "我已经有安排了。"
+    },
+    {
+     "en": "I'm not really in the mood tonight.",
+     "zh": "我今晚没什么心情。"
+    },
+    {
+     "en": "Maybe another time?",
+     "zh": "下次吧？"
+    },
+    {
+     "en": "Let me know how it goes.",
+     "zh": "回头跟我说说怎么样。"
+    },
+    {
+     "en": "Have fun!",
+     "zh": "玩得开心！"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "domain": "social",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "安慰朋友",
+   "title_en": "Comforting a friend",
+   "goal_zh": "先听，再说出你懂他的感受，不急着给建议。",
+   "chunks": [
+    {
+     "en": "You look a bit down.",
+     "zh": "你看起来有点低落。"
+    },
+    {
+     "en": "Do you want to talk about it?",
+     "zh": "想聊聊吗？"
+    },
+    {
+     "en": "I'm sorry to hear that.",
+     "zh": "听到这个我很难过。"
+    },
+    {
+     "en": "That must be really hard.",
+     "zh": "那一定很难受。"
+    },
+    {
+     "en": "It's not your fault.",
+     "zh": "这不怪你。"
+    },
+    {
+     "en": "Take your time.",
+     "zh": "慢慢来。"
+    },
+    {
+     "en": "I'm here if you need me.",
+     "zh": "需要的话我都在。"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "domain": "social",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "吵架后道歉",
+   "title_en": "Making up after an argument",
+   "goal_zh": "承认具体错在哪儿，听对方说完，说好下次怎么做。",
+   "chunks": [
+    {
+     "en": "I've been thinking about what I said.",
+     "zh": "我一直在想我说过的话。"
+    },
+    {
+     "en": "I shouldn't have said that.",
+     "zh": "我不该那么说。"
+    },
+    {
+     "en": "I didn't mean to hurt you.",
+     "zh": "我不是有意伤你的。"
+    },
+    {
+     "en": "I can see why you were upset.",
+     "zh": "我明白你为什么生气。"
+    },
+    {
+     "en": "What I was trying to say was …",
+     "zh": "我当时想说的是……"
+    },
+    {
+     "en": "Can we start over?",
+     "zh": "我们能重新来过吗？"
+    },
+    {
+     "en": "Next time, I'll try to …",
+     "zh": "下次我会尽量……"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "domain": "social",
+   "level": "C1",
+   "mode": "both",
+   "title_zh": "和家人谈一个重大决定",
+   "title_en": "Talking your family through a big decision",
+   "goal_zh": "说清理由，承认风险，争取理解，不求争赢。",
+   "chunks": [
+    {
+     "en": "I know this isn't what you were hoping for.",
+     "zh": "我知道这不是你们希望的。"
+    },
+    {
+     "en": "I've given it a lot of thought.",
+     "zh": "我认真想过很久。"
+    },
+    {
+     "en": "It's not that I don't value your advice.",
+     "zh": "不是我不重视你们的建议。"
+    },
+    {
+     "en": "What worries you most about it?",
+     "zh": "你们最担心的是哪一点？"
+    },
+    {
+     "en": "I'd rather try and fail than never know.",
+     "zh": "我宁愿试了失败，也不想一辈子不知道结果。"
+    },
+    {
+     "en": "Even if it doesn't work out, …",
+     "zh": "就算最后没成，……"
+    },
+    {
+     "en": "All I'm asking for is your support.",
+     "zh": "我只想要你们的支持。"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "domain": "media",
+   "level": "B1",
+   "mode": "listening",
+   "title_zh": "听天气和新闻快讯",
+   "title_en": "News bulletin and weather",
+   "goal_zh": "听一遍，说出谁、在哪儿、发生了什么。",
+   "chunks": [
+    {
+     "en": "Here are the main stories.",
+     "zh": "以下是主要新闻。"
+    },
+    {
+     "en": "Police say …",
+     "zh": "警方表示……"
+    },
+    {
+     "en": "Two people have been injured.",
+     "zh": "有两人受伤。"
+    },
+    {
+     "en": "The government has announced …",
+     "zh": "政府宣布……"
+    },
+    {
+     "en": "According to a new report, …",
+     "zh": "根据一份新报告，……"
+    },
+    {
+     "en": "Temperatures will drop tonight.",
+     "zh": "今晚气温会下降。"
+    },
+    {
+     "en": "There's a chance of rain.",
+     "zh": "可能有雨。"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "domain": "media",
+   "level": "B2",
+   "mode": "listening",
+   "title_zh": "听播客访谈",
+   "title_en": "Following a podcast interview",
+   "goal_zh": "听出嘉宾的立场和理由，分清事实和看法。",
+   "chunks": [
+    {
+     "en": "Thanks for having me.",
+     "zh": "谢谢邀请我来。"
+    },
+    {
+     "en": "What got you into this?",
+     "zh": "你怎么会做这一行？"
+    },
+    {
+     "en": "The thing is, …",
+     "zh": "问题是，……"
+    },
+    {
+     "en": "To be honest with you, …",
+     "zh": "说实话，……"
+    },
+    {
+     "en": "It turned out that …",
+     "zh": "结果发现……"
+    },
+    {
+     "en": "People tend to assume …",
+     "zh": "大家往往以为……"
+    },
+    {
+     "en": "That's a common misconception.",
+     "zh": "这是个常见的误解。"
+    },
+    {
+     "en": "What would you say to someone who …?",
+     "zh": "对……的人，你会说什么？"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "domain": "media",
+   "level": "C1",
+   "mode": "both",
+   "title_zh": "聊一条有争议的新闻",
+   "title_en": "Discussing a controversial story",
+   "goal_zh": "转述两边的观点，说出自己的看法，留有余地。",
+   "chunks": [
+    {
+     "en": "From what I've read, …",
+     "zh": "据我读到的，……"
+    },
+    {
+     "en": "It depends on who you ask.",
+     "zh": "这要看你问谁。"
+    },
+    {
+     "en": "Critics argue that …",
+     "zh": "批评者认为……"
+    },
+    {
+     "en": "There's more to it than that.",
+     "zh": "事情没那么简单。"
+    },
+    {
+     "en": "The headline is misleading.",
+     "zh": "标题有误导性。"
+    },
+    {
+     "en": "I'd take that with a pinch of salt.",
+     "zh": "这话我会打个折扣听。"
+    },
+    {
+     "en": "I can see both sides, but …",
+     "zh": "两边我都能理解，不过……"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "domain": "emergency",
+   "level": "A2",
+   "mode": "both",
+   "title_zh": "打急救电话",
+   "title_en": "Calling an ambulance",
+   "goal_zh": "先报地点，再说出了什么事，照对方说的做。",
+   "chunks": [
+    {
+     "en": "I need an ambulance.",
+     "zh": "我需要救护车。"
+    },
+    {
+     "en": "My address is …",
+     "zh": "我的地址是……"
+    },
+    {
+     "en": "My friend can't breathe.",
+     "zh": "我朋友喘不上气。"
+    },
+    {
+     "en": "He fell down the stairs.",
+     "zh": "他从楼梯上摔下来了。"
+    },
+    {
+     "en": "She won't wake up.",
+     "zh": "她叫不醒。"
+    },
+    {
+     "en": "Please come quickly.",
+     "zh": "请快点来。"
+    },
+    {
+     "en": "What should I do now?",
+     "zh": "我现在该怎么做？"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "domain": "emergency",
+   "level": "B1",
+   "mode": "both",
+   "title_zh": "看医生说症状",
+   "title_en": "Telling a doctor what's wrong",
+   "goal_zh": "说清哪儿不舒服、多久了、对什么过敏。",
+   "chunks": [
+    {
+     "en": "I've had a fever since yesterday.",
+     "zh": "我从昨天开始发烧。"
+    },
+    {
+     "en": "It hurts when I swallow.",
+     "zh": "吞东西时疼。"
+    },
+    {
+     "en": "It comes and goes.",
+     "zh": "一阵一阵的。"
+    },
+    {
+     "en": "I'm allergic to penicillin.",
+     "zh": "我对青霉素过敏。"
+    },
+    {
+     "en": "I'm not taking any medicine.",
+     "zh": "我没在吃药。"
+    },
+    {
+     "en": "How often should I take this?",
+     "zh": "这药多久吃一次？"
+    },
+    {
+     "en": "When should I come back?",
+     "zh": "我什么时候来复诊？"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "domain": "emergency",
+   "level": "B2",
+   "mode": "both",
+   "title_zh": "报案：东西被偷",
+   "title_en": "Reporting a theft",
+   "goal_zh": "按时间顺序讲清经过，描述物品，拿到报案证明。",
+   "chunks": [
+    {
+     "en": "I'd like to report a theft.",
+     "zh": "我要报案，东西被偷了。"
+    },
+    {
+     "en": "My bag was stolen on the train.",
+     "zh": "我的包在火车上被偷了。"
+    },
+    {
+     "en": "I only noticed when I got off.",
+     "zh": "我下车才发现。"
+    },
+    {
+     "en": "It must have happened between … and …",
+     "zh": "应该是在……到……之间。"
+    },
+    {
+     "en": "There was a passport inside.",
+     "zh": "里面有护照。"
+    },
+    {
+     "en": "I didn't get a good look at him.",
+     "zh": "我没看清他的样子。"
+    },
+    {
+     "en": "I need a police report for my insurance.",
+     "zh": "我要报案证明，办保险用。"
+    }
+   ]
+  }
+ ]
+}

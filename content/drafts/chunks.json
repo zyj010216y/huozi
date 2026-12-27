@@ -1,0 +1,1121 @@
+{
+ "version": "draft-1",
+ "date": "2026-12-28",
+ "about_zh": "120 句高频口语块，按用途分 8 类。凭自己的语言知识写的，没有抄 PHRASE List、PHaVE List 或 Academic Formulas List。等级是判断。“…”是可替换的空位。",
+ "functions": [
+  {
+   "id": "opening",
+   "zh": "开场"
+  },
+  {
+   "id": "clarifying",
+   "zh": "问清楚"
+  },
+  {
+   "id": "buying_time",
+   "zh": "争取时间"
+  },
+  {
+   "id": "disagreeing_politely",
+   "zh": "委婉反对"
+  },
+  {
+   "id": "negotiating",
+   "zh": "谈条件"
+  },
+  {
+   "id": "small_talk",
+   "zh": "闲聊"
+  },
+  {
+   "id": "confirming",
+   "zh": "确认"
+  },
+  {
+   "id": "closing",
+   "zh": "收尾"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "c001",
+   "function": "opening",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Do you have a minute?",
+   "zh": "你有空吗？说两句。",
+   "has_slot": false
+  },
+  {
+   "id": "c002",
+   "function": "opening",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Can I ask you something?",
+   "zh": "能问你个事吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c003",
+   "function": "opening",
+   "level": "A2",
+   "register": "neutral",
+   "en": "I'm calling about …",
+   "zh": "我打电话是想说……",
+   "has_slot": true
+  },
+  {
+   "id": "c004",
+   "function": "opening",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Thanks for making the time.",
+   "zh": "谢谢你抽空。",
+   "has_slot": false
+  },
+  {
+   "id": "c005",
+   "function": "opening",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I just wanted to check …",
+   "zh": "我就是想确认一下……",
+   "has_slot": true
+  },
+  {
+   "id": "c006",
+   "function": "opening",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I was wondering if …",
+   "zh": "不知道能不能……",
+   "has_slot": true
+  },
+  {
+   "id": "c007",
+   "function": "opening",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Is now a good time to talk?",
+   "zh": "现在方便说话吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c008",
+   "function": "opening",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Let's get started, shall we?",
+   "zh": "那我们开始吧？",
+   "has_slot": false
+  },
+  {
+   "id": "c009",
+   "function": "opening",
+   "level": "B1",
+   "register": "neutral",
+   "en": "The reason I'm calling is …",
+   "zh": "我打来是因为……",
+   "has_slot": true
+  },
+  {
+   "id": "c010",
+   "function": "opening",
+   "level": "B2",
+   "register": "neutral",
+   "en": "There's something I'd like to run by you.",
+   "zh": "有件事想听听你的意见。",
+   "has_slot": false
+  },
+  {
+   "id": "c011",
+   "function": "opening",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Before we start, could I just …?",
+   "zh": "开始之前，我能先……吗？",
+   "has_slot": true
+  },
+  {
+   "id": "c012",
+   "function": "opening",
+   "level": "B2",
+   "register": "formal",
+   "en": "I'd like to start by …",
+   "zh": "我想先从……说起。",
+   "has_slot": true
+  },
+  {
+   "id": "c013",
+   "function": "opening",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Let me give you a bit of background.",
+   "zh": "我先说下背景。",
+   "has_slot": false
+  },
+  {
+   "id": "c014",
+   "function": "opening",
+   "level": "B2",
+   "register": "casual",
+   "en": "Not to change the subject, but …",
+   "zh": "不是要岔开话题，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c015",
+   "function": "opening",
+   "level": "C1",
+   "register": "formal",
+   "en": "I'd like to pick up where we left off.",
+   "zh": "我想接着上次的往下谈。",
+   "has_slot": false
+  },
+  {
+   "id": "c016",
+   "function": "clarifying",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Sorry, could you say that again?",
+   "zh": "不好意思，能再说一遍吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c017",
+   "function": "clarifying",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Could you speak a bit more slowly?",
+   "zh": "能说慢一点吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c018",
+   "function": "clarifying",
+   "level": "A2",
+   "register": "neutral",
+   "en": "What does that mean?",
+   "zh": "那是什么意思？",
+   "has_slot": false
+  },
+  {
+   "id": "c019",
+   "function": "clarifying",
+   "level": "A2",
+   "register": "neutral",
+   "en": "How do you spell that?",
+   "zh": "怎么拼？",
+   "has_slot": false
+  },
+  {
+   "id": "c020",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I didn't quite catch that.",
+   "zh": "我没太听清。",
+   "has_slot": false
+  },
+  {
+   "id": "c021",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "What do you mean by …?",
+   "zh": "你说的……是什么意思？",
+   "has_slot": true
+  },
+  {
+   "id": "c022",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Could you give me an example?",
+   "zh": "能举个例子吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c023",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'm not sure I follow.",
+   "zh": "我没太跟上。",
+   "has_slot": false
+  },
+  {
+   "id": "c024",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "When you say …, do you mean …?",
+   "zh": "你说……，是指……吗？",
+   "has_slot": true
+  },
+  {
+   "id": "c025",
+   "function": "clarifying",
+   "level": "B1",
+   "register": "neutral",
+   "en": "So what you're saying is …",
+   "zh": "所以你的意思是……",
+   "has_slot": true
+  },
+  {
+   "id": "c026",
+   "function": "clarifying",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Could you walk me through it?",
+   "zh": "能一步步跟我讲讲吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c027",
+   "function": "clarifying",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Just so I understand, …",
+   "zh": "我确认下理解对不对，……",
+   "has_slot": true
+  },
+  {
+   "id": "c028",
+   "function": "clarifying",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Could you be a bit more specific?",
+   "zh": "能再具体点吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c029",
+   "function": "clarifying",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I think we're talking about two different things.",
+   "zh": "我们说的好像不是一回事。",
+   "has_slot": false
+  },
+  {
+   "id": "c030",
+   "function": "clarifying",
+   "level": "C1",
+   "register": "neutral",
+   "en": "Correct me if I'm wrong, but …",
+   "zh": "我说错了你纠正我，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c031",
+   "function": "buying_time",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Let me think.",
+   "zh": "我想想。",
+   "has_slot": false
+  },
+  {
+   "id": "c032",
+   "function": "buying_time",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Just a second.",
+   "zh": "稍等一下。",
+   "has_slot": false
+  },
+  {
+   "id": "c033",
+   "function": "buying_time",
+   "level": "A2",
+   "register": "neutral",
+   "en": "That's a good question.",
+   "zh": "这问题问得好。",
+   "has_slot": false
+  },
+  {
+   "id": "c034",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Let me check and get back to you.",
+   "zh": "我查一下再回复你。",
+   "has_slot": false
+  },
+  {
+   "id": "c035",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'll have to think about it.",
+   "zh": "我得考虑一下。",
+   "has_slot": false
+  },
+  {
+   "id": "c036",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "It depends, really.",
+   "zh": "其实得看情况。",
+   "has_slot": false
+  },
+  {
+   "id": "c037",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "How can I put this?",
+   "zh": "这话怎么说呢？",
+   "has_slot": false
+  },
+  {
+   "id": "c038",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Off the top of my head, …",
+   "zh": "我一下能想到的是……",
+   "has_slot": true
+  },
+  {
+   "id": "c039",
+   "function": "buying_time",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'd need to ask my manager.",
+   "zh": "我得问下我们经理。",
+   "has_slot": false
+  },
+  {
+   "id": "c040",
+   "function": "buying_time",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Can we come back to that later?",
+   "zh": "这个能待会儿再说吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c041",
+   "function": "buying_time",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I don't have the figures in front of me.",
+   "zh": "数字不在我手边。",
+   "has_slot": false
+  },
+  {
+   "id": "c042",
+   "function": "buying_time",
+   "level": "B2",
+   "register": "casual",
+   "en": "Let me sleep on it.",
+   "zh": "让我想一晚。",
+   "has_slot": false
+  },
+  {
+   "id": "c043",
+   "function": "buying_time",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Bear with me for a moment.",
+   "zh": "请稍等我一下。",
+   "has_slot": false
+  },
+  {
+   "id": "c044",
+   "function": "buying_time",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I'd rather not guess.",
+   "zh": "我不想乱猜。",
+   "has_slot": false
+  },
+  {
+   "id": "c045",
+   "function": "buying_time",
+   "level": "C1",
+   "register": "formal",
+   "en": "I wouldn't want to commit to anything yet.",
+   "zh": "我现在还不想把话说死。",
+   "has_slot": false
+  },
+  {
+   "id": "c046",
+   "function": "disagreeing_politely",
+   "level": "A2",
+   "register": "neutral",
+   "en": "I'm not sure about that.",
+   "zh": "这个我不太确定。",
+   "has_slot": false
+  },
+  {
+   "id": "c047",
+   "function": "disagreeing_politely",
+   "level": "A2",
+   "register": "neutral",
+   "en": "I see what you mean, but …",
+   "zh": "我懂你的意思，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c048",
+   "function": "disagreeing_politely",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I don't think that will work.",
+   "zh": "我觉得这样行不通。",
+   "has_slot": false
+  },
+  {
+   "id": "c049",
+   "function": "disagreeing_politely",
+   "level": "B1",
+   "register": "neutral",
+   "en": "That's not quite how I see it.",
+   "zh": "我的看法不太一样。",
+   "has_slot": false
+  },
+  {
+   "id": "c050",
+   "function": "disagreeing_politely",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'm afraid I can't agree with that.",
+   "zh": "这点我恐怕没法同意。",
+   "has_slot": false
+  },
+  {
+   "id": "c051",
+   "function": "disagreeing_politely",
+   "level": "B1",
+   "register": "neutral",
+   "en": "You may be right, but …",
+   "zh": "也许你是对的，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c052",
+   "function": "disagreeing_politely",
+   "level": "B1",
+   "register": "neutral",
+   "en": "That's true, but …",
+   "zh": "话是没错，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c053",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I take your point, but …",
+   "zh": "你说得有道理，不过……",
+   "has_slot": true
+  },
+  {
+   "id": "c054",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I have a few concerns about …",
+   "zh": "关于……，我有几点担心。",
+   "has_slot": true
+  },
+  {
+   "id": "c055",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "With respect, I think …",
+   "zh": "恕我直言，我觉得……",
+   "has_slot": true
+  },
+  {
+   "id": "c056",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "That may be the case, but …",
+   "zh": "情况可能是这样，但……",
+   "has_slot": true
+  },
+  {
+   "id": "c057",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I'd look at it slightly differently.",
+   "zh": "我会换个角度看。",
+   "has_slot": false
+  },
+  {
+   "id": "c058",
+   "function": "disagreeing_politely",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I'm not entirely convinced.",
+   "zh": "我还没完全被说服。",
+   "has_slot": false
+  },
+  {
+   "id": "c059",
+   "function": "disagreeing_politely",
+   "level": "C1",
+   "register": "neutral",
+   "en": "I can't help feeling that …",
+   "zh": "我总觉得……",
+   "has_slot": true
+  },
+  {
+   "id": "c060",
+   "function": "disagreeing_politely",
+   "level": "C1",
+   "register": "neutral",
+   "en": "Let's agree to disagree.",
+   "zh": "那就各自保留意见吧。",
+   "has_slot": false
+  },
+  {
+   "id": "c061",
+   "function": "negotiating",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Can you do a better price?",
+   "zh": "价格能再好点吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c062",
+   "function": "negotiating",
+   "level": "A2",
+   "register": "neutral",
+   "en": "That's a bit too expensive for us.",
+   "zh": "对我们来说有点贵。",
+   "has_slot": false
+  },
+  {
+   "id": "c063",
+   "function": "negotiating",
+   "level": "B1",
+   "register": "neutral",
+   "en": "What if we ordered more?",
+   "zh": "要是我们多订点呢？",
+   "has_slot": false
+  },
+  {
+   "id": "c064",
+   "function": "negotiating",
+   "level": "B1",
+   "register": "neutral",
+   "en": "What's the lowest you can go?",
+   "zh": "最低能到多少？",
+   "has_slot": false
+  },
+  {
+   "id": "c065",
+   "function": "negotiating",
+   "level": "B1",
+   "register": "neutral",
+   "en": "We could meet you halfway.",
+   "zh": "我们可以各让一步。",
+   "has_slot": false
+  },
+  {
+   "id": "c066",
+   "function": "negotiating",
+   "level": "B1",
+   "register": "neutral",
+   "en": "That works for us.",
+   "zh": "我们这边可以。",
+   "has_slot": false
+  },
+  {
+   "id": "c067",
+   "function": "negotiating",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Is there any room to move on the price?",
+   "zh": "价格还能谈吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c068",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "We'd be willing to …, as long as …",
+   "zh": "只要……，我们愿意……",
+   "has_slot": true
+  },
+  {
+   "id": "c069",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "In return, we'd need …",
+   "zh": "作为交换，我们需要……",
+   "has_slot": true
+  },
+  {
+   "id": "c070",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "That's as far as we can go.",
+   "zh": "我们只能让到这儿了。",
+   "has_slot": false
+  },
+  {
+   "id": "c071",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Let's put that in writing.",
+   "zh": "我们把这条写下来。",
+   "has_slot": false
+  },
+  {
+   "id": "c072",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "It's a deal-breaker for us.",
+   "zh": "这条谈不拢就没法做。",
+   "has_slot": false
+  },
+  {
+   "id": "c073",
+   "function": "negotiating",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Can we find some middle ground?",
+   "zh": "能不能找个折中的办法？",
+   "has_slot": false
+  },
+  {
+   "id": "c074",
+   "function": "negotiating",
+   "level": "C1",
+   "register": "formal",
+   "en": "We're open to discussing the terms.",
+   "zh": "条款可以再谈。",
+   "has_slot": false
+  },
+  {
+   "id": "c075",
+   "function": "negotiating",
+   "level": "C1",
+   "register": "formal",
+   "en": "Provided that …, we can go ahead.",
+   "zh": "只要……，我们就可以推进。",
+   "has_slot": true
+  },
+  {
+   "id": "c076",
+   "function": "small_talk",
+   "level": "A2",
+   "register": "neutral",
+   "en": "How was your weekend?",
+   "zh": "周末过得怎么样？",
+   "has_slot": false
+  },
+  {
+   "id": "c077",
+   "function": "small_talk",
+   "level": "A2",
+   "register": "neutral",
+   "en": "How's it going?",
+   "zh": "最近怎么样？",
+   "has_slot": false
+  },
+  {
+   "id": "c078",
+   "function": "small_talk",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Nice weather today, isn't it?",
+   "zh": "今天天气不错，是吧？",
+   "has_slot": false
+  },
+  {
+   "id": "c079",
+   "function": "small_talk",
+   "level": "A2",
+   "register": "neutral",
+   "en": "What do you do?",
+   "zh": "你是做什么的？",
+   "has_slot": false
+  },
+  {
+   "id": "c080",
+   "function": "small_talk",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Have you been here before?",
+   "zh": "你以前来过这儿吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c081",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "neutral",
+   "en": "How was your flight?",
+   "zh": "路上还顺利吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c082",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "neutral",
+   "en": "What brings you here?",
+   "zh": "你怎么会来这儿？",
+   "has_slot": false
+  },
+  {
+   "id": "c083",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Do you have any plans for the weekend?",
+   "zh": "周末有什么安排？",
+   "has_slot": false
+  },
+  {
+   "id": "c084",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "casual",
+   "en": "Tell me about it!",
+   "zh": "可不是嘛！",
+   "has_slot": false
+  },
+  {
+   "id": "c085",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "neutral",
+   "en": "That reminds me of …",
+   "zh": "这让我想起……",
+   "has_slot": true
+  },
+  {
+   "id": "c086",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "casual",
+   "en": "No way! Really?",
+   "zh": "不会吧！真的？",
+   "has_slot": false
+  },
+  {
+   "id": "c087",
+   "function": "small_talk",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I've heard a lot about you.",
+   "zh": "久仰，常听人提起你。",
+   "has_slot": false
+  },
+  {
+   "id": "c088",
+   "function": "small_talk",
+   "level": "B2",
+   "register": "casual",
+   "en": "It's a small world, isn't it?",
+   "zh": "世界真小，是吧？",
+   "has_slot": false
+  },
+  {
+   "id": "c089",
+   "function": "small_talk",
+   "level": "B2",
+   "register": "neutral",
+   "en": "How are you finding it so far?",
+   "zh": "到现在感觉怎么样？",
+   "has_slot": false
+  },
+  {
+   "id": "c090",
+   "function": "small_talk",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I couldn't agree more.",
+   "zh": "我太同意了。",
+   "has_slot": false
+  },
+  {
+   "id": "c091",
+   "function": "confirming",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Is that right?",
+   "zh": "对吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c092",
+   "function": "confirming",
+   "level": "A2",
+   "register": "neutral",
+   "en": "So that's Friday at three.",
+   "zh": "那就是周五三点。",
+   "has_slot": false
+  },
+  {
+   "id": "c093",
+   "function": "confirming",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Got it.",
+   "zh": "明白了。",
+   "has_slot": false
+  },
+  {
+   "id": "c094",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Let me repeat that back to you.",
+   "zh": "我复述一遍给你听。",
+   "has_slot": false
+  },
+  {
+   "id": "c095",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Just to confirm, …",
+   "zh": "再确认一下，……",
+   "has_slot": true
+  },
+  {
+   "id": "c096",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Could you send me that in an email?",
+   "zh": "能发封邮件给我吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c097",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Are we all on the same page?",
+   "zh": "大家理解一致吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c098",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "That makes sense.",
+   "zh": "有道理，明白。",
+   "has_slot": false
+  },
+  {
+   "id": "c099",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'll double-check that for you.",
+   "zh": "我再帮你核对一遍。",
+   "has_slot": false
+  },
+  {
+   "id": "c100",
+   "function": "confirming",
+   "level": "B1",
+   "register": "neutral",
+   "en": "As far as I know, …",
+   "zh": "据我所知，……",
+   "has_slot": true
+  },
+  {
+   "id": "c101",
+   "function": "confirming",
+   "level": "B2",
+   "register": "neutral",
+   "en": "If I've understood correctly, …",
+   "zh": "如果我没理解错，……",
+   "has_slot": true
+  },
+  {
+   "id": "c102",
+   "function": "confirming",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Does that sound right to you?",
+   "zh": "你看这样对吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c103",
+   "function": "confirming",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Let's go over the main points again.",
+   "zh": "我们把要点再过一遍。",
+   "has_slot": false
+  },
+  {
+   "id": "c104",
+   "function": "confirming",
+   "level": "B2",
+   "register": "neutral",
+   "en": "So we're agreed on that.",
+   "zh": "那这点就说定了。",
+   "has_slot": false
+  },
+  {
+   "id": "c105",
+   "function": "confirming",
+   "level": "C1",
+   "register": "formal",
+   "en": "For the avoidance of doubt, …",
+   "zh": "为免误会，……",
+   "has_slot": true
+  },
+  {
+   "id": "c106",
+   "function": "closing",
+   "level": "A2",
+   "register": "neutral",
+   "en": "I have to go now.",
+   "zh": "我得走了。",
+   "has_slot": false
+  },
+  {
+   "id": "c107",
+   "function": "closing",
+   "level": "A2",
+   "register": "neutral",
+   "en": "It was nice talking to you.",
+   "zh": "跟你聊天很开心。",
+   "has_slot": false
+  },
+  {
+   "id": "c108",
+   "function": "closing",
+   "level": "A2",
+   "register": "neutral",
+   "en": "See you on Monday.",
+   "zh": "周一见。",
+   "has_slot": false
+  },
+  {
+   "id": "c109",
+   "function": "closing",
+   "level": "A2",
+   "register": "neutral",
+   "en": "Thanks for your help.",
+   "zh": "谢谢你帮忙。",
+   "has_slot": false
+  },
+  {
+   "id": "c110",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Let's keep in touch.",
+   "zh": "保持联系。",
+   "has_slot": false
+  },
+  {
+   "id": "c111",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'll let you get back to work.",
+   "zh": "我就不耽误你工作了。",
+   "has_slot": false
+  },
+  {
+   "id": "c112",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Is there anything else?",
+   "zh": "还有别的事吗？",
+   "has_slot": false
+  },
+  {
+   "id": "c113",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I'll get back to you by Friday.",
+   "zh": "我周五前回复你。",
+   "has_slot": false
+  },
+  {
+   "id": "c114",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "I look forward to hearing from you.",
+   "zh": "期待你的回复。",
+   "has_slot": false
+  },
+  {
+   "id": "c115",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "Let me know if you have any questions.",
+   "zh": "有问题随时告诉我。",
+   "has_slot": false
+  },
+  {
+   "id": "c116",
+   "function": "closing",
+   "level": "B1",
+   "register": "neutral",
+   "en": "We're running out of time.",
+   "zh": "我们时间快到了。",
+   "has_slot": false
+  },
+  {
+   "id": "c117",
+   "function": "closing",
+   "level": "B2",
+   "register": "neutral",
+   "en": "Let's wrap things up.",
+   "zh": "我们收个尾吧。",
+   "has_slot": false
+  },
+  {
+   "id": "c118",
+   "function": "closing",
+   "level": "B2",
+   "register": "neutral",
+   "en": "To sum up, …",
+   "zh": "总结一下，……",
+   "has_slot": true
+  },
+  {
+   "id": "c119",
+   "function": "closing",
+   "level": "B2",
+   "register": "neutral",
+   "en": "I'd better let you go.",
+   "zh": "我不多打扰你了。",
+   "has_slot": false
+  },
+  {
+   "id": "c120",
+   "function": "closing",
+   "level": "C1",
+   "register": "formal",
+   "en": "On that note, let's call it a day.",
+   "zh": "那今天就到这儿吧。",
+   "has_slot": false
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "pages": ["pages/index/index", "pages/table/table"],
+  "subpackages": [{ "root": "lesson", "name": "lesson", "pages": ["pages/speak/speak"] }],
+  "window": {
+    "navigationBarTitleText": "活字报",
+    "navigationBarBackgroundColor": "#efe6d2",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#efe6d2"
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "__usePrivacyCheck__": true
+}

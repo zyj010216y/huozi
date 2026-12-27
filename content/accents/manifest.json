@@ -1,0 +1,4206 @@
+{
+  "generated": "2026-12-28",
+  "clips": 155,
+  "total_bytes": 2799519,
+  "downloaded_from_vctk_mb": 29.6,
+  "format": "MP3, mono, 24 kHz, 48 kbps",
+  "rules": [
+    "Do not try to identify any speaker.",
+    "Do not use these voices for voice cloning.",
+    "Remove a clip if the corpus owner or the speaker asks for it."
+  ],
+  "items": [
+    {
+      "id": "vctk_p301_226",
+      "file": "clips/vctk_p301_226.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "North Carolina",
+      "gender": "F",
+      "compare_set": "deal",
+      "duration_s": 4.94,
+      "bytes": 30189,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p301/p301_226_mic2.flac",
+        "sha256_original": "55b8f89c6b8089d1ae84e67695f56efb6c7e1ff251ec7d8edc36491a3bf3a165"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p301. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p307_226",
+      "file": "clips/vctk_p307_226.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Ontario",
+      "gender": "F",
+      "compare_set": "deal",
+      "duration_s": 3.68,
+      "bytes": 22701,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p307/p307_226_mic2.flac",
+        "sha256_original": "1f99957d9240534e842da10031bd0d8818d031af4a79a5dc1e47f45b8a3669b0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p307. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p229_139",
+      "file": "clips/vctk_p229_139.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "F",
+      "compare_set": "deal",
+      "duration_s": 3.2,
+      "bytes": 19821,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p229/p229_139_mic2.flac",
+        "sha256_original": "91b5447ff1b8173298fb43e2e3af1b334b53231ce51d7e8e0d93aef6ecf395db"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p229. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p251_131",
+      "file": "clips/vctk_p251_131.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "deal",
+      "duration_s": 3.03,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p251/p251_131_mic2.flac",
+        "sha256_original": "931ec7a4d2f1d8a8d52c0e2a9a1959d5834264bb7964e1a9e7df3e7b0b969cf7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p251. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_140",
+      "file": "clips/vctk_p283_140.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "deal",
+      "duration_s": 2.86,
+      "bytes": 17805,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_140_mic2.flac",
+        "sha256_original": "bc7ed2d60274d08d613aa41b36a9ae134728c4a24e96c5aecc7bf96c75e19daa"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_125",
+      "file": "clips/vctk_p261_125.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "deal",
+      "duration_s": 2.94,
+      "bytes": 18237,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_125_mic2.flac",
+        "sha256_original": "9483ac0e68035c29058570d68f2e5754c92278ff9b4e703a06014adada349dc0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p252_210",
+      "file": "clips/vctk_p252_210.mp3",
+      "transcript": "If not, a deal could take many months.",
+      "words": 8,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Edinburgh",
+      "gender": "M",
+      "compare_set": "deal",
+      "duration_s": 3.25,
+      "bytes": 20109,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p252/p252_210_mic2.flac",
+        "sha256_original": "4ab171262ba4515904bda4362745a587dfc22f23ea7804956dfb9920bfd6656e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p252. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p300_154",
+      "file": "clips/vctk_p300_154.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "California",
+      "gender": "F",
+      "compare_set": "pressure",
+      "duration_s": 3.97,
+      "bytes": 24429,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p300/p300_154_mic2.flac",
+        "sha256_original": "5945886656b853f61f702d4c1682364fdd5ea4df8ffdc9829f654a095bbad05c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p300. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 15.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p374_044",
+      "file": "clips/vctk_p374_044.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "Australian",
+      "accent_basis": "corpus speaker table",
+      "region": "English",
+      "gender": "M",
+      "compare_set": "pressure",
+      "duration_s": 2.78,
+      "bytes": 17229,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p374/p374_044_mic2.flac",
+        "sha256_original": "b16a58a251117c645e2fe6e0542bc93e714e0f6f223aa6ebe7133d15199294fc"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p374. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p243_151",
+      "file": "clips/vctk_p243_151.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "London",
+      "gender": "M",
+      "compare_set": "pressure",
+      "duration_s": 2.47,
+      "bytes": 15357,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p243/p243_151_mic2.flac",
+        "sha256_original": "aa0fc6df42300852177fb3687d5ca829cca87d01565f62fb62e7f44ab9cea4c0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p243. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p266_388",
+      "file": "clips/vctk_p266_388.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Athlone",
+      "gender": "F",
+      "compare_set": "pressure",
+      "duration_s": 2.35,
+      "bytes": 14637,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p266/p266_388_mic2.flac",
+        "sha256_original": "bc2cca8e880a5d5b7216ccf92a65944527b13a4650a43269f987ddeb82ce8c33"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p266. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "Just that put pressure on us."
+      }
+    },
+    {
+      "id": "vctk_p238_200",
+      "file": "clips/vctk_p238_200.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "pressure",
+      "duration_s": 3.12,
+      "bytes": 19245,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_200_mic2.flac",
+        "sha256_original": "f272840917f6adbeb19fcb52e367bf5f90dde89503fe3448b5378263ded817c8"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p264_151",
+      "file": "clips/vctk_p264_151.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "West Lothian",
+      "gender": "F",
+      "compare_set": "pressure",
+      "duration_s": 2.99,
+      "bytes": 18525,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p264/p264_151_mic2.flac",
+        "sha256_original": "04fb598fb774cd2323e66afadb84a7ce682120cbcd3c5d032f8f49b57a62b3f6"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p264. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_378",
+      "file": "clips/vctk_p253_378.mp3",
+      "transcript": "Does that put pressure on us?",
+      "words": 6,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "pressure",
+      "duration_s": 2.1,
+      "bytes": 13197,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_378_mic2.flac",
+        "sha256_original": "645b9191595e8cfe453f35937095cc9c24a433eb5d5bb71cf689bcba7f99ee02"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p330_244",
+      "file": "clips/vctk_p330_244.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "phones",
+      "duration_s": 3.23,
+      "bytes": 19965,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p330/p330_244_mic2.flac",
+        "sha256_original": "803b625fb945d563018945d6efb5a2ea6c85efa3c45d4691ab90553a6e000296"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p330. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 15.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p303_132",
+      "file": "clips/vctk_p303_132.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Toronto",
+      "gender": "F",
+      "compare_set": "phones",
+      "duration_s": 4.52,
+      "bytes": 27741,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p303/p303_132_mic2.flac",
+        "sha256_original": "4d3ce542246dcbc590b7e4ebce14440f0b5d27e297062931c9ac4c2d4926125b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p303. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p228_341",
+      "file": "clips/vctk_p228_341.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "F",
+      "compare_set": "phones",
+      "duration_s": 3.36,
+      "bytes": 20829,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p228/p228_341_mic2.flac",
+        "sha256_original": "3f219711652e4a7221a7348bbb9f82efd7797c994be19e6d6d24667c9bbb3776"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p228. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p245_348",
+      "file": "clips/vctk_p245_348.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "M",
+      "compare_set": "phones",
+      "duration_s": 2.97,
+      "bytes": 18381,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p245/p245_348_mic2.flac",
+        "sha256_original": "c40a9240a18a3563564c3240d837f026227b05eda92b738d3e667545e19fb45a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p245. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_383",
+      "file": "clips/vctk_p261_383.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "phones",
+      "duration_s": 2.52,
+      "bytes": 15645,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_383_mic2.flac",
+        "sha256_original": "504b2e991f93830a79e3dfb69e14699f85f8de89be79482fe914abbab445b6bf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p246_342",
+      "file": "clips/vctk_p246_342.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Selkirk",
+      "gender": "M",
+      "compare_set": "phones",
+      "duration_s": 3.28,
+      "bytes": 20253,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p246/p246_342_mic2.flac",
+        "sha256_original": "aeeeec02247e71175cf1491276a48f534e382cea96d9b7739ccac041ef0b8262"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p246. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_335",
+      "file": "clips/vctk_p253_335.mp3",
+      "transcript": "They should take their mobile phones.",
+      "words": 6,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "phones",
+      "duration_s": 2.59,
+      "bytes": 16077,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_335_mic2.flac",
+        "sha256_original": "98ba6a974100b1edce7a0eb8ef4e4deafbfc098a5c97b3c83453107bfb0cf326"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p311_086",
+      "file": "clips/vctk_p311_086.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Iowa",
+      "gender": "M",
+      "compare_set": "family",
+      "duration_s": 3.41,
+      "bytes": 21117,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p311/p311_086_mic2.flac",
+        "sha256_original": "8c70546808cd43c363aee9a8626d0f898ea9c63de7221186cae103eb40dfd73e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p311. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p343_388",
+      "file": "clips/vctk_p343_388.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Alberta",
+      "gender": "F",
+      "compare_set": "family",
+      "duration_s": 3.89,
+      "bytes": 23853,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p343/p343_388_mic2.flac",
+        "sha256_original": "2fa50d858156559451067c547758c66905ba7ec8f153a3163ae86b59f07df6ce"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p343. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 14.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p226_232",
+      "file": "clips/vctk_p226_232.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Surrey",
+      "gender": "M",
+      "compare_set": "family",
+      "duration_s": 3.57,
+      "bytes": 21981,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p226/p226_232_mic2.flac",
+        "sha256_original": "7e0e24d67c113d478add0b683dd30fe840f6fbe3308c923e4c0e51a0a5f7d396"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p226. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p245_218",
+      "file": "clips/vctk_p245_218.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "M",
+      "compare_set": "family",
+      "duration_s": 4.07,
+      "bytes": 25005,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p245/p245_218_mic2.flac",
+        "sha256_original": "ca5615942d233e2b923dadc4369ba3a480bc47cc185c4c1a7846b89018e8b657"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p245. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p260_223",
+      "file": "clips/vctk_p260_223.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Orkney",
+      "gender": "M",
+      "compare_set": "family",
+      "duration_s": 2.85,
+      "bytes": 17661,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p260/p260_223_mic2.flac",
+        "sha256_original": "aa22ced786d264302ca27a9c6cdddbe82871eb00af1a4bbb59ed0131c85f1596"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p260. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 1.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_228",
+      "file": "clips/vctk_p253_228.mp3",
+      "transcript": "My wife and family are the support system.",
+      "words": 8,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "family",
+      "duration_s": 3.08,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_228_mic2.flac",
+        "sha256_original": "b4b5722df2e2090d764c55da998c720ff787b92988167514ef649f6aff601acf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p339_307",
+      "file": "clips/vctk_p339_307.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Pennsylvania",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 2.92,
+      "bytes": 18093,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p339/p339_307_mic2.flac",
+        "sha256_original": "270e494c63c470818058ef3ef55aeea0170b19301cae60b6c2d2bd8f7837b72d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p339. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p231_186",
+      "file": "clips/vctk_p231_186.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 2.59,
+      "bytes": 16077,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p231/p231_186_mic2.flac",
+        "sha256_original": "0d8ce7b94045a7c3633c6a645f26e174eb982f9fc12cc7d4fb385e842454cd4e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p231. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p248_187",
+      "file": "clips/vctk_p248_187.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 2.43,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p248/p248_187_mic2.flac",
+        "sha256_original": "f2e5f9b372da225b46a70f5d26514a850b094a0a0fd59421563c0160f473ed84"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p248. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p245_247",
+      "file": "clips/vctk_p245_247.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "M",
+      "compare_set": "lookafter",
+      "duration_s": 2.94,
+      "bytes": 18237,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p245/p245_247_mic2.flac",
+        "sha256_original": "74d05850c839757048ba089aa6581aed90217b3ca0bb9b6d73a8061abe25fb5c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p245. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_186",
+      "file": "clips/vctk_p261_186.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 2.65,
+      "bytes": 16509,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_186_mic2.flac",
+        "sha256_original": "9742c9467db91825a23759670c40909451772c60eae49afe3d2bd589b6dbbbe2"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p262_183",
+      "file": "clips/vctk_p262_183.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Edinburgh",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 3.43,
+      "bytes": 21117,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p262/p262_183_mic2.flac",
+        "sha256_original": "0b643941e0ebdbc8935e675a42eb1fda30ceca91e10ad732cfa62c0525925b4e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p262. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_183",
+      "file": "clips/vctk_p253_183.mp3",
+      "transcript": "They need to look after themselves.",
+      "words": 6,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "lookafter",
+      "duration_s": 2.52,
+      "bytes": 15789,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_183_mic2.flac",
+        "sha256_original": "a825d663ed3797344c0e68e93070c7c1258ee07233b3325d8332ce3490f176e4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p233_163",
+      "file": "clips/vctk_p233_163.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Staffordshire",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 2.49,
+      "bytes": 15501,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p233/p233_163_mic2.flac",
+        "sha256_original": "60949ae7406051906f3888fb7bab0e2e125bd8cad1a1eee23b9909be8c78f195"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p233. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p376_286",
+      "file": "clips/vctk_p376_286.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "practice",
+      "duration_s": 2.46,
+      "bytes": 15357,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p376/p376_286_mic2.flac",
+        "sha256_original": "997dfc33271f598aa5e392e84e282387b5467553dfa2f05c187456f7de891792"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p376. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 17.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p288_393",
+      "file": "clips/vctk_p288_393.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 2.82,
+      "bytes": 17517,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p288/p288_393_mic2.flac",
+        "sha256_original": "7d0da846245c7c0ef3f88b26d0703a204a7caac85ba9ab2236ab1bea948476a9"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p288. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p335_049",
+      "file": "clips/vctk_p335_049.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "NewZealand",
+      "accent_basis": "corpus speaker table",
+      "region": "English",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 2.85,
+      "bytes": 17661,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p335/p335_049_mic2.flac",
+        "sha256_original": "f17ee5d93db0f5871dd6c0675caf2b70e80257f99023070b038be73f7f5589e0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p335. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_242",
+      "file": "clips/vctk_p238_242.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 3.07,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_242_mic2.flac",
+        "sha256_original": "4ad73fb281efa7db6ee9b80f1177c68af5840d32210a7924ede1443798d23280"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p249_157",
+      "file": "clips/vctk_p249_157.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Aberdeen",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 2.61,
+      "bytes": 16221,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p249/p249_157_mic2.flac",
+        "sha256_original": "38056670e165c91faa6e5ac83c18b92667263aec6183f1fc16fe62378371eb4c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p249. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p314_057",
+      "file": "clips/vctk_p314_057.mp3",
+      "transcript": "It is not normal practice.",
+      "words": 5,
+      "accent": "SouthAfrican",
+      "accent_basis": "corpus speaker table",
+      "region": "Cape Town",
+      "gender": "F",
+      "compare_set": "practice",
+      "duration_s": 2.78,
+      "bytes": 17229,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p314/p314_057_mic2.flac",
+        "sha256_original": "979de034e400aaf5a7042691c616727aa7764a0cdb350d4c0af1d772cc6927d2"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p314. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p330_422",
+      "file": "clips/vctk_p330_422.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "journey",
+      "duration_s": 3.35,
+      "bytes": 20685,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p330/p330_422_mic2.flac",
+        "sha256_original": "d949812c44ecad92cc34e6de843e38362a4e02537a3967d9ce0479686b2f6b37"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p330. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 15.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p303_227",
+      "file": "clips/vctk_p303_227.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Toronto",
+      "gender": "F",
+      "compare_set": "journey",
+      "duration_s": 4.97,
+      "bytes": 30477,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p303/p303_227_mic2.flac",
+        "sha256_original": "d9cd9bdb20d76251e4a9299d8731e3241ebc5016ae61428b6396bef5669c5780"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p303. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p277_432",
+      "file": "clips/vctk_p277_432.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "NE England",
+      "gender": "F",
+      "compare_set": "journey",
+      "duration_s": 3.09,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p277/p277_432_mic2.flac",
+        "sha256_original": "f8b69841ef50a857608a7dd2c5f4062aaa4284380a7d3d0d685af2f850624d2c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p277. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p298_227",
+      "file": "clips/vctk_p298_227.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Tipperary",
+      "gender": "M",
+      "compare_set": "journey",
+      "duration_s": 5.42,
+      "bytes": 33069,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p298/p298_227_mic2.flac",
+        "sha256_original": "d10c0792fd9f2fa66b01e0575d7ac5870b3d02e80ee15397e4a644a929387c1e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p298. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_472",
+      "file": "clips/vctk_p261_472.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "journey",
+      "duration_s": 2.78,
+      "bytes": 17229,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_472_mic2.flac",
+        "sha256_original": "76e017257552c6b7448db0c00fb177875b95255da2d9c070cb43e2695ddf8b34"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p263_468",
+      "file": "clips/vctk_p263_468.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Aberdeen",
+      "gender": "M",
+      "compare_set": "journey",
+      "duration_s": 2.43,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p263/p263_468_mic2.flac",
+        "sha256_original": "301b069d59c253bc32f02e1f3266ff0bd9965a8663bd2ceac1c2fd5a41c74a77"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p263. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p323_138",
+      "file": "clips/vctk_p323_138.mp3",
+      "transcript": "It's been a long, long journey.",
+      "words": 6,
+      "accent": "SouthAfrican",
+      "accent_basis": "corpus speaker table",
+      "region": "Pretoria",
+      "gender": "F",
+      "compare_set": "journey",
+      "duration_s": 3.63,
+      "bytes": 22413,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p323/p323_138_mic2.flac",
+        "sha256_original": "a1d72209d945ef4862c2ac7035151dd95ff9469cdaddb5a98f4c88d4c4e50a7a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p323. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p294_099",
+      "file": "clips/vctk_p294_099.mp3",
+      "transcript": "So is that it, then?",
+      "words": 5,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "San Francisco",
+      "gender": "F",
+      "compare_set": "isthatit",
+      "duration_s": 2.62,
+      "bytes": 16365,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p294/p294_099_mic2.flac",
+        "sha256_original": "b83be55d979dcc662a6ce901f48262deb095b4f55a6bf10bf4d9f8dc075c259a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p294. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p227_057",
+      "file": "clips/vctk_p227_057.mp3",
+      "transcript": "So is that it, then?",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Cumbria",
+      "gender": "M",
+      "compare_set": "isthatit",
+      "duration_s": 2.17,
+      "bytes": 13629,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p227/p227_057_mic2.flac",
+        "sha256_original": "efd8e3307cdc1746b623c6054ddc7eaa98c43d04625e244c5972815a5e2a3353"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p227. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_060",
+      "file": "clips/vctk_p283_060.mp3",
+      "transcript": "So is that it, then?",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "isthatit",
+      "duration_s": 2.32,
+      "bytes": 14493,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_060_mic2.flac",
+        "sha256_original": "3b25b79427fbc220f2b68b6928b39c089be78908ffc503e4772dab889291bc0b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_383",
+      "file": "clips/vctk_p238_383.mp3",
+      "transcript": "So is that it, then?",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "isthatit",
+      "duration_s": 2.91,
+      "bytes": 18093,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_383_mic2.flac",
+        "sha256_original": "09ab2ea0c263817b7ab345a5cb02f9cad9772cac876522b932ac4cdff4b6f2e7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p234_087",
+      "file": "clips/vctk_p234_087.mp3",
+      "transcript": "So is that it, then?",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "West Dumfries",
+      "gender": "F",
+      "compare_set": "isthatit",
+      "duration_s": 2.47,
+      "bytes": 15357,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p234/p234_087_mic2.flac",
+        "sha256_original": "82b67df25c65def402390ab3c5fdca298fffbf8eb174f3a3fe25a5e198999bb7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p234. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p312_217",
+      "file": "clips/vctk_p312_217.mp3",
+      "transcript": "Is it in the right place?",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Hamilton",
+      "gender": "F",
+      "compare_set": "rightplace",
+      "duration_s": 2.55,
+      "bytes": 15933,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p312/p312_217_mic2.flac",
+        "sha256_original": "e230f33e7c76d434963bcbc8bc819aa43c9b636140d63ecac3f04bf011aba9b4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p312. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 1.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p259_213",
+      "file": "clips/vctk_p259_213.mp3",
+      "transcript": "Is it in the right place?",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Nottingham",
+      "gender": "M",
+      "compare_set": "rightplace",
+      "duration_s": 2.22,
+      "bytes": 13917,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p259/p259_213_mic2.flac",
+        "sha256_original": "fd8e7186c2457d39df792ebeb5cd062729da61a2e049eb2b8c7ed78efba61b8a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p259. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 2.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_272",
+      "file": "clips/vctk_p283_272.mp3",
+      "transcript": "Is it in the right place?",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "rightplace",
+      "duration_s": 2.53,
+      "bytes": 15789,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_272_mic2.flac",
+        "sha256_original": "5003d85bb4077bdd67a601fa36e7b54a7e3bf2a90cd310b6cc14ec3cc62d7071"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_255",
+      "file": "clips/vctk_p238_255.mp3",
+      "transcript": "Is it in the right place?",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "rightplace",
+      "duration_s": 2.44,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_255_mic2.flac",
+        "sha256_original": "2cc533a23a616567af322d9058958cc7477f497e140dbc8fe43a702e0d6a771d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p247_219",
+      "file": "clips/vctk_p247_219.mp3",
+      "transcript": "Is it in the right place?",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Argyll",
+      "gender": "M",
+      "compare_set": "rightplace",
+      "duration_s": 2.74,
+      "bytes": 17085,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p247/p247_219_mic2.flac",
+        "sha256_original": "5fabf5a39dafcea893e1e2827a983f6f429cfb540668b6ae47a825f75e567fc0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p247. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p339_241",
+      "file": "clips/vctk_p339_241.mp3",
+      "transcript": "Are you going to win?",
+      "words": 5,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Pennsylvania",
+      "gender": "F",
+      "compare_set": "win",
+      "duration_s": 2.47,
+      "bytes": 15501,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p339/p339_241_mic2.flac",
+        "sha256_original": "c6705268625bc03c3e9b9a0686ea8e960e72fba7d0fb272d20e35544c39aed0f"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p339. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p270_320",
+      "file": "clips/vctk_p270_320.mp3",
+      "transcript": "Are you going to win?",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Yorkshire",
+      "gender": "M",
+      "compare_set": "win",
+      "duration_s": 1.92,
+      "bytes": 12189,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p270/p270_320_mic2.flac",
+        "sha256_original": "95f5fdc851efd31079270885868edbc2fcd4d038aec6678e90947526f4152a61"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p270. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_165",
+      "file": "clips/vctk_p283_165.mp3",
+      "transcript": "Are you going to win?",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "win",
+      "duration_s": 2.13,
+      "bytes": 13341,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_165_mic2.flac",
+        "sha256_original": "4cea6ee949e27dd30d61e6bc7a32f58507011ed1d5469cb17383dadf982ba469"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_169",
+      "file": "clips/vctk_p261_169.mp3",
+      "transcript": "Are you going to win?",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "win",
+      "duration_s": 1.88,
+      "bytes": 11901,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_169_mic2.flac",
+        "sha256_original": "93b44c7e46e6538f9181c2d3dba09fb881df5252a2dd02b14f35df88500ea719"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p234_204",
+      "file": "clips/vctk_p234_204.mp3",
+      "transcript": "Are you going to win?",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "West Dumfries",
+      "gender": "F",
+      "compare_set": "win",
+      "duration_s": 2.22,
+      "bytes": 13917,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p234/p234_204_mic2.flac",
+        "sha256_original": "49cecbb5d281a919cfa784f6a298f0ae018dac76fe93f6d1c5986b6133656d8d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p234. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p301_219",
+      "file": "clips/vctk_p301_219.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "North Carolina",
+      "gender": "F",
+      "compare_set": "notgood",
+      "duration_s": 3.87,
+      "bytes": 23853,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p301/p301_219_mic2.flac",
+        "sha256_original": "1c975b59d496efa9c4413adaf8dd550d5bfcbf9d6ffb8710b85fc60a5e678394"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p301. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p307_219",
+      "file": "clips/vctk_p307_219.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Ontario",
+      "gender": "F",
+      "compare_set": "notgood",
+      "duration_s": 2.69,
+      "bytes": 16653,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p307/p307_219_mic2.flac",
+        "sha256_original": "462ebe04d082152ca7ff2a4b073bce22b484741d681c1d8e6285faccbb1d91c1"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p307. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p230_224",
+      "file": "clips/vctk_p230_224.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Stockton-on-tees",
+      "gender": "F",
+      "compare_set": "notgood",
+      "duration_s": 2.53,
+      "bytes": 15789,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p230/p230_224_mic2.flac",
+        "sha256_original": "7f67eb460baa50e792695ff4438eb0419e006f8a88d88cea244c70087baf5c9c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p230. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_203",
+      "file": "clips/vctk_p283_203.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "notgood",
+      "duration_s": 2.69,
+      "bytes": 16797,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_203_mic2.flac",
+        "sha256_original": "75d3427c11cb83653612d7a99700d4eeebde7bc0eaf1e9fb1f032138cedc21bf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "Why do you not go to us?"
+      }
+    },
+    {
+      "id": "vctk_p238_302",
+      "file": "clips/vctk_p238_302.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "notgood",
+      "duration_s": 3.07,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_302_mic2.flac",
+        "sha256_original": "e5e8a2453b407323616f97743754527c5265819d88921b620346ed4f742bfd23"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p281_222",
+      "file": "clips/vctk_p281_222.mp3",
+      "transcript": "What are you not good at?",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Edinburgh",
+      "gender": "M",
+      "compare_set": "notgood",
+      "duration_s": 2.43,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p281/p281_222_mic2.flac",
+        "sha256_original": "b02da3faf4addc254f83a4207508332f58793e9ef949b83ac5886a8fa120623e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p281. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p254_220",
+      "file": "clips/vctk_p254_220.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Surrey",
+      "gender": "M",
+      "compare_set": "doesnt",
+      "duration_s": 2.4,
+      "bytes": 14925,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p254/p254_220_mic2.flac",
+        "sha256_original": "1d75a80aa125583f5534ae0428d4b499645fc9a3bfea19947ac577abdd12e303"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p254. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p251_232",
+      "file": "clips/vctk_p251_232.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "doesnt",
+      "duration_s": 2.39,
+      "bytes": 14925,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p251/p251_232_mic2.flac",
+        "sha256_original": "9fe0423dfc71847a26123c048024ef0dcc990b54f263231aed758ce683a6e961"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p251. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 1.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p266_220",
+      "file": "clips/vctk_p266_220.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Athlone",
+      "gender": "F",
+      "compare_set": "doesnt",
+      "duration_s": 2.01,
+      "bytes": 12621,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p266/p266_220_mic2.flac",
+        "sha256_original": "5b5cbda8a174c75900e747b73443cd299461655dd55f6ef38f97f8c58d5b786f"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p266. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_232",
+      "file": "clips/vctk_p261_232.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "doesnt",
+      "duration_s": 2.18,
+      "bytes": 13629,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_232_mic2.flac",
+        "sha256_original": "a8d2e85279b51bc6c4b1d49ae25c93ec8c94e703e7ee240b5de08e0a4ba81620"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p265_211",
+      "file": "clips/vctk_p265_211.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Ross",
+      "gender": "F",
+      "compare_set": "doesnt",
+      "duration_s": 3.22,
+      "bytes": 19965,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p265/p265_211_mic2.flac",
+        "sha256_original": "28be4274f6aac346db12eeb98ab35bd115c3aaa1450c6402557729bbad9450e6"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p265. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_219",
+      "file": "clips/vctk_p253_219.mp3",
+      "transcript": "If it doesn't, it doesn't.",
+      "words": 5,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "doesnt",
+      "duration_s": 2.62,
+      "bytes": 16365,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_219_mic2.flac",
+        "sha256_original": "dfd040015e71a8e2cfdd7e2297acba26c8a8d278ec269d2f67b6c4b1f560dd05"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "If it isn't, it isn't."
+      }
+    },
+    {
+      "id": "vctk_p330_202",
+      "file": "clips/vctk_p330_202.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "timescale",
+      "duration_s": 2.96,
+      "bytes": 18381,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p330/p330_202_mic2.flac",
+        "sha256_original": "a561fec6d0003c57310bba968df9956c1548259de4c74ca503b9bbc01ae55d46"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p330. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 15.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p303_110",
+      "file": "clips/vctk_p303_110.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Toronto",
+      "gender": "F",
+      "compare_set": "timescale",
+      "duration_s": 3.68,
+      "bytes": 22701,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p303/p303_110_mic2.flac",
+        "sha256_original": "5e138af1ee809923b0a4db6f510c45c5dedd78b4d1daec8182bc95b4b16b6a5d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p303. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p236_335",
+      "file": "clips/vctk_p236_335.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Manchester",
+      "gender": "F",
+      "compare_set": "timescale",
+      "duration_s": 2.31,
+      "bytes": 14493,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p236/p236_335_mic2.flac",
+        "sha256_original": "c45c4f9499a02115264865c12044dc78e6083244668415ea82490bc4043c6e0f"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p236. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "That was no time scale."
+      }
+    },
+    {
+      "id": "vctk_p251_335",
+      "file": "clips/vctk_p251_335.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "timescale",
+      "duration_s": 2.52,
+      "bytes": 15645,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p251/p251_335_mic2.flac",
+        "sha256_original": "29962917464b1f5cf8fff271e4cc059e977feffea12f6816d3e5e3770f35b515"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p251. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 1.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p298_110",
+      "file": "clips/vctk_p298_110.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Tipperary",
+      "gender": "M",
+      "compare_set": "timescale",
+      "duration_s": 3.16,
+      "bytes": 19533,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p298/p298_110_mic2.flac",
+        "sha256_original": "613ff811165075da084be9e542d0f72d46cd2a51f9a7932285e940ea00b89095"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p298. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p271_327",
+      "file": "clips/vctk_p271_327.mp3",
+      "transcript": "There was no time scale.",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Fife",
+      "gender": "M",
+      "compare_set": "timescale",
+      "duration_s": 2.46,
+      "bytes": 15357,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p271/p271_327_mic2.flac",
+        "sha256_original": "f8e93f476bd1ce57ee9c25554fcdb3c1436c23e747212baf0a1954de3701d3a5"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p271. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p317_155",
+      "file": "clips/vctk_p317_155.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Hamilton",
+      "gender": "F",
+      "compare_set": "money",
+      "duration_s": 3.5,
+      "bytes": 21549,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p317/p317_155_mic2.flac",
+        "sha256_original": "8d6cbdcc31306f24b5d21719272ba40222c48d3424ead9f7cd6fd6ffc540b222"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p317. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p240_206",
+      "file": "clips/vctk_p240_206.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "F",
+      "compare_set": "money",
+      "duration_s": 3.04,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p240/p240_206_mic2.flac",
+        "sha256_original": "8f9be8f949e5bf81101946bbab3f95da2b9489e0ce3a74dd3da084a6a7133799"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p240. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p295_176",
+      "file": "clips/vctk_p295_176.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "F",
+      "compare_set": "money",
+      "duration_s": 3.08,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p295/p295_176_mic2.flac",
+        "sha256_original": "1172023d7af62caea9677df03de73d0879c1d6587233fbd8d10ca7124a9c8d34"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p295. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p304_342",
+      "file": "clips/vctk_p304_342.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "M",
+      "compare_set": "money",
+      "duration_s": 3.55,
+      "bytes": 21837,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p304/p304_342_mic2.flac",
+        "sha256_original": "e3fbd2cc055d1d3e1d389db97582cf807a821306b57bdb11cb0be9236be0dec0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p304. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p255_209",
+      "file": "clips/vctk_p255_209.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Galloway",
+      "gender": "M",
+      "compare_set": "money",
+      "duration_s": 2.47,
+      "bytes": 15357,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p255/p255_209_mic2.flac",
+        "sha256_original": "5406a2cabfb8e7833ec17e0d3155f52e9d0b88909f726e3713c5f7da521195d4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p255. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_201",
+      "file": "clips/vctk_p253_201.mp3",
+      "transcript": "It's all about money, money, money.",
+      "words": 6,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "money",
+      "duration_s": 2.95,
+      "bytes": 18237,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_201_mic2.flac",
+        "sha256_original": "a5a397f4ad21c4e328928c263bd4da981b2e7065778e6dac4b89518fe77b9bac"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p318_222",
+      "file": "clips/vctk_p318_222.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Napa",
+      "gender": "F",
+      "compare_set": "gohome",
+      "duration_s": 3.36,
+      "bytes": 20829,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p318/p318_222_mic2.flac",
+        "sha256_original": "e30448c11bad14fb75e85318a6bdf0c8e687d78e9d4b472f3df609ccb6a45a4e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p318. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p287_294",
+      "file": "clips/vctk_p287_294.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "York",
+      "gender": "M",
+      "compare_set": "gohome",
+      "duration_s": 2.62,
+      "bytes": 16365,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p287/p287_294_mic2.flac",
+        "sha256_original": "69511a968a1e7863388c56c0a9c86e40b8c764cf73500c7abab2cfecb6510b7f"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p287. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p248_276",
+      "file": "clips/vctk_p248_276.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "gohome",
+      "duration_s": 2.86,
+      "bytes": 17805,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p248/p248_276_mic2.flac",
+        "sha256_original": "19ff32bcc8f8bbe22fe9cec108ac9a87d59da7a26662451a970dce53167f5953"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p248. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p313_222",
+      "file": "clips/vctk_p313_222.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "County Down",
+      "gender": "F",
+      "compare_set": "gohome",
+      "duration_s": 3.54,
+      "bytes": 21837,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p313/p313_222_mic2.flac",
+        "sha256_original": "54e81f9b00ecd3a0b0a519f900f40a3d1674b8244fb1ccc7b74522d55e0708d4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p313. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 17.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p335_306",
+      "file": "clips/vctk_p335_306.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "NewZealand",
+      "accent_basis": "corpus speaker table",
+      "region": "English",
+      "gender": "F",
+      "compare_set": "gohome",
+      "duration_s": 3.67,
+      "bytes": 22557,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p335/p335_306_mic2.flac",
+        "sha256_original": "2627e4aa31aebf4cd345ab8dae7481396256ea7b8a12a1282518639c25e5e79b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p335. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p272_271",
+      "file": "clips/vctk_p272_271.mp3",
+      "transcript": "If not, he should go home.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Edinburgh",
+      "gender": "M",
+      "compare_set": "gohome",
+      "duration_s": 2.78,
+      "bytes": 17229,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p272/p272_271_mic2.flac",
+        "sha256_original": "0fa4538eeefacb266c9d0bee8c9b72f013105d36cd5c8c9d5a1acfc05849a2bf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p272. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p305_145",
+      "file": "clips/vctk_p305_145.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Philadelphia",
+      "gender": "F",
+      "compare_set": "film",
+      "duration_s": 3.58,
+      "bytes": 22125,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p305/p305_145_mic2.flac",
+        "sha256_original": "42eb2217cd768cf4c4ce1885488b571f085131f5f3b24e61e4093d9f9530a2d5"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p305. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p317_230",
+      "file": "clips/vctk_p317_230.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Hamilton",
+      "gender": "F",
+      "compare_set": "film",
+      "duration_s": 3.89,
+      "bytes": 23997,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p317/p317_230_mic2.flac",
+        "sha256_original": "b3a4fa08a2f7f6a48aeee003cf2ba537fd46be1ab9025681ec0e9906ea026804"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p317. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p269_243",
+      "file": "clips/vctk_p269_243.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Newcastle",
+      "gender": "F",
+      "compare_set": "film",
+      "duration_s": 3.59,
+      "bytes": 22125,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p269/p269_243_mic2.flac",
+        "sha256_original": "7c7206f7b3ac63cc50bf0f73b8def1409568fa108baae47ac404a373293f29c7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p269. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p376_364",
+      "file": "clips/vctk_p376_364.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "film",
+      "duration_s": 3.85,
+      "bytes": 23709,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p376/p376_364_mic2.flac",
+        "sha256_original": "4662a880fa61797e2b4fd1fe30d9633b53cc8220de33b2678ffc7125df4c687e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p376. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 15.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p266_232",
+      "file": "clips/vctk_p266_232.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Athlone",
+      "gender": "F",
+      "compare_set": "film",
+      "duration_s": 3.25,
+      "bytes": 20109,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p266/p266_232_mic2.flac",
+        "sha256_original": "0214cd49438220513af020480a7aecc725df1325818a60b85723ddec9bf87ffb"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p266. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p237_252",
+      "file": "clips/vctk_p237_252.mp3",
+      "transcript": "It would still have been a good film, but very different.",
+      "words": 11,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Fife",
+      "gender": "M",
+      "compare_set": "film",
+      "duration_s": 4.07,
+      "bytes": 25005,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p237/p237_252_mic2.flac",
+        "sha256_original": "f101a9607d0df64198c03d8ce32d1f5691bfc452378bff81ea8b17cee8cec79b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p237. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p330_300",
+      "file": "clips/vctk_p330_300.mp3",
+      "transcript": "We have to offer value for money.",
+      "words": 7,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "value",
+      "duration_s": 3.04,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p330/p330_300_mic2.flac",
+        "sha256_original": "35a1c55b8fe2731ce13f2ec1e44041cadc33b3cc2ef14e2b09cd0b023f1d2bec"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p330. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 14.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p273_078",
+      "file": "clips/vctk_p273_078.mp3",
+      "transcript": "We have to offer value for money.",
+      "words": 7,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Suffolk",
+      "gender": "M",
+      "compare_set": "value",
+      "duration_s": 2.57,
+      "bytes": 16077,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p273/p273_078_mic2.flac",
+        "sha256_original": "7c5cca6681b8d2cde4f1aed03af2033a0c1c64f95cde28b6d835683d8b4aae09"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p273. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p298_392",
+      "file": "clips/vctk_p298_392.mp3",
+      "transcript": "We have to offer value for money.",
+      "words": 7,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Tipperary",
+      "gender": "M",
+      "compare_set": "value",
+      "duration_s": 3.12,
+      "bytes": 19245,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p298/p298_392_mic2.flac",
+        "sha256_original": "c18539243737c0875f9a7a55985cd80872e857b154a09039f15a1f0eb04187c1"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p298. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_080",
+      "file": "clips/vctk_p261_080.mp3",
+      "transcript": "We have to offer value for money.",
+      "words": 7,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "value",
+      "duration_s": 2.77,
+      "bytes": 17229,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_080_mic2.flac",
+        "sha256_original": "c9348b102aca51ee853f3944bb172619751d414803c2c27008de86bfa770e41a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p247_091",
+      "file": "clips/vctk_p247_091.mp3",
+      "transcript": "We have to offer value for money.",
+      "words": 7,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Argyll",
+      "gender": "M",
+      "compare_set": "value",
+      "duration_s": 3.0,
+      "bytes": 18669,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p247/p247_091_mic2.flac",
+        "sha256_original": "73e134561118377011da3bf39c2a29112f16ca1a3484fba0c5a7d60a20c539d9"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p247. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 0.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p294_184",
+      "file": "clips/vctk_p294_184.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "San Francisco",
+      "gender": "F",
+      "compare_set": "game",
+      "duration_s": 2.82,
+      "bytes": 17517,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p294/p294_184_mic2.flac",
+        "sha256_original": "e3333f7d611470ddb49b67c903676cce25fa4252923536d38cf7b7dd9ad38a79"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p294. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p363_416",
+      "file": "clips/vctk_p363_416.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Toronto",
+      "gender": "M",
+      "compare_set": "game",
+      "duration_s": 2.31,
+      "bytes": 14493,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p363/p363_416_mic2.flac",
+        "sha256_original": "58515f347b36dfec39218f690afe39fd99c7590b58126070b37b8849304b882f"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p363. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 14.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p232_390",
+      "file": "clips/vctk_p232_390.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "M",
+      "compare_set": "game",
+      "duration_s": 2.22,
+      "bytes": 13917,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p232/p232_390_mic2.flac",
+        "sha256_original": "990d372a925aade2dba9634749cb27805d105a0c382658017dee48ddcc1a3ec7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p232. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p248_158",
+      "file": "clips/vctk_p248_158.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "game",
+      "duration_s": 3.8,
+      "bytes": 23421,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p248/p248_158_mic2.flac",
+        "sha256_original": "e420690c548e56c1cbe64ea096585c0996b8dc9ba2be2c05dc142684d7d8fa92"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p248. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p284_387",
+      "file": "clips/vctk_p284_387.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Fife",
+      "gender": "M",
+      "compare_set": "game",
+      "duration_s": 2.21,
+      "bytes": 13917,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p284/p284_387_mic2.flac",
+        "sha256_original": "565d7d97887149223e3d05a1550898115f153bcd3d4b0bf9e054401f2a25ee1d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p284. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_375",
+      "file": "clips/vctk_p253_375.mp3",
+      "transcript": "That's the name of the game, though.",
+      "words": 7,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "game",
+      "duration_s": 2.31,
+      "bytes": 14493,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_375_mic2.flac",
+        "sha256_original": "d62c5ebadf8ddd12c8d1132f6aa60cca27c26844b9b11ff0e0982715f5282c1a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p363_055",
+      "file": "clips/vctk_p363_055.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Toronto",
+      "gender": "M",
+      "compare_set": "whopays",
+      "duration_s": 2.14,
+      "bytes": 13485,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p363/p363_055_mic2.flac",
+        "sha256_original": "e41cb607f81185b03b8ff9f5e5b4ef66ba12c9e9c1d8b51b0085f0ea13925591"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p363. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 14.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p282_200",
+      "file": "clips/vctk_p282_200.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Newcastle",
+      "gender": "F",
+      "compare_set": "whopays",
+      "duration_s": 2.29,
+      "bytes": 14349,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p282/p282_200_mic2.flac",
+        "sha256_original": "b9a481a0d6620d7bc5654543b38e788cd460300d35ee09f35b31a455c0ae016c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p282. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p266_198",
+      "file": "clips/vctk_p266_198.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Athlone",
+      "gender": "F",
+      "compare_set": "whopays",
+      "duration_s": 2.01,
+      "bytes": 12621,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p266/p266_198_mic2.flac",
+        "sha256_original": "84c13fe9e90cf9afb54cb1a2aeb936b16c73ad6e6d82745cb27c93bb13d9d516"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p266. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p351_109",
+      "file": "clips/vctk_p351_109.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Derry",
+      "gender": "F",
+      "compare_set": "whopays",
+      "duration_s": 2.03,
+      "bytes": 12765,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p351/p351_109_mic2.flac",
+        "sha256_original": "7dac7059c642d6fa26593bc65e659dad66d38889c279c051db8e442247b188a9"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p351. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p275_201",
+      "file": "clips/vctk_p275_201.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Midlothian",
+      "gender": "M",
+      "compare_set": "whopays",
+      "duration_s": 2.1,
+      "bytes": 13197,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p275/p275_201_mic2.flac",
+        "sha256_original": "7d2bdc68e40d689a93961e9d1316715c1dda8df2baf67cf054888f172b022693"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p275. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "He will pay for this."
+      }
+    },
+    {
+      "id": "vctk_p253_200",
+      "file": "clips/vctk_p253_200.mp3",
+      "transcript": "Who will pay for this?",
+      "words": 5,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "whopays",
+      "duration_s": 2.05,
+      "bytes": 12909,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_200_mic2.flac",
+        "sha256_original": "b68fd24a1fce512fbf7ebbc7b9b156e159ef7be12e9b25627830903f28c8c21d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p308_231",
+      "file": "clips/vctk_p308_231.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Alabama",
+      "gender": "F",
+      "compare_set": "noreason",
+      "duration_s": 3.46,
+      "bytes": 21405,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p308/p308_231_mic2.flac",
+        "sha256_original": "44b55f0b165c918d5ff9e090ed0b398684b8d79582b20237085f430b3876c2bf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p308. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 16.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p302_231",
+      "file": "clips/vctk_p302_231.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Montreal",
+      "gender": "M",
+      "compare_set": "noreason",
+      "duration_s": 3.57,
+      "bytes": 21981,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p302/p302_231_mic2.flac",
+        "sha256_original": "005edf505c03c0604af2edf304453c2b3c11f0073b439390455a03a064fa524d"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p302. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 13.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p267_027",
+      "file": "clips/vctk_p267_027.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Yorkshire",
+      "gender": "F",
+      "compare_set": "noreason",
+      "duration_s": 2.33,
+      "bytes": 14637,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p267/p267_027_mic2.flac",
+        "sha256_original": "376b1100d034a1186b7c9dca4bbf087e98a8583e8c2544fc735776f3254bd168"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p267. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_177",
+      "file": "clips/vctk_p283_177.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "noreason",
+      "duration_s": 2.63,
+      "bytes": 16365,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_177_mic2.flac",
+        "sha256_original": "c3697d3e6306af293c6032a6ff851633fb0588618eed4960631f69730e863008"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p246_048",
+      "file": "clips/vctk_p246_048.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Selkirk",
+      "gender": "M",
+      "compare_set": "noreason",
+      "duration_s": 2.44,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p246/p246_048_mic2.flac",
+        "sha256_original": "d09bd41310aa58d78365a1cc0c40b845b1a2bcf47a29c1cdb570e82bfba015b9"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p246. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p253_052",
+      "file": "clips/vctk_p253_052.mp3",
+      "transcript": "There is no reason at all.",
+      "words": 6,
+      "accent": "Welsh",
+      "accent_basis": "corpus speaker table",
+      "region": "Cardiff",
+      "gender": "F",
+      "compare_set": "noreason",
+      "duration_s": 2.36,
+      "bytes": 14781,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p253/p253_052_mic2.flac",
+        "sha256_original": "19022d049df0751d2cb0911ce4420957faafc82972cfb332f86ff75bd7f096bf"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p253. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p301_164",
+      "file": "clips/vctk_p301_164.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "North Carolina",
+      "gender": "F",
+      "compare_set": "fantastic",
+      "duration_s": 3.95,
+      "bytes": 24285,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p301/p301_164_mic2.flac",
+        "sha256_original": "7081a0c8edb15db4007f8c2883b8fb4b1102fa275dcbe5db9792e91f397f88a7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p301. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p307_164",
+      "file": "clips/vctk_p307_164.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Ontario",
+      "gender": "F",
+      "compare_set": "fantastic",
+      "duration_s": 4.28,
+      "bytes": 26301,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p307/p307_164_mic2.flac",
+        "sha256_original": "6c0523e67331877f2394c78d132df2afb2f85b7a0330bc19d62f7c60b9b800b7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p307. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p226_130",
+      "file": "clips/vctk_p226_130.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Surrey",
+      "gender": "M",
+      "compare_set": "fantastic",
+      "duration_s": 3.47,
+      "bytes": 21405,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p226/p226_130_mic2.flac",
+        "sha256_original": "bd4b71a56e3b1bd72ae89a8153c8fdcaa471bff82b39535d74b62e0ba9f665c4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p226. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p248_109",
+      "file": "clips/vctk_p248_109.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "F",
+      "compare_set": "fantastic",
+      "duration_s": 3.67,
+      "bytes": 22701,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p248/p248_109_mic2.flac",
+        "sha256_original": "90b4c598035ff2744fff00153ef60da3877a559aab912fd77b84423a0ebdaf0b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p248. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.9,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p237_126",
+      "file": "clips/vctk_p237_126.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Fife",
+      "gender": "M",
+      "compare_set": "fantastic",
+      "duration_s": 3.04,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p237/p237_126_mic2.flac",
+        "sha256_original": "bcbf8087f37f97ad4541177d4d7cc646859819c190f03d4f6969ef276108772b"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p237. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 11.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p323_359",
+      "file": "clips/vctk_p323_359.mp3",
+      "transcript": "I thought it was a fantastic game.",
+      "words": 7,
+      "accent": "SouthAfrican",
+      "accent_basis": "corpus speaker table",
+      "region": "Pretoria",
+      "gender": "F",
+      "compare_set": "fantastic",
+      "duration_s": 3.24,
+      "bytes": 20109,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p323/p323_359_mic2.flac",
+        "sha256_original": "d882c39cb530bad5c479d521ec4f460c4fb58c629ec493375480f0fca456d77c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p323. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p308_295",
+      "file": "clips/vctk_p308_295.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "American",
+      "accent_basis": "corpus speaker table",
+      "region": "Alabama",
+      "gender": "F",
+      "compare_set": "samelevel",
+      "duration_s": 2.74,
+      "bytes": 16941,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p308/p308_295_mic2.flac",
+        "sha256_original": "a2f2e7b2df9efb958a45e93acb992a33c2a7ce6513aef69a0d096d736975736c"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p308. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 18.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p302_295",
+      "file": "clips/vctk_p302_295.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "Canadian",
+      "accent_basis": "corpus speaker table",
+      "region": "Montreal",
+      "gender": "M",
+      "compare_set": "samelevel",
+      "duration_s": 3.08,
+      "bytes": 19101,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p302/p302_295_mic2.flac",
+        "sha256_original": "17b0ffacd46ab0962d92b2dbfedc17867824c1b37e1906febb2347562b8b02e0"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p302. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p279_123",
+      "file": "clips/vctk_p279_123.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Leicester",
+      "gender": "M",
+      "compare_set": "samelevel",
+      "duration_s": 2.48,
+      "bytes": 15501,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p279/p279_123_mic2.flac",
+        "sha256_original": "a3cd617294e0baa7c4dcd32352f40dda79a2e7f94237dbc9aa1a1e0246ba7d99"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p279. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p251_120",
+      "file": "clips/vctk_p251_120.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "Indian",
+      "accent_basis": "corpus speaker table",
+      "region": "",
+      "gender": "M",
+      "compare_set": "samelevel",
+      "duration_s": 2.56,
+      "bytes": 15933,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p251/p251_120_mic2.flac",
+        "sha256_original": "4d9d17cc6f64b4dc32c28cf19b740fe88e53a7f1093424b860df20ecd5a5163e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p251. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p245_110",
+      "file": "clips/vctk_p245_110.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "M",
+      "compare_set": "samelevel",
+      "duration_s": 2.57,
+      "bytes": 16077,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p245/p245_110_mic2.flac",
+        "sha256_original": "9b631f4e61c359e6552620f2446145035e934364b9fe1cb6581fb9dbbbb54bd3"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p245. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p323_338",
+      "file": "clips/vctk_p323_338.mp3",
+      "transcript": "We work on the same level.",
+      "words": 6,
+      "accent": "SouthAfrican",
+      "accent_basis": "corpus speaker table",
+      "region": "Pretoria",
+      "gender": "F",
+      "compare_set": "samelevel",
+      "duration_s": 2.52,
+      "bytes": 15789,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p323/p323_338_mic2.flac",
+        "sha256_original": "705d0a3e1d3090f5472b1d9f6bcf7ec143a7b52678e867fc24a767eeff6698b4"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p323. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p239_420",
+      "file": "clips/vctk_p239_420.mp3",
+      "transcript": "I should think so, too.",
+      "words": 5,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "SW England",
+      "gender": "F",
+      "compare_set": "thinkso",
+      "duration_s": 2.43,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p239/p239_420_mic2.flac",
+        "sha256_original": "c5b1419a3ad6fb67e7a1dfef10d64a674c8a5c0bffcacc4cc358eef4f218291a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p239. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p340_245",
+      "file": "clips/vctk_p340_245.mp3",
+      "transcript": "I should think so, too.",
+      "words": 5,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Dublin",
+      "gender": "F",
+      "compare_set": "thinkso",
+      "duration_s": 2.39,
+      "bytes": 14925,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p340/p340_245_mic2.flac",
+        "sha256_original": "cec1cc7714251b54e67833d274fc75e74d501ab5ba01b280a8a8d7de11fe7998"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p340. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 12.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p261_260",
+      "file": "clips/vctk_p261_260.mp3",
+      "transcript": "I should think so, too.",
+      "words": 5,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "thinkso",
+      "duration_s": 2.39,
+      "bytes": 14925,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p261/p261_260_mic2.flac",
+        "sha256_original": "747ea00b09d2e9ef3fd42fbba16019c1d8012be1e39467e7e99b9fc7c79c53c3"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p261. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.4,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p241_283",
+      "file": "clips/vctk_p241_283.mp3",
+      "transcript": "I should think so, too.",
+      "words": 5,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Perth",
+      "gender": "M",
+      "compare_set": "thinkso",
+      "duration_s": 2.24,
+      "bytes": 14061,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p241/p241_283_mic2.flac",
+        "sha256_original": "064263dc919958d5222f409e52c16f57c8c29842ae23b4791a8dd5dc0cee7338"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p241. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p336_276",
+      "file": "clips/vctk_p336_276.mp3",
+      "transcript": "I should think so, too.",
+      "words": 5,
+      "accent": "SouthAfrican",
+      "accent_basis": "corpus speaker table",
+      "region": "Johannesburg",
+      "gender": "F",
+      "compare_set": "thinkso",
+      "duration_s": 2.31,
+      "bytes": 14493,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p336/p336_276_mic2.flac",
+        "sha256_original": "fff8d2879ce1712d7568e9bdc49a65b9de0ad68295283fa87c95b095e9acc6f6"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p336. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p274_127",
+      "file": "clips/vctk_p274_127.mp3",
+      "transcript": "What do we want to do that for?",
+      "words": 8,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Essex",
+      "gender": "M",
+      "compare_set": "whatfor",
+      "duration_s": 2.58,
+      "bytes": 16077,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p274/p274_127_mic2.flac",
+        "sha256_original": "d41f2bb3b5731004a12c55c4d509d2b457a32988998e89233cfa8c7c9ab66779"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p274. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 3.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_168",
+      "file": "clips/vctk_p283_168.mp3",
+      "transcript": "What do we want to do that for?",
+      "words": 8,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "whatfor",
+      "duration_s": 2.6,
+      "bytes": 16221,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_168_mic2.flac",
+        "sha256_original": "275a8c7e5d1d79d890e209143fd4df82b957d105016ed27e2da87ee55d8bf1cb"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "What do you want to do that for?"
+      }
+    },
+    {
+      "id": "vctk_p238_299",
+      "file": "clips/vctk_p238_299.mp3",
+      "transcript": "What do we want to do that for?",
+      "words": 8,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "whatfor",
+      "duration_s": 2.99,
+      "bytes": 18525,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_299_mic2.flac",
+        "sha256_original": "7e94ad8311ee3a2b72a5bf1a26b5bbc57f3cbf299dbfc4c596c2cad24d7c6220"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p264_096",
+      "file": "clips/vctk_p264_096.mp3",
+      "transcript": "What do we want to do that for?",
+      "words": 8,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "West Lothian",
+      "gender": "F",
+      "compare_set": "whatfor",
+      "duration_s": 3.59,
+      "bytes": 22125,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p264/p264_096_mic2.flac",
+        "sha256_original": "58ee03cee529ba4f761f6e2dc22bd2a3eeef5379fa6967c7fbf07fb0ed6ca4a8"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p264. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p225_350",
+      "file": "clips/vctk_p225_350.mp3",
+      "transcript": "However, there is an issue, isn't there?",
+      "words": 7,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Southern England",
+      "gender": "F",
+      "compare_set": "issue",
+      "duration_s": 3.81,
+      "bytes": 23421,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p225/p225_350_mic2.flac",
+        "sha256_original": "249c4fd42d8e89550c2c37e093409915171233eda97f53b0cddd1a1824ef711e"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p225. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 2.8,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_420",
+      "file": "clips/vctk_p283_420.mp3",
+      "transcript": "However, there is an issue, isn't there?",
+      "words": 7,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "issue",
+      "duration_s": 3.04,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_420_mic2.flac",
+        "sha256_original": "32dbe10c6a262d8d17658fded9fa79c75204a482b5383ba9bcfe2f5d75157b52"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_055",
+      "file": "clips/vctk_p238_055.mp3",
+      "transcript": "However, there is an issue, isn't there?",
+      "words": 7,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "issue",
+      "duration_s": 3.59,
+      "bytes": 22125,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_055_mic2.flac",
+        "sha256_original": "1e5b42df149f051ab44fcb9977468f9386df842448df31e13ac373fb29d0bb96"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p263_355",
+      "file": "clips/vctk_p263_355.mp3",
+      "transcript": "However, there is an issue, isn't there?",
+      "words": 7,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Aberdeen",
+      "gender": "M",
+      "compare_set": "issue",
+      "duration_s": 2.82,
+      "bytes": 17517,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p263/p263_355_mic2.flac",
+        "sha256_original": "e7c51a8e00fac33b88cd43f3aadd4d59777f0c8d684b350ece53d48914d59257"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p263. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.2,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p276_360",
+      "file": "clips/vctk_p276_360.mp3",
+      "transcript": "So what happens next?",
+      "words": 4,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Oxford",
+      "gender": "F",
+      "compare_set": "next",
+      "duration_s": 2.43,
+      "bytes": 15213,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p276/p276_360_mic2.flac",
+        "sha256_original": "fd8939348cff1f75cc37eb0c4f99313464c572224f2b08000f04b7f5e98c54e7"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p276. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.5,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_329",
+      "file": "clips/vctk_p283_329.mp3",
+      "transcript": "So what happens next?",
+      "words": 4,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "next",
+      "duration_s": 2.35,
+      "bytes": 14637,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_329_mic2.flac",
+        "sha256_original": "fbaa6786c2117c4386ede9b685f0f989d2a8c749754b39f8250f18c360fb2b7a"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 10.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_124",
+      "file": "clips/vctk_p238_124.mp3",
+      "transcript": "So what happens next?",
+      "words": 4,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "next",
+      "duration_s": 3.03,
+      "bytes": 18813,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_124_mic2.flac",
+        "sha256_original": "4d291a6e2a41c4803d9759fb6b8b27192d38d0ccea0f0e6513a4d98da3f867de"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 8.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p252_402",
+      "file": "clips/vctk_p252_402.mp3",
+      "transcript": "So what happens next?",
+      "words": 4,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "Edinburgh",
+      "gender": "M",
+      "compare_set": "next",
+      "duration_s": 2.47,
+      "bytes": 15501,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p252/p252_402_mic2.flac",
+        "sha256_original": "79acdecdebde171229cc97d0e6de9233eb7f24d7ffe0b928372ac7f707221f65"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p252. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 5.0,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p227_365",
+      "file": "clips/vctk_p227_365.mp3",
+      "transcript": "What do they want us to do?",
+      "words": 7,
+      "accent": "English",
+      "accent_basis": "corpus speaker table",
+      "region": "Cumbria",
+      "gender": "M",
+      "compare_set": "wantus",
+      "duration_s": 2.93,
+      "bytes": 18237,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p227/p227_365_mic2.flac",
+        "sha256_original": "271835dbd5fa0be27e04fb44d182432d745680d43681800f9f7f16ae407a6188"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p227. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 7.7,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p283_382",
+      "file": "clips/vctk_p283_382.mp3",
+      "transcript": "What do they want us to do?",
+      "words": 7,
+      "accent": "Irish",
+      "accent_basis": "corpus speaker table",
+      "region": "Cork",
+      "gender": "F",
+      "compare_set": "wantus",
+      "duration_s": 2.47,
+      "bytes": 15501,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p283/p283_382_mic2.flac",
+        "sha256_original": "c1e9d83c5426d4d6c2cc9d3a1925972af715664694b66a0db11d68f9ed472ca9"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p283. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 9.6,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p238_126",
+      "file": "clips/vctk_p238_126.mp3",
+      "transcript": "What do they want us to do?",
+      "words": 7,
+      "accent": "NorthernIrish",
+      "accent_basis": "corpus speaker table",
+      "region": "Belfast",
+      "gender": "F",
+      "compare_set": "wantus",
+      "duration_s": 2.9,
+      "bytes": 17949,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p238/p238_126_mic2.flac",
+        "sha256_original": "6ef52c482e1c8d20c1d699a47d4d1c975eb53daec1c648c48dea0360d63cd142"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p238. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 6.3,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": true
+      }
+    },
+    {
+      "id": "vctk_p264_196",
+      "file": "clips/vctk_p264_196.mp3",
+      "transcript": "What do they want us to do?",
+      "words": 7,
+      "accent": "Scottish",
+      "accent_basis": "corpus speaker table",
+      "region": "West Lothian",
+      "gender": "F",
+      "compare_set": "wantus",
+      "duration_s": 2.88,
+      "bytes": 17805,
+      "source": {
+        "corpus": "CSTR VCTK Corpus 0.92",
+        "page": "https://datashare.ed.ac.uk/handle/10283/3443",
+        "archive_path": "wav48_silence_trimmed/p264/p264_196_mic2.flac",
+        "sha256_original": "4ab766bad4934ea15049cadd046dc0a10cf042ee2c0aa0fdfac168b76654d851"
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "CSTR VCTK Corpus 0.92, speaker p264. C. Veaux, J. Yamagishi, K. MacDonald, CSTR, University of Edinburgh. https://doi.org/10.7488/ds/2645. CC BY 4.0. Changes: converted to mono 24 kHz MP3, loudness evened out; speech itself unedited.",
+      "gain_db": 4.1,
+      "asr_check": {
+        "model": "whisper-small",
+        "match": false,
+        "heard": "What did he want us to do?"
+      }
+    }
+  ]
+}

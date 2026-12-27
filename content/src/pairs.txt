@@ -1,0 +1,15 @@
+# id | 音 | 说明（中国人为什么混）
+ih | ɪ / iː | 短的那个嘴巴放松，不是把长音念短。| ship/sheep sit/seat fill/feel hit/heat chip/cheap rich/reach slip/sleep bit/beat hill/heel living/leaving
+ae | e / æ | 后一个嘴张得更大，下巴往下掉。| bed/bad men/man pen/pan send/sand said/sad bet/bat head/had beg/bag guess/gas lend/land
+th | θ / s | 前一个舌尖轻轻伸到牙齿中间。| think/sink thick/sick mouth/mouse path/pass thumb/sum worth/worse thing/sing theme/seem
+dh | ð / d | 前一个舌尖碰着牙，气一直往外走。| they/day though/dough there/dare breathe/breed worthy/wordy lather/ladder loathe/load
+vw | v / w | 前一个上牙碰下唇，后一个嘴唇收圆。| vest/west vine/wine vet/wet veil/whale verse/worse vow/wow vent/went
+lr | l / r | 前一个舌尖顶住上牙床，后一个哪儿都不碰。| light/right long/wrong late/rate glass/grass collect/correct play/pray fly/fry lock/rock load/road alive/arrive
+ln | l / n | 前一个气从舌头两边走，后一个从鼻子走。| light/night low/no line/nine lap/nap slow/snow lot/not let/net life/knife
+ng | n / ŋ | 后一个舌根抬起来，声音进鼻子。| thin/thing sin/sing win/wing ran/rang ban/bang fan/fang tan/tang pin/ping
+uh | ʌ / ɑ | 前一个短而松，后一个嘴张得更开。| cup/cop luck/lock duck/dock shut/shot color/collar hut/hot gut/got rub/rob stuck/stock
+uu | ʊ / uː | 短的那个嘴唇不用撮紧。| full/fool pull/pool look/Luke stood/stewed soot/suit
+vz | 词尾清浊 | 听前面的元音：长的，后面是浊音。| back/bag cap/cab rope/robe ice/eyes bet/bed seat/seed price/prize safe/save rice/rise
+ow | ɔː / oʊ | 后一个嘴唇会往里收，有个滑动。| caught/coat law/low bought/boat walk/woke cost/coast ball/bowl call/coal
+nm | -teen / -ty | teen 拖长，重音在后；ty 短，重音在前。报价最怕听错这个。| thirteen/thirty fourteen/forty fifteen/fifty sixteen/sixty seventeen/seventy eighteen/eighty nineteen/ninety
+cn | can / can't | can 常常弱成 kən；can't 重读，元音完整。听重音，别等那个 t。| We can ship it today./We can't ship it today. I can do that price./I can't do that price. You can park here./You can't park here. She can come on Friday./She can't come on Friday. They can change the color./They can't change the color. We can pay in cash./We can't pay in cash.

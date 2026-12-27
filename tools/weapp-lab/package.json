@@ -1,0 +1,21 @@
+{
+  "name": "weapp-lab",
+  "private": true,
+  "type": "module",
+  "description": "不装微信开发者工具，在无头浏览器里编译、渲染、点按小程序的实验室",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "dependencies": {
+    "@dimina/compiler": "1.5.2",
+    "@dimina/fe-container-sdk": "1.9.4",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6"
+  },
+  "scripts": {
+    "shot": "node shot.mjs",
+    "check": "node check.mjs",
+    "test": "node test-interact.mjs && node test-audio-privacy.mjs",
+    "selftest": "node selftest.mjs"
+  }
+}

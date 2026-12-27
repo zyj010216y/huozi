@@ -1,0 +1,20 @@
+.tile {
+  height: 132rpx;
+  border: 3rpx solid #1d1a16;
+  border-radius: 6rpx;
+  background: #f8f1df;
+  box-shadow: 0 8rpx 0 #1d1a16;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .12s, box-shadow .12s, background .12s;
+}
+.tile__t { font-size: 40rpx; font-weight: 700; }
+.tile--zh .tile__t { letter-spacing: 6rpx; }
+.tile--picked { background: #1d1a16; transform: translateY(6rpx); box-shadow: 0 2rpx 0 #1d1a16; }
+.tile--picked .tile__t { color: #f8f1df; }
+.tile--done { animation: stamp .32s ease-out both; }
+.tile--wrong { background: #b3261e; animation: shake .3s linear both; }
+.tile--wrong .tile__t { color: #fff; }
+@keyframes stamp { 0% { transform: scale(1.12); } 60% { transform: scale(.96); } 100% { transform: scale(1); opacity: .28; } }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-8rpx); } 75% { transform: translateX(8rpx); } }
