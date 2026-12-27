@@ -49,6 +49,8 @@ export const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).pad
 export function useTick(ms, on = true) { const [n, f] = useReducer(x => x + 1, 0); useEffect(() => { if (!on) return; const t = setInterval(f, ms); return () => clearInterval(t); }, [ms, on]); return n; }
 /** 做完一样活：给今日计划打勾，记时长 */
 export function doneJob(k, sec = 0) { const p = P(), d = today(); const D = (p.done[d] ||= {}); D[k] = (D[k] || 0) + 1; A.store.stat({ [k]: 1, sec: Math.round(Math.min(sec, 3600)) }); save(true); }
+/** 电脑上：1 到 4 选答案，回车按主按钮 */
+export const useKeys = () => useEffect(() => { if (__WX__) return; const f = e => { if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input,textarea,.veil')) return; const n = '1234'.indexOf(e.key), box = document.querySelector('.quiz'); if (!box) return; const b = n >= 0 ? box.querySelectorAll('.opt')[n] : e.key === 'Enter' && e.target.tagName !== 'BUTTON' ? box.querySelector('.btn-ink') : null; if (b) { e.preventDefault(); b.click(); } }; addEventListener('keydown', f); return () => removeEventListener('keydown', f); }, []);
 /** 页面里头的可用宽度；字号调大时整页放大，宽度要折回来 */
 export const BIG = 1.12; export const inner = pad => Math.floor(Math.min(A.plat.width(), 430) / (P()?.set.size === 2 ? BIG : 1)) - pad;
 /** 中英文挨着时空一格 */

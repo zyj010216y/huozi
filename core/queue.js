@@ -16,8 +16,8 @@ export function pickNew(lex, P, n, { topics = null, rng, day, avoid = new Set() 
   const out = []; for (const [, o] of c) { const rs = o.g.filter(s => s[0][0] === 'r' || s[0][0] === 'w').map(s => s[0]); if (rs.some(r => R.has(r)) || L.has(look(o.w))) continue; rs.forEach(r => R.add(r)); L.add(look(o.w)); out.push(o.w); if (out.length >= n) break; } return out;
 }
 export function dueList(P, day) { const a = []; for (const w in P.cards) { const c = P.cards[w]; if (c.due <= day) a.push({ w, k: 'due', r: recall(day - c.t, c.s), s: c.s, l: c.t }); } return a.sort((x, y) => (x.r < 0.5) - (y.r < 0.5) || x.r - y.r); }
-/** 今天还能进几个新词。到期的活积压太多（超出一半以上）就先停 */
-export function newsLeft(P, day) { const n = P.plan?.news ?? 4; let today = 0; for (const w in P.cards) if (P.cards[w].b === day && P.cards[w].n >= 0) today++; const budget = (P.plan?.mins ?? 20) * 60 * 0.4; let due = 0; for (const w in P.cards) if (P.cards[w].due <= day) due++; return due * 9 > budget * 1.5 ? 0 : Math.max(0, n - today); }
+/** 今天还能进几个新词。到期的积压太多（四五天没擦的量）就先停，擦掉一些再进 */
+export function newsLeft(P, day) { const n = P.plan?.news ?? 4; let due = 0; for (const w in P.cards) if (P.cards[w].due <= day) due++; return due > Math.max((P.plan?.mins ?? 20) * 4, n * 8) ? 0 : Math.max(0, n - (P.done[day]?.nw || 0)); }
 /** 一局牌要用的词：27 个空，生词算两次；多备几个给道具挑 */
 export function buildPool(lex, P, day, rng, { news = 4, topics = null, size = 36 } = {}) {
   const due = dueList(P, day).filter(e => lex.get(e.w)); const fresh = pickNew(lex, P, news, { rng, day, topics }).map(w => ({ w, k: 'new', r: 1, s: 0 })); const need = size - fresh.length * 2; const pool = due.slice(0, need); const inP = new Set([...pool, ...fresh].map(e => lc(e.w))); const band = P.test?.band ?? 1;
