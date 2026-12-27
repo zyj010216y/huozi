@@ -42,7 +42,7 @@ function headline(h) { const e = A.S?.[A.lex.get(h.w).i]; const g = e ? gap(e[0]
 function Round({ run, again }) {
   const r = run.round; const [us, setUs] = useState([]); const [at, setAt] = useState(() => { const k = r.heads.findIndex(h => !h.done); return k < 0 ? 'f' : k; }); const [ev, setEv] = useState(null); const [note, setNote] = useState(null); const [info, setInfo] = useState(null); const [ink, setInk] = useState(0); const [ask, setAsk] = useState(null); const [brief, setBrief] = useState(!r.go); const busy = useRef(false); const L = A.lex; const [, tick] = useReducer(x => x + 1, 0);
   useEffect(() => { if (A.S) return; const t = setInterval(() => { if (A.S) { clearInterval(t); tick(); } }, 200); return () => clearInterval(t); }, []);
-  const ids = us.map(u => r.hand.find(h => h.u === u)?.id).filter(Boolean); const hand = r.hand; const typed = ids.map(id => L.tile(id).f).join(''); const b = bossOf(r); const width = Math.min(A.plat.width(), 430) - 20; const fs = fitHand(hand.map(h => h.id), width, 2, A.plat.height() <= 700 ? 28 : 32);
+  const ids = us.map(u => r.hand.find(h => h.u === u)?.id).filter(Boolean); const hand = r.hand; const typed = ids.map(id => L.tile(id).f).join(''); const b = bossOf(r, run, A.lex); const width = Math.min(A.plat.width(), 430) - 20; const fs = fitHand(hand.map(h => h.id), width, 2, A.plat.height() <= 700 ? 28 : 32);
   const openNext = () => { const k = r.heads.findIndex(h => !h.done); setAt(k < 0 ? 'f' : k); };
   const put = u => { if (busy.current) return; sfx('set'); setNote(null); setInfo(hand.find(h => h.u === u).id); setUs(us.includes(u) ? us.filter(x => x !== u) : [...us, u]); };
   const start = () => { r.go = 1; act(run, L, { t: 'begin' }, Date.now()); setBrief(false); save(); };
@@ -116,9 +116,9 @@ function Note({ note, info, run }) {
 
 /* ---------- 开工单：目标、编辑、生词先猜 ---------- */
 function Brief({ run, r, onGo }) {
-  const h = r.heads.find(x => x.sample && !x.done); const o = h && A.lex.get(h.w); const known = o && P().cards[lc(o.w)]; const [pick, setPick] = useState(null); const [opts] = useState(() => (o && !known ? guess(A.lex, o, rng(run.seed + run.i)) : null)); const b = bossOf(r); const said = pick !== null || !opts;
+  const h = r.heads.find(x => x.sample && !x.done); const o = h && A.lex.get(h.w); const known = o && P().cards[lc(o.w)]; const [pick, setPick] = useState(null); const [opts] = useState(() => (o && !known ? guess(A.lex, o, rng(run.seed + run.i)) : null)); const b = bossOf(r, run, A.lex); const said = pick !== null || !opts;
   return <Sheet><div class="row" style="justify-content:space-between"><span class="h2">{roundName(run)}</span><span class="fang">要 <span class="b" style="font:700 24px var(--roman)">{r.target}</span> 分</span></div>
-    <div class="fang c2">{r.kind === 'phone' ? '三条标题只给声音。听句子，把缺的词排出来。' : `四次付印，三条标题至少填两条。${RULE.swaps ? `可以换字 ${r.swaps} 次。` : ''}`}</div>
+    <div class="fang c2">{r.kind === 'phone' ? '三条标题只给声音。听句子，把缺的词排出来。' : `${cnNum(r.plays)}次付印，三条至少填两条。${r.swaps ? `能换字 ${r.swaps} 次。` : '这轮不能换字。'}`}</div>
     {b ? <div class="plain" style="background:var(--paper)"><div class="row gap12"><Seal t={b.n.slice(0, 2)} k="s" /><div class="g1"><div class="b">{b.n}：「{b.line}」</div><div class="fang c2">{b.text}。</div></div></div></div> : null}
     {o ? <div class="mt12">{!said ? <div><div class="s14 c2 fang">这轮有个新词。先猜猜看，猜错不扣分。</div><div class="row" style="justify-content:center;gap:12px;margin-top:4px"><span class="word word-m">{o.w}</span><Ear path={wordAudio(o.w)} /></div>{o.h ? null : <div class="ct fang c2">{o.g.map(([id, s]) => `${s}（${gloss(id) || '？'}）`).join(' + ')}</div>}{opts.map((x, i) => <button type="button" key={i} class="opt tap" style="width:100%;text-align:left" onClick={() => { sfx(x.ok ? 'seal' : 'tap'); setPick(i); say(wordAudio(o.w)); }}><span class="opt-k">{'ABCD'[i]}</span><span class="g1">{x.zh}</span></button>)}</div>
       : <div>{opts ? <div class={cls('ct b', !opts[pick].ok && 'cp')}>{opts[pick].ok ? '猜中了' : `不是「${opts[pick].zh}」`}</div> : null}<WordCard o={o} brief /></div>}</div> : null}

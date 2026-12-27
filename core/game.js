@@ -15,7 +15,13 @@ const peak = (run, k, v) => { run.cnt[k] = Math.max(run.cnt[k] || 0, v); };
 /** 所有随机都从这里走：状态里记着种子，同一局重放结果一样 */
 const withR = (run, f) => { const R = rng(0); R.set(run.rs); const out = f(R); run.rs = R.state(); return out; };
 
-export const boss = r => (r?.boss ? { ...BOSSES[r.boss.id], id: r.boss.id, l: r.boss.lv, text: BOSSES[r.boss.id].lv[r.boss.lv - 1] } : null);
+/** 这一轮签字的编辑。给了 run 和 lex，就把刁难写具体：要哪种词性、忌哪块字 */
+export function boss(r, run, lex) {
+  if (!r?.boss) return null; const { id, lv: l } = r.boss; let text = BOSSES[id].lv[l - 1];
+  if (id === 'b03' && r.heads.length) text = `三条全要${{ n: '名词', v: '动词', a: '形容词' }[r.heads[0].p]}，词性错直接扣付印`;
+  if (id === 'b05' && run && lex) { const s = l === 3 ? Object.keys(run.sufs).filter(k => run.sufs[k] >= 2) : [topOf(run.sufs, 2)].filter(Boolean); text += s.length ? `：${s.map(k => '-' + lex.tile(k).f).join('、')}` : '。这会儿还没有'; }
+  return { ...BOSSES[id], id, l, text };
+}
 export const roundName = run => `${PAGES[ROUNDS[run.i].pg]} · ${ROUNDS[run.i].n}`;
 export const targetOf = run => Math.round((RULE.targets[run.rank - 1][run.i] * (run.adj || 1) * (run.loan ? 1.15 : 1)) / 10) * 10;
 
@@ -66,14 +72,15 @@ function likes(run, lex) {
 }
 function pickWords(run, lex, r) {
   const out = [], cap = r.max - 2; let load = 0; const left = () => 2 - out.length; const L = r.boss?.id === 'b03' ? r.boss.lv : 0;
-  const same = L === 1 ? withR(run, R => R.pick(['n', 'v'])) : L ? 'a' : ''; const max = r.boss?.id === 'b02' ? 14 : 99;
-  const fits = e => { const o = lex.get(e.w); if (!o) return false; const n = o.g.length; if (load + n + Math.max(0, left()) > cap + (out.length === 2 ? 1 : 0) || o.w.length > max) return false; const rs = rootsOf(lex, e.w); return !out.some(x => lc(x.w) === lc(e.w) || similar(lc(x.w), lc(e.w)) || ((x.k === 'new' || e.k === 'new') && rootsOf(lex, x.w).some(z => rs.includes(z)))); };
+  // 挑词性的编辑：三条必须真是同一种。名词动词里挑手头词多的那种；都够就随便
+  const many = p => run.pool.filter(e => lex.get(e.w)?.p === p).length; const same = L === 1 ? withR(run, R => { const n = many('n'), v = many('v'); return n > 3 && v > 3 ? R.pick(['n', 'v']) : n >= v ? 'n' : 'v'; }) : L ? 'a' : ''; const okPos = e => !same || lex.get(e.w)?.p === same; const max = r.boss?.id === 'b02' ? 14 : 99;
+  const fits = e => { const o = lex.get(e.w); if (!o) return false; const n = o.g.length; if (load + n + 2 * left() > cap + 1 || o.w.length > max) return false; /* 后面每条至少留两块字的位置，不然会只剩一条标题 */ const rs = rootsOf(lex, e.w); return !out.some(x => lc(x.w) === lc(e.w) || similar(lc(x.w), lc(e.w)) || ((x.k === 'new' || e.k === 'new') && rootsOf(lex, x.w).some(z => rs.includes(z)))); };
   const take = (e, from) => { const k = from.indexOf(e); if (k >= 0) from.splice(k, 1); out.push(e); load += partsOf(lex, e.w); };
-  if (r.kind !== 'phone') { for (const b of run.backs.filter(b => b.at <= run.i)) if (out.length < 2 && fits(b)) take(b, run.backs); const at = RULE.newAt[run.i]; if (at && run.news.length && !same) { const e = run.news.find(fits); if (e) { take(e, run.news); run.backs.push({ ...e, k: 'back', at }); } } }
-  for (const f of likes(run, lex)) { if (out.length >= 3) break; if (out.some(f)) continue; const e = run.pool.slice(0, 26).find(e => f(e) && fits(e)); if (e) take(e, run.pool); }
-  const ok = same ? e => lex.get(e.w)?.p === same : () => true; for (const pass of [ok, () => true]) while (out.length < 3) { const e = run.pool.find(e => pass(e) && fits(e)); if (!e) break; take(e, run.pool); }
+  if (r.kind !== 'phone') { for (const b of run.backs.filter(b => b.at <= run.i)) if (out.length < 2 && okPos(b) && fits(b)) take(b, run.backs); const at = RULE.newAt[run.i]; if (at && run.news.length && !same) { const e = run.news.find(fits); if (e) { take(e, run.news); run.backs.push({ ...e, k: 'back', at }); } } }
+  for (const f of likes(run, lex)) { if (out.length >= 3) break; if (out.some(f)) continue; const e = run.pool.slice(0, 26).find(e => f(e) && okPos(e) && fits(e)); if (e) take(e, run.pool); }
+  while (out.length < 3) { const e = run.pool.find(e => okPos(e) && fits(e)); if (!e) break; take(e, run.pool); }
   // 词不够用时（刚开张、词少）：从高频短词里补，不进复习记录
-  if (out.length < 3) { const more = withR(run, R => R.shuffle(lex.words.filter(o => o.c <= Math.max(0, Math.min(4, run.rank >> 1)) && o.r < 5000 && o.g.length <= 2 && !/[A-Z-]/.test(o.w) && o.w.length > 3)).slice(0, 60)); for (const o of more) { const e = { w: o.w, k: 'probe', r: 1, s: 0 }; if (out.length < 3 && !run.used[lc(o.w)] && fits(e)) take(e, []); } }
+  if (out.length < 3) { const more = withR(run, R => R.shuffle(lex.words.filter(o => (!same || o.p === same) && o.c <= Math.max(0, Math.min(4, run.rank >> 1)) && o.r < 5000 && o.g.length <= 2 && !/[A-Z-]/.test(o.w) && o.w.length > 3)).slice(0, 60)); for (const o of more) { const e = { w: o.w, k: 'probe', r: 1, s: 0 }; if (out.length < 3 && !run.used[lc(o.w)] && fits(e)) take(e, []); } }
   return withR(run, R => R.shuffle(out));
 }
 

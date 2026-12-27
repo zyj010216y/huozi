@@ -21,10 +21,12 @@ function profile(band, seed) {
   for (const o of R.shuffle(c).slice(0, 260)) { const s = 2 + R() * 30; P.cards[o.w.toLowerCase()] = { s, d: 5, t: 100 - Math.round(s * (0.5 + R())), due: 90 + R.int(20), n: 3, x: 0 }; } return P;
 }
 const TALK = [{}, {}, {}];
-export function play(P, rank, pl, seed, unlocked, adj = 1) {
+/** watch(run)：每开一轮叫一次，统计用 */
+export function play(P, rank, pl, seed, unlocked, adj = 1, watch = null) { let seen = null;
   const R = rng(seed); const run = newRun({ seed, rank, pool: buildPool(lex, P, 100, R, { news: 3 }), unlocked, lex, day: 100, talk: TALK, adj }); let t = 0, plays = 0;
   const step = () => { t += 4000 + R() * 9000; };
   for (let guard = 0; run.phase !== 'end' && guard < 500; guard++) {
+    if (watch && run.phase === 'round' && run.round !== seen) { seen = run.round; watch(run); }
     if (run.phase === 'pick') { const good = run.pick.slice().sort((a, b) => toolOf(b).c - toolOf(a).c); act(run, lex, { t: 'pick', id: R() < pl.buy ? good[0] : R.pick(run.pick) }, t); continue; }
     if (run.phase === 'shop') { const S = run.shop; if (R() < pl.buy) { for (const id of S.tools.slice().sort((a, b) => toolOf(b).r - toolOf(a).r)) if (run.tools.length < 5) act(run, lex, { t: 'buy', id }); for (const id of S.cons.slice()) if (consOf(id).form) act(run, lex, { t: 'cons', id }); for (const id of S.eq.slice()) act(run, lex, { t: 'equip', id }); } act(run, lex, { t: 'leave' }, t); continue; }
     const r = run.round; if (r.kind === 'talk') { r.talk.forEach((q, i) => act(run, lex, { t: 'talk', i, rate: R() < pl.p ? 2 : 1 })); continue; }

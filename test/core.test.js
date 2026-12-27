@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { lex, kv, J } from './util.js';
-import { gap } from '../core/gap.js'; import { rng } from '../core/rng.js'; import { newRun, print, act, wrapRound, canWrap, enough, filled } from '../core/game.js'; import { TOOLS, RANKS, LADDER, BOSSES, RULE } from '../core/game-data.js'; import { buildPool, dueList } from '../core/queue.js'; import { makeStore, newProfile } from '../core/store.js';
+import { gap } from '../core/gap.js'; import { rng } from '../core/rng.js'; import { newRun, startRound, boss, print, act, wrapRound, canWrap, enough, filled } from '../core/game.js'; import { TOOLS, RANKS, LADDER, BOSSES, RULE, ROUNDS } from '../core/game-data.js'; import { buildPool, dueList } from '../core/queue.js'; import { makeStore, newProfile } from '../core/store.js';
 import { onRunEnd, unlocked, progress, examGate, quota, cooling } from '../core/ladder.js'; import { intro, mark, counts } from '../core/memory.js';
 const base = TOOLS.filter(t => !t.need).map(t => t.id), all = TOOLS.map(t => t.id);
 const learned = (n, seed = 1) => { const P = newProfile('甲'); P.plan = { news: 4, start: 90 }; P.goal = { scenes: ['work'] }; P.test = { band: 1 }; const R = rng(seed); for (const o of R.shuffle(lex.words.filter(o => o.c <= 2 && o.r < 6000 && !/[A-Z-]/.test(o.w))).slice(0, n)) P.cards[o.w.toLowerCase()] = { s: 2 + R() * 30, d: 5, t: 80, due: 90 + R.int(20), n: 3, x: 0 }; return P; };
@@ -35,3 +35,9 @@ test('档案：建、换、导出、导入、除名；密钥不进导出', () =>
   const S2 = makeStore(kv()); S2.importText(txt); assert.equal(S2.P.name, '甲'); assert.ok(S2.P.cards.port); assert.throws(() => S2.importText('{}')); assert.throws(() => S2.importText('不是')); assert.throws(() => S2.importText('{"app":"huozi","v":999,"p":{"id":"1"}}')); S.remove(a); assert.equal(S.list().length, 1); assert.equal(S.P.name, '乙'); assert.ok(![...k.m.keys()].some(x => x.includes(a))); const S3 = makeStore(k); assert.equal(S3.P.name, '乙');
 });
 test('收藏八套，上限都对得上', () => { const P = newProfile('甲'), p = progress(P, lex); assert.equal(Object.keys(p).filter(k => /^s\d$/.test(k)).length, 8); for (const k in p) if (/^s\d$/.test(k)) assert.ok(p[k][0] <= p[k][1]); assert.equal(examGate(P).ok, false); P.game.pts = 100; for (let i = 0; i < 25; i++) P.cards['w' + i] = { s: 9, d: 5, t: 1, due: 9, n: 1, x: 0 }; assert.equal(examGate(P).ok, true); });
+test('谁签字都是三条标题；挑词性的编辑三条真是同一种词', () => {
+  const at = ROUNDS.findIndex(r => r.k === 'boss'); for (const id in BOSSES) for (let lv = 1; lv <= 3; lv++) for (let s = 1; s <= 12; s++) {
+    const P = learned(s % 3 ? 200 : 15, s), rank = 1 + (s % 8); const run = newRun({ seed: s * 31 + lv, rank, pool: buildPool(lex, P, 100, rng(s), { news: 3 }), unlocked: base, lex, day: 100 }); run.boss[ROUNDS[at].pg] = [id, lv]; run.i = at; run.tools = s % 2 ? all.slice(s, s + 3) : []; startRound(run, lex); const r = run.round;
+    assert.equal(r.heads.length, 3, `${id} ${lv} ${s}`); for (const h of r.heads) { const have = r.hand.map(t => t.id); for (const [t] of lex.get(h.w).g) assert.ok(have.includes(t), `${h.w} 缺 ${t}`); } if (id === 'b03') assert.equal(new Set(r.heads.map(h => h.p)).size, 1, r.heads.map(h => h.w + h.p).join(' ')); assert.ok(boss(r, run, lex).text);
+  }
+});
