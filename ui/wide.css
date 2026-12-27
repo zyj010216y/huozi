@@ -30,6 +30,13 @@
 .front .ad{grid-area:ad;align-self:start;margin:22px 0 0 26px}
 .front .foot{grid-area:foot;margin-top:0;padding-top:14px;border-top:1px solid var(--rule)}
 
+/* 创刊号：报头两边是报眼，中间排字，底下三栏 */
+.first{max-width:1180px;display:flex;flex-direction:column}.first .wide{display:block}.first .only-n{display:none}
+.first .cover{display:grid;grid-template-columns:1fr auto 1fr;padding:20px 0 16px}.first .cover-t{width:390px;height:125px}.first .cover-e{font-size:28px;line-height:34px;margin-top:6px}
+.ear{align-self:center;justify-self:start;border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:3px;padding:12px 18px;font-size:16px;line-height:28px;margin-left:4px}.ear .b{font-size:18px;letter-spacing:.12em}.ear:last-child{justify-self:end;margin:0 4px 0 0}
+.first .stage{width:640px;margin:8px auto 18px}.first .exen{text-align:center;font-size:25px;line-height:34px;padding:16px}
+.three{margin-top:auto;border-top:3px solid var(--rule)}.first .three{display:flex}.three-c{flex:1;padding:0 30px 6px;border-left:1px solid var(--rule-soft);font-size:17px;line-height:30px}.three-c:first-child{border-left:0;padding-left:0}.three-c:last-child{padding-right:0}
+
 /* 其余各版：两栏，中间一根分栏线 */
 .two{display:flex}.two-a{flex:1 1 0;min-width:0;padding-right:36px}.two-b{flex:1 1 0;min-width:0;padding-left:36px;border-left:1px solid var(--rule)}
 .bin{width:10%;height:82px}.bin-w{width:16.6667%}
@@ -40,6 +47,7 @@
 .front .fore,.front .story{height:430px}.front .plate-t{height:270px;width:92px}.front .lead-1{font-size:47px;line-height:60px}.front .lead-1b{padding-top:47px}.front .lead-3 .lead-1{font-size:41px;line-height:52px}.front .lead-2{font-size:24px;padding-top:120px}.front .lead-p{font-size:16px;line-height:28px}.front .story-b{max-height:256px}
 .front .idx{min-height:42px;line-height:42px}
 }
+@media (min-width:1040px) and (min-height:960px){.first .stage{zoom:1.14}}
 /* 排字台跟着屏幕高矮放大，免得中间空一大块 */
 @media (min-width:1040px) and (min-height:780px){.run{zoom:1.14;height:calc(100vh / 1.14)}}
 @media (min-width:1040px) and (min-height:880px){.run{zoom:1.28;height:calc(100vh / 1.28)}}

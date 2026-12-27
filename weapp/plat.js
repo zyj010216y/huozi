@@ -12,7 +12,11 @@ export function makePlat({ MEDIA_BASE }, files, home) {
     play(p, rate = 1) { end(false); if (au) au.destroy(); const a = (au = wx.createInnerAudioContext()), me = ++no; const fin = ok => { if (me === no) end(ok); }; a.onEnded(() => fin(true)); a.onError(() => fin(false)); a.src = src(p); if (rate !== 1) a.playbackRate = rate; return new Promise(r => { done = r; a.play(); }); },
     stop() { if (au) { au.destroy(); au = null; } no++; end(false); }, preload() {}, get playing() { return !!done; },
   };
-  const pool = {}; const sfx = n => { try { const a = (pool[n] ||= Object.assign(wx.createInnerAudioContext({ useWebAudioImplement: true }), { src: `/sfx/${n}.mp3`, volume: 0.5 })); a.stop(); a.play(); } catch { /* 没声音也不耽误 */ } };
+  /* 音效又短又密，照微信的建议走 WebAudio。哪台机器放不出来，就全退回普通播放器：现开一个，放完就拆 */
+  const pool = {}; let quick = true; const make = (n, o) => Object.assign(wx.createInnerAudioContext(o), { src: `/sfx/${n}.mp3`, volume: 0.5 });
+  const plain = n => { const a = make(n); a.onEnded(() => a.destroy()); a.onError(() => a.destroy()); a.play(); };
+  const fall = n => { if (!quick) return; quick = false; for (const k in pool) { pool[k].destroy(); delete pool[k]; } plain(n); };
+  const sfx = n => { try { if (!quick) return plain(n); if (!pool[n]) { pool[n] = make(n, { useWebAudioImplement: true }); pool[n].onError(() => { try { fall(n); } catch { /* 没声音也不耽误 */ } }); } pool[n].stop(); pool[n].play(); } catch { /* 没声音也不耽误 */ } };
   /* 录音：先过隐私，再过麦克风，再录。哪一关没过都要有话说 */
   const rm = wx.getRecorderManager ? wx.getRecorderManager() : null; let R = null;
   if (rm) { rm.onStart(() => R && R.go()); rm.onStop(x => { const f = R && R.fin; f && f(x); }); rm.onError(e => { if (R && R.bad) R.bad(new Error(e.errMsg || 'recorder')); }); }

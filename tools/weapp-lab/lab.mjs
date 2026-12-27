@@ -1,5 +1,5 @@
 // 编译一个原生小程序目录，在无头浏览器里起逻辑线程 + 渲染页，返回可点按的页面句柄。
-import { mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile, access } from 'node:fs/promises'
+import { copyFile, mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile, access } from 'node:fs/promises'
 import { existsSync, readdirSync } from 'node:fs'
 import { homedir, tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
@@ -61,6 +61,8 @@ export async function withApp({ projectRoot, path, width = 390, height = 844, dp
     const { appId, path: entry } = await compileApp(projectRoot, compiled)
     await mkdir(pub, { recursive: true })
     await rename(compiled, join(pub, appId))
+    // 脚本里写的包内音频是绝对路径（/sfx/x.mp3），编译器不管这种，照原样放到根上
+    for (const f of (await readdir(projectRoot, { recursive: true })).filter(f => /\.(mp3|m4a|aac|wav)$/.test(f))) { await mkdir(join(pub, dirname(f)), { recursive: true }); await copyFile(join(projectRoot, f), join(pub, f)) }
     if (shim) {
       const lf = join(pub, appId, 'main/logic.js')
       const code = await readFile(lf, 'utf8')
