@@ -10,7 +10,7 @@ const audio = { play(p, rate = 1) { end(false); au.src = src(p); au.playbackRate
 let ac = null; const buf = {}; const ctx = () => (ac ||= new (window.AudioContext || window.webkitAudioContext)());
 async function sfx(n) { try { const c = ctx(); if (c.state === 'suspended') c.resume(); const b = await (buf[n] ||= fetch(`${B}sfx/${n}.mp3`).then(r => r.arrayBuffer()).then(a => c.decodeAudioData(a))); const s = c.createBufferSource(), g = c.createGain(); g.gain.value = 0.5; s.buffer = b; s.connect(g); g.connect(c.destination); s.start(); } catch { /* 没声音也不耽误 */ } }
 /* 录音 + 听写。iPhone 上两样不能同时开，由 useAsr 二选一 */
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition; const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), inWx = /MicroMessenger/i.test(navigator.userAgent);
 let R = null; const rec = {
   can: !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder), asr: !!SR, both: !!SR && !ios,
   async start({ asr = false, max = 20, noMic = false, onText, onEnd }) {
@@ -30,9 +30,12 @@ const synth = window.speechSynthesis; const speak = synth && (t => { synth.cance
 const plat = {
   kind: 'web', kv, json, audio, sfx, rec, clip, speak, ios, buzz: n => { try { navigator.vibrate?.(n === 'bad' ? [18, 40, 18] : 8); } catch { /* 没有震动 */ } }, pic: s => `${MEDIA}pic/${s}.webp`,
   go: p => { location.hash = '#/' + p; }, replace: p => { history.replaceState(history.state, '', '#/' + p); dispatchEvent(new HashChangeEvent('hashchange')); }, back: () => { if (history.state?.n > 0) history.back(); else { location.hash = '#/'; } }, path: () => decodeURI(location.hash.replace(/^#\/?/, '')),
-  copy: t => navigator.clipboard.writeText(t).then(() => true, () => false),
-  saveFile(name, text, type = 'application/json') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); return Promise.resolve(true); },
-  pickFile: () => new Promise(r => { const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json'; i.onchange = () => (i.files[0] ? i.files[0].text().then(r) : r(null)); i.click(); }),
+  /** 有的内置浏览器不给新的剪贴板接口，退回老办法 */
+  copy: t => (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => true, () => { const e = document.createElement('textarea'); e.value = t; e.setAttribute('readonly', ''); e.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px'; document.body.append(e); e.select(); e.setSelectionRange(0, t.length); let ok = false; try { ok = document.execCommand('copy'); } catch { /* 不让复制 */ } e.remove(); return ok; }),
+  /** 在哪儿开的：wx 微信里；ios 苹果手机的浏览器，还没放到主屏幕。这两处的档案都带不走，得先说清楚 */
+  gate: () => (inWx ? 'wx' : ios && !plat.standalone() ? 'ios' : ''),
+  saveFile(name, text, type = 'application/json') { if (inWx) return Promise.resolve(false); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); return Promise.resolve(true); },
+  pickFile: () => new Promise(r => { const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json'; i.style.display = 'none'; const end = v => { i.remove(); r(v); }; i.onchange = () => (i.files[0] ? i.files[0].text().then(end, () => end(null)) : end(null)); i.oncancel = () => end(null); document.body.append(i); i.click(); }),
   dark: () => matchMedia('(prefers-color-scheme: dark)').matches, onDark: f => matchMedia('(prefers-color-scheme: dark)').addEventListener('change', f), still: () => matchMedia('(prefers-reduced-motion: reduce)').matches, width: () => Math.min(innerWidth, 430),
   width2: () => innerWidth, height: () => innerHeight, theme: dark => { document.documentElement.style.background = dark ? '#17181A' : '#EBE1CA'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#17181A' : '#EBE1CA'); }, top: () => scrollTo(0, 0), reveal: (box, id) => { const e = box?.querySelector('#' + id); if (!e) return; const a = e.offsetTop - box.offsetTop, z = a + e.offsetHeight; if (a < box.scrollTop) box.scrollTop = a; else if (z > box.scrollTop + box.clientHeight) box.scrollTop = z - box.clientHeight; },
   async get(url, headers, ms = 15000) { try { const r = await fetch(url, { headers, signal: AbortSignal.timeout ? AbortSignal.timeout(ms) : undefined }); return { status: r.status, json: await r.json().catch(() => null) }; } catch { return { status: 0, json: null }; } },

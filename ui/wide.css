@@ -1,4 +1,5 @@
 /* 宽屏：摊开的一大张。只有网页用，小程序不带 */
+.inp::placeholder{color:var(--ink-3);opacity:1}
 @media (min-width:1040px){
 .day{--desk:#CFC3A7}.night{--desk:#0C0D0E}
 .app{background:var(--desk)}
